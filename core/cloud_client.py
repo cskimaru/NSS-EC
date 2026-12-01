@@ -1,22 +1,20 @@
 """
-NSS-EC Cloud Client — Direct S3 Transport
+NSS-EC Cloud Client — QUIC Transport
 Handles upload/download of shards and SSS shares across 3 simulated CSPs
-using boto3/S3 directly against MinIO.
+using QUIC (RFC 9000) instead of TCP/S3.
 
-Full-rotation placement (novel contribution):
+Full-rotation placement:
   CSP 0 → shards 0,1,2  + stores keys for CSP 1's shards
   CSP 1 → shards 3,4,5  + stores keys for CSP 2's shards
   CSP 2 → shards 6,7,8  + stores keys for CSP 0's shards
 
-Storage backend: MinIO on TrueNAS (133.16.241.50)
-  CSP 0  AWS-Japan   http://133.16.241.50:9000  bucket nss-aws
-  CSP 1  GCP-APAC    http://133.16.241.50:9010  bucket nss-gcp
-  CSP 2  Azure-US    http://133.16.241.50:9020  bucket nss-azure
+QUIC endpoints (each proxied to SeaweedFS S3 by infra/quic_proxy.py):
+  CSP 0  AWS-Japan   quic://133.16.241.50:14433
+  CSP 1  GCP-APAC    quic://133.16.241.50:14434
+  CSP 2  Azure-US    quic://133.16.241.50:14435
 
-Transport note: QUIC (RFC 9000) is the production transport choice —
-it eliminates the TCP RTO cliff (RS encode stall ~487ms > RTO_MIN 200ms
-causes cwnd reset under TCP). In the lab environment boto3/S3/TCP is used
-directly; T13 demonstrates and characterises the TCP RTO problem.
+Start proxies before running any test:
+  bash infra/start_quic_proxies.sh
 
 Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 """
@@ -27,106 +25,89 @@ import time
 import concurrent.futures
 from typing import Optional
 
-import boto3
-from botocore.config import Config
-from botocore.exceptions import ClientError
-
 from core.nss_ec import (
     RS_N, NUM_CSP, SHARDS_PER_CSP, key_owner,
     EncodeResult, encode, decode, derive_shard_key, NONCE_LEN,
 )
+from core.quic_transport import SyncQUICEndpoint
 
 # ---------------------------------------------------------------------------
-# S3 endpoint definitions — one MinIO instance per simulated CSP
+# QUIC endpoint definitions — mirrors SeaweedFS bucket layout
 # ---------------------------------------------------------------------------
 ENDPOINTS = [
-    {
-        "name":       "AWS-Japan",
-        "s3_url":     "http://133.16.241.50:9000",
-        "bucket":     "nss-aws",
-        "access_key": "minioadmin-aws",
-        "secret_key": "NestedSSS_AWS_2025!",
-    },
-    {
-        "name":       "GCP-APAC",
-        "s3_url":     "http://133.16.241.50:9010",
-        "bucket":     "nss-gcp",
-        "access_key": "minioadmin-gcp",
-        "secret_key": "NestedSSS_GCP_2025!",
-    },
-    {
-        "name":       "Azure-US",
-        "s3_url":     "http://133.16.241.50:9020",
-        "bucket":     "nss-azure",
-        "access_key": "minioadmin-azure",
-        "secret_key": "NestedSSS_Azure_2025!",
-    },
+    {"name": "AWS-Japan", "quic_host": "133.16.241.60", "quic_port": 14433,
+     "bucket": "nss-aws"},
+    {"name": "GCP-APAC",  "quic_host": "133.16.241.60", "quic_port": 14434,
+     "bucket": "nss-gcp"},
+    {"name": "Azure-US",  "quic_host": "133.16.241.60", "quic_port": 14435,
+     "bucket": "nss-azure"},
 ]
 
-_S3_CFG = Config(
-    max_pool_connections=20,
-    connect_timeout=10,
-    read_timeout=120,
-    retries={"max_attempts": 3, "mode": "adaptive"},
-)
+
+def _make_endpoint(ep: dict) -> SyncQUICEndpoint:
+    """Open a synchronous QUIC connection to one CSP proxy."""
+    return SyncQUICEndpoint(ep["quic_host"], ep["quic_port"])
 
 
-def _make_s3(ep: dict):
-    """Return a boto3 S3 client for one CSP endpoint."""
-    return boto3.client(
-        "s3",
-        endpoint_url=ep["s3_url"],
-        aws_access_key_id=ep["access_key"],
-        aws_secret_access_key=ep["secret_key"],
-        region_name="us-east-1",
-        config=_S3_CFG,
-    )
-
-
-# ---------------------------------------------------------------------------
-# Bucket setup
-# ---------------------------------------------------------------------------
 def ensure_buckets():
-    """Create MinIO buckets if they do not exist yet."""
-    for ep in ENDPOINTS:
-        s3 = _make_s3(ep)
-        bucket = ep["bucket"]
-        try:
-            s3.head_bucket(Bucket=bucket)
-        except ClientError:
-            s3.create_bucket(Bucket=bucket)
-            print(f"  Created bucket {bucket} on {ep['name']}")
+    """
+    Buckets are created by the QUIC proxies automatically on first PUT.
+    This function is kept for API compatibility — it's a no-op here because
+    infra/quic_proxy.py calls create_bucket when it starts.
+    """
+    pass
 
 
 # ---------------------------------------------------------------------------
-# Low-level object helpers (used by individual test scripts)
+# Low-level QUIC object helpers
+# Used by test scripts that need direct object access (T09, T11, etc.)
 # ---------------------------------------------------------------------------
-def upload_object(ep: dict, key: str, data: bytes) -> float:
-    """Upload one object to a CSP. Returns elapsed seconds."""
-    s3 = _make_s3(ep)
-    t0 = time.perf_counter()
-    s3.put_object(Bucket=ep["bucket"], Key=key, Body=io.BytesIO(data))
-    return time.perf_counter() - t0
+def upload_object(ep_or_client, key_or_bucket, data_or_key=None,
+                  data: bytes = None) -> float:
+    """
+    Upload one object over QUIC.  Two call signatures for backward compat:
+      upload_object(endpoint_dict, key, data)
+      upload_object(SyncQUICEndpoint, bucket, key, data)   [low-level]
+    Returns elapsed seconds.
+    """
+    if isinstance(ep_or_client, dict):
+        ep   = ep_or_client
+        key  = key_or_bucket
+        payload = data_or_key
+        with _make_endpoint(ep) as client:
+            t0 = time.perf_counter()
+            client.put(key, payload)
+            return time.perf_counter() - t0
+    else:
+        # (SyncQUICEndpoint, bucket_ignored, key, data)
+        client  = ep_or_client
+        key     = data_or_key
+        payload = data
+        t0 = time.perf_counter()
+        client.put(key, payload)
+        return time.perf_counter() - t0
 
 
-def download_object(ep: dict, key: str) -> bytes:
-    """Download one object from a CSP."""
-    s3 = _make_s3(ep)
-    resp = s3.get_object(Bucket=ep["bucket"], Key=key)
-    return resp["Body"].read()
-
-
-def delete_object(ep: dict, key: str) -> None:
-    """Delete one object from a CSP (idempotent)."""
-    s3 = _make_s3(ep)
-    try:
-        s3.delete_object(Bucket=ep["bucket"], Key=key)
-    except Exception:
-        pass
+def download_object(ep_or_client, key_or_bucket: str,
+                    key: str = None) -> bytes:
+    """
+    Download one object over QUIC.  Two call signatures:
+      download_object(endpoint_dict, key)
+      download_object(SyncQUICEndpoint, bucket_ignored, key)
+    """
+    if isinstance(ep_or_client, dict):
+        ep = ep_or_client
+        obj_key = key_or_bucket
+        with _make_endpoint(ep) as client:
+            return client.get(obj_key)
+    else:
+        client  = ep_or_client
+        obj_key = key
+        return client.get(obj_key)
 
 
 # ---------------------------------------------------------------------------
-# Full upload — 3 CSPs in parallel
+# Full upload — 3 CSPs in parallel, each over its own QUIC connection
 # ---------------------------------------------------------------------------
 def upload_file(
     file_id: str,
@@ -134,43 +115,40 @@ def upload_file(
     parallel: bool = True,
 ) -> dict:
     """
-    Upload all shards and SSS metadata for one encoded file.
+    Upload all shards and SSS metadata for one encoded file over QUIC.
     Returns timing dict keyed by csp index.
     """
     timings: dict = {}
 
     def upload_csp(csp_idx: int) -> float:
-        ep  = ENDPOINTS[csp_idx]
-        s3  = _make_s3(ep)
-        bkt = ep["bucket"]
+        ep = ENDPOINTS[csp_idx]
         t_start = time.perf_counter()
 
-        # Upload own shards (nonce prepended to ciphertext)
-        for local_i in range(SHARDS_PER_CSP):
-            shard_idx = csp_idx * SHARDS_PER_CSP + local_i
-            payload = result.shard_nonces[shard_idx] + result.shards[shard_idx]
-            s3.put_object(Bucket=bkt, Key=f"{file_id}/shard_{shard_idx}",
-                          Body=io.BytesIO(payload))
+        with _make_endpoint(ep) as client:
+            # Upload own shards (nonce prepended to ciphertext)
+            for local_i in range(SHARDS_PER_CSP):
+                shard_idx = csp_idx * SHARDS_PER_CSP + local_i
+                payload = result.shard_nonces[shard_idx] + result.shards[shard_idx]
+                client.put(f"{file_id}/shard_{shard_idx}", payload)
 
-        # Shamir SSS share for this CSP
-        x, y = result.shamir_shares[csp_idx]
-        share_data = json.dumps({
-            "x": x, "y": y,
-            "padding": result.padding,
-            "hash": result.file_hash,
-        }).encode()
-        s3.put_object(Bucket=bkt, Key=f"{file_id}/share_{csp_idx}",
-                      Body=io.BytesIO(share_data))
+            # Shamir SSS share for this CSP
+            x, y = result.shamir_shares[csp_idx]
+            share_data = json.dumps({
+                "x": x, "y": y,
+                "padding": result.padding,
+                "hash": result.file_hash,
+            }).encode()
+            client.put(f"{file_id}/share_{csp_idx}", share_data)
 
-        # AES key bundle for NEXT CSP's shards (full-rotation placement)
-        next_csp = (csp_idx + 1) % NUM_CSP
-        keys_payload: dict = {}
-        for local_i in range(SHARDS_PER_CSP):
-            shard_idx = next_csp * SHARDS_PER_CSP + local_i
-            key = derive_shard_key(result.master_key, shard_idx)
-            keys_payload[str(shard_idx)] = key.hex()
-        s3.put_object(Bucket=bkt, Key=f"{file_id}/keys_for_csp{next_csp}",
-                      Body=io.BytesIO(json.dumps(keys_payload).encode()))
+            # AES key bundle for NEXT CSP's shards (full-rotation placement)
+            next_csp = (csp_idx + 1) % NUM_CSP
+            keys_payload: dict = {}
+            for local_i in range(SHARDS_PER_CSP):
+                shard_idx = next_csp * SHARDS_PER_CSP + local_i
+                key = derive_shard_key(result.master_key, shard_idx)
+                keys_payload[str(shard_idx)] = key.hex()
+            client.put(f"{file_id}/keys_for_csp{next_csp}",
+                       json.dumps(keys_payload).encode())
 
         return time.perf_counter() - t_start
 
@@ -195,7 +173,7 @@ def download_file(
     available_csps: Optional[list] = None,
 ) -> bytes:
     """
-    Download and reconstruct file.
+    Download and reconstruct file over QUIC.
     Uses any 2 of 3 CSPs (Shamir k=2) and any 6 of 9 shards (RS k=6).
     """
     if available_csps is None:
@@ -207,29 +185,27 @@ def download_file(
 
     # Collect SSS shares from first 2 available CSPs
     for csp_i in available_csps[:2]:
-        ep  = ENDPOINTS[csp_i]
+        ep = ENDPOINTS[csp_i]
         raw = download_object(ep, f"{file_id}/share_{csp_i}")
         meta = json.loads(raw)
         shamir_shares.append((meta["x"], meta["y"]))
         if padding is None:
-            padding   = meta["padding"]
+            padding = meta["padding"]
             file_hash = meta["hash"]
 
     # Collect shards (first 6 available)
     enc_shards, shard_indices, nonces = [], [], []
     for csp_i in available_csps:
         ep = ENDPOINTS[csp_i]
-        s3 = _make_s3(ep)
-        for local_i in range(SHARDS_PER_CSP):
-            shard_idx = csp_i * SHARDS_PER_CSP + local_i
-            resp      = s3.get_object(Bucket=ep["bucket"],
-                                      Key=f"{file_id}/shard_{shard_idx}")
-            payload   = resp["Body"].read()
-            nonces.append(payload[:NONCE_LEN])
-            enc_shards.append(payload[NONCE_LEN:])
-            shard_indices.append(shard_idx)
-            if len(enc_shards) == 6:
-                break
+        with _make_endpoint(ep) as client:
+            for local_i in range(SHARDS_PER_CSP):
+                shard_idx = csp_i * SHARDS_PER_CSP + local_i
+                payload = client.get(f"{file_id}/shard_{shard_idx}")
+                nonces.append(payload[:NONCE_LEN])
+                enc_shards.append(payload[NONCE_LEN:])
+                shard_indices.append(shard_idx)
+                if len(enc_shards) == 6:
+                    break
         if len(enc_shards) == 6:
             break
 
@@ -237,7 +213,7 @@ def download_file(
 
 
 # ---------------------------------------------------------------------------
-# Chunked upload / download
+# Chunked upload / download (keeps per-chunk encode stall < QUIC idle timeout)
 # ---------------------------------------------------------------------------
 def upload_file_chunked(
     file_id: str,
@@ -246,11 +222,12 @@ def upload_file_chunked(
     parallel: bool = True,
 ) -> dict:
     """
-    Encode and upload in chunks to keep per-chunk encode stall manageable.
+    Encode and upload in chunks. Even under QUIC, smaller encode windows
+    reduce peak memory and latency per chunk.
     Stores a manifest so download_file_chunked can reassemble.
     """
     from core.nss_ec import encode_chunked
-    chunks     = encode_chunked(data, chunk_size_mb)
+    chunks = encode_chunked(data, chunk_size_mb)
     num_chunks = len(chunks)
     all_timings: dict = {"num_chunks": num_chunks, "chunks": []}
 
@@ -260,8 +237,8 @@ def upload_file_chunked(
 
     # Manifest to all 3 CSPs for redundancy
     manifest = json.dumps({
-        "num_chunks":          num_chunks,
-        "chunk_size_mb":       chunk_size_mb,
+        "num_chunks": num_chunks,
+        "chunk_size_mb": chunk_size_mb,
         "original_size_bytes": len(data),
     }).encode()
     for ep in ENDPOINTS:
@@ -274,14 +251,17 @@ def download_file_chunked(
     file_id: str,
     available_csps: Optional[list] = None,
 ) -> bytes:
-    """Download and reassemble a chunked file."""
+    """
+    Download and reassemble a chunked file.
+    Reads manifest first, then downloads each chunk via download_file().
+    """
     if available_csps is None:
         available_csps = list(range(NUM_CSP))
 
     manifest = None
     for csp_i in available_csps:
         try:
-            raw      = download_object(ENDPOINTS[csp_i], f"{file_id}/manifest.json")
+            raw = download_object(ENDPOINTS[csp_i], f"{file_id}/manifest.json")
             manifest = json.loads(raw)
             break
         except Exception:
@@ -298,14 +278,23 @@ def download_file_chunked(
 
 
 # ---------------------------------------------------------------------------
-# Cleanup — delete all stored objects for a file_id
+# Cleanup — delete all QUIC-stored objects for a file_id
 # ---------------------------------------------------------------------------
 def delete_file_objects(file_id: str, chunked: bool = False, num_chunks: int = 0):
     """
     Delete all objects belonging to file_id from every CSP.
     Call after each trial to prevent storage filling over long test runs.
+
+    Deletes:
+      {file_id}/shard_0 .. shard_8
+      {file_id}/share_0 .. share_2
+      {file_id}/keys_for_csp0 .. keys_for_csp2
+    Plus for chunked:
+      {file_id}/manifest.json
+      {file_id}/chunk_{i:04d}/shard_*, /share_*, /keys_for_csp*
     """
     keys: list = []
+
     for i in range(RS_N):
         keys.append(f"{file_id}/shard_{i}")
     for csp in range(NUM_CSP):
@@ -323,5 +312,9 @@ def delete_file_objects(file_id: str, chunked: bool = False, num_chunks: int = 0
                 keys.append(f"{prefix}/keys_for_csp{(csp + 1) % NUM_CSP}")
 
     for ep in ENDPOINTS:
-        for key in keys:
-            delete_object(ep, key)
+        with _make_endpoint(ep) as client:
+            for key in keys:
+                try:
+                    client.delete(key)
+                except Exception:
+                    pass
