@@ -12,12 +12,13 @@
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
-HOST="${1:-133.16.241.50}"
+HOST="${1:-133.16.241.60}"
+MINIO_HOST="133.16.241.50"
 
 echo "Starting NSS-EC QUIC proxy servers on host $HOST..."
 
 start_proxy() {
-    local PORT=$1 S3_PORT=$2 BUCKET=$3
+    local PORT=$1 MINIO_PORT=$2 BUCKET=$3 AK=$4 SK=$5
     local LOGFILE="/tmp/quic_proxy_${PORT}.log"
     local PIDFILE="/tmp/quic_proxy_${PORT}.pid"
 
@@ -29,16 +30,21 @@ start_proxy() {
     python3 "$SCRIPT_DIR/quic_proxy.py" \
         --quic-host "$HOST" \
         --quic-port "$PORT" \
-        --s3-url    "http://127.0.0.1:$S3_PORT" \
+        --s3-url    "http://${MINIO_HOST}:${MINIO_PORT}" \
         --bucket    "$BUCKET" \
+        --access-key "$AK" \
+        --secret-key "$SK" \
         > "$LOGFILE" 2>&1 &
     echo $! > "$PIDFILE"
-    echo "  QUIC :$PORT  →  S3 :$S3_PORT  bucket=$BUCKET  pid=$!"
+    echo "  QUIC :$PORT  →  MinIO ${MINIO_HOST}:${MINIO_PORT}  bucket=$BUCKET  pid=$!"
 }
 
-start_proxy 14433 8333 nss-aws
-start_proxy 14434 8334 nss-gcp
-start_proxy 14435 8335 nss-azure
+# CSP 0  AWS-Japan   QUIC :14433  →  MinIO :9000  bucket nss-aws
+# CSP 1  GCP-APAC    QUIC :14434  →  MinIO :9010  bucket nss-gcp
+# CSP 2  Azure-US    QUIC :14435  →  MinIO :9020  bucket nss-azure
+start_proxy 14433 9000 nss-aws   minioadmin-aws   "NestedSSS_AWS_2025!"
+start_proxy 14434 9010 nss-gcp   minioadmin-gcp   "NestedSSS_GCP_2025!"
+start_proxy 14435 9020 nss-azure minioadmin-azure "NestedSSS_Azure_2025!"
 
 sleep 1
 echo ""

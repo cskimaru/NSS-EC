@@ -58,12 +58,12 @@ _S3_CFG = Config(
 )
 
 
-def _make_s3(url: str):
+def _make_s3(url: str, access_key: str = "minioadmin", secret_key: str = "minioadmin"):
     return boto3.client(
         "s3",
         endpoint_url=url,
-        aws_access_key_id="nssadmin",
-        aws_secret_access_key="nssadmin123",
+        aws_access_key_id=access_key,
+        aws_secret_access_key=secret_key,
         region_name="us-east-1",
         config=_S3_CFG,
     )
@@ -146,8 +146,9 @@ class ProxyProtocol(QuicConnectionProtocol):
             return bytes([ST_ERROR]) + struct.pack("!I", 0)
 
 
-async def main(quic_host: str, quic_port: int, s3_url: str, bucket: str):
-    s3 = _make_s3(s3_url)
+async def main(quic_host: str, quic_port: int, s3_url: str, bucket: str,
+               access_key: str = "minioadmin", secret_key: str = "minioadmin"):
+    s3 = _make_s3(s3_url, access_key, secret_key)
 
     # Ensure bucket exists
     try:
@@ -174,9 +175,12 @@ async def main(quic_host: str, quic_port: int, s3_url: str, bucket: str):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--quic-host", default="127.0.0.1")
-    p.add_argument("--quic-port", type=int, required=True)
-    p.add_argument("--s3-url",    required=True)
-    p.add_argument("--bucket",    required=True)
+    p.add_argument("--quic-host",   default="127.0.0.1")
+    p.add_argument("--quic-port",   type=int, required=True)
+    p.add_argument("--s3-url",      required=True)
+    p.add_argument("--bucket",      required=True)
+    p.add_argument("--access-key",  default="minioadmin")
+    p.add_argument("--secret-key",  default="minioadmin")
     args = p.parse_args()
-    asyncio.run(main(args.quic_host, args.quic_port, args.s3_url, args.bucket))
+    asyncio.run(main(args.quic_host, args.quic_port, args.s3_url, args.bucket,
+                     args.access_key, args.secret_key))
