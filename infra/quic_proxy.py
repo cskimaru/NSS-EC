@@ -165,12 +165,12 @@ async def main(quic_host: str, quic_port: int, s3_url: str, bucket: str,
     def make_protocol(*args, **kwargs):
         return ProxyProtocol(*args, s3_client=s3, bucket=bucket, **kwargs)
 
-    async with await serve(quic_host, quic_port,
-                           configuration=cfg,
-                           create_protocol=make_protocol):
-        print(f"QUIC proxy  {quic_host}:{quic_port}  →  {s3_url}  bucket={bucket}",
-              flush=True)
-        await asyncio.Event().wait()
+    await serve(quic_host, quic_port,
+                configuration=cfg,
+                create_protocol=make_protocol)
+    print(f"QUIC proxy  {quic_host}:{quic_port}  →  {s3_url}  bucket={bucket}",
+          flush=True)
+    await asyncio.Event().wait()
 
 
 if __name__ == "__main__":
