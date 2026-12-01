@@ -306,3 +306,51 @@ def download_file_chunked(
         parts.append(part)
 
     return b"".join(parts)
+
+
+def delete_file_objects(file_id: str, chunked: bool = False, num_chunks: int = 0):
+    """
+    Delete all SeaweedFS objects belonging to file_id from every CSP bucket.
+
+    For a monolithic upload the objects are:
+      {file_id}/shard_{i}            i = 0..8
+      {file_id}/share_{csp}          csp = 0..2
+      {file_id}/keys_for_csp{next}   next = 0..2
+
+    For a chunked upload add:
+      {file_id}/manifest.json
+      {file_id}/chunk_{i:04d}/shard_{j}   for each chunk i and shard j 0..8
+      {file_id}/chunk_{i:04d}/share_{csp} etc.
+
+    Call this after every trial that uses upload_file() or upload_file_chunked()
+    to prevent SeaweedFS storage from filling over long test runs.
+    """
+    keys: list[str] = []
+
+    # Monolithic objects
+    for i in range(RS_N):                                   # shard_0 .. shard_8
+        keys.append(f"{file_id}/shard_{i}")
+    for csp in range(NUM_CSP):                              # share_0 .. share_2
+        keys.append(f"{file_id}/share_{csp}")
+        next_csp = (csp + 1) % NUM_CSP
+        keys.append(f"{file_id}/keys_for_csp{next_csp}")   # key bundles
+
+    # Chunked extras
+    if chunked:
+        keys.append(f"{file_id}/manifest.json")
+        for ci in range(num_chunks):
+            prefix = f"{file_id}/chunk_{ci:04d}"
+            for i in range(RS_N):
+                keys.append(f"{prefix}/shard_{i}")
+            for csp in range(NUM_CSP):
+                keys.append(f"{prefix}/share_{csp}")
+                next_csp = (csp + 1) % NUM_CSP
+                keys.append(f"{prefix}/keys_for_csp{next_csp}")
+
+    for ep in ENDPOINTS:
+        client = _make_client(ep)
+        for key in keys:
+            try:
+                client.delete_object(Bucket=ep["bucket"], Key=key)
+            except Exception:
+                pass   # absent or not supported — skip silently
