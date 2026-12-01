@@ -48,7 +48,7 @@ ALL_TESTS = [
     ("T04", "tests/T10_erasure_coding/run.py",
      "RS(9,6) exhaustive threshold: all C(9,6)=84 shard combinations"),
 
-    ("T05", "tests/T_ADVERSARY/run.py",
+    ("T05", "tests/T05_adversary/run.py",
      "Adversarial model: legal subpoena + full CSP cooperation"),
 
     ("T06", "tests/T04_recovery/run.py",
@@ -66,17 +66,14 @@ ALL_TESTS = [
     ("T10", "tests/T12_storage_efficiency/run.py",
      "Storage overhead: NSS-EC vs SSS-on-data vs RS-only"),
 
-    ("T11", "tests/T_COMPARE/run.py",
+    ("T11", "tests/T11_compare/run.py",
      "Comparative baseline: NSS-EC vs Plain S3 vs AES-only vs RS-only"),
 
-    ("T12", "tests/T14_throughput_diagnostic/run.py",
-     "Performance profiling: throughput (upload + download, all pipeline stages)"),
-
-    ("T12b", "tests/T15_memory/run.py",
-     "Memory profiling: tracemalloc + psutil per pipeline stage"),
+    ("T12", "tests/T01_parallel/run.py",
+     "Throughput profiling: parallel vs sequential upload, 10 sizes × 20 reps"),
 
     ("T13", "tests/T13_tcp_rto/run.py",
-     "TCP RTO cliff: discovery → kernel fix attempt (negative) → chunked solution"),
+     "QUIC transport: RTT sweep + stall immunity + stream parallelism"),
 ]
 
 
