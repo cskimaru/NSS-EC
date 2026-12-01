@@ -48,7 +48,6 @@ Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 
 import asyncio
 import os
-import ssl
 import struct
 import threading
 from typing import Optional
@@ -162,8 +161,8 @@ class QUICEndpoint:
     async def __aenter__(self) -> "_NSS_QUICProtocol":
         cfg = QuicConfiguration(is_client=True)
         cfg.alpn_protocols = [ALPN]
-        # Research environment: accept self-signed proxy cert
-        cfg.verify_mode = ssl.CERT_NONE
+        # Load the proxy's self-signed cert as the trusted CA
+        cfg.load_verify_locations(cafile=CERT_FILE)
         cfg.max_datagram_size = 65536
 
         self._cm = connect(
@@ -226,7 +225,8 @@ class SyncQUICEndpoint:
     async def _connect(self):
         cfg = QuicConfiguration(is_client=True)
         cfg.alpn_protocols = [ALPN]
-        cfg.verify_mode = ssl.CERT_NONE
+        # Load the proxy's self-signed cert as the trusted CA
+        cfg.load_verify_locations(cafile=CERT_FILE)
         cfg.max_datagram_size = 65536
         self._cm = connect(
             self.host, self.port,
