@@ -23,7 +23,8 @@ import sys, os, secrets, hashlib, time, subprocess
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../.."))
 
 from core.nss_ec import encode, encode_chunked
-from core.cloud_client import upload_file, upload_file_chunked, download_file, ensure_buckets
+from core.cloud_client import (upload_file, upload_file_chunked,
+                                download_file, download_file_chunked, ensure_buckets)
 from core.results import save
 
 FILE_SIZES_MB = [100, 200, 300, 500, 1000]
@@ -74,7 +75,10 @@ def run_chunked(size_mb: int, rep: int, rtt_ms: int) -> dict:
     upload_file_chunked(file_id, data, chunk_size_mb=CHUNK_MB, parallel=True)
     upload_s = time.perf_counter() - t0
 
-    recovered = download_file(file_id)
+    # Use download_file_chunked — reads the manifest, then reassembles each chunk
+    # download_file() would look for {file_id}/shard_{idx} which doesn't exist for
+    # chunked uploads (stored at {file_id}/chunk_{i:04d}/shard_{idx})
+    recovered = download_file_chunked(file_id)
     return {
         "size_mb": size_mb, "rep": rep, "rtt_ms": rtt_ms,
         "mode": "CHUNKED",

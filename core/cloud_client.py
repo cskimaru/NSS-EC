@@ -242,11 +242,67 @@ def upload_file_chunked(
     chunk_size_mb: float = 4.0,
     parallel: bool = True,
 ) -> dict:
-    """Encode and upload in 4 MB chunks to keep per-chunk stall < RTO_MIN."""
+    """
+    Encode and upload in 4 MB chunks to keep per-chunk stall < RTO_MIN.
+    Stores a manifest at {file_id}/manifest.json so download_file_chunked
+    knows how many chunks to retrieve.
+    """
     from core.nss_ec import encode_chunked
     chunks = encode_chunked(data, chunk_size_mb)
-    all_timings = {"num_chunks": len(chunks), "chunks": []}
+    num_chunks = len(chunks)
+    all_timings = {"num_chunks": num_chunks, "chunks": []}
+
     for i, chunk_result in enumerate(chunks):
         t = upload_file(f"{file_id}/chunk_{i:04d}", chunk_result, parallel)
         all_timings["chunks"].append(t)
+
+    # Store manifest so download knows the chunk count
+    manifest = json.dumps({
+        "num_chunks": num_chunks,
+        "chunk_size_mb": chunk_size_mb,
+        "original_size_bytes": len(data),
+    }).encode()
+    # Write manifest to all 3 CSPs for redundancy
+    for ep in ENDPOINTS:
+        client = _make_client(ep)
+        client.put_object(Bucket=ep["bucket"], Key=f"{file_id}/manifest.json",
+                          Body=io.BytesIO(manifest))
+
     return all_timings
+
+
+def download_file_chunked(
+    file_id: str,
+    available_csps: Optional[list[int]] = None,
+) -> bytes:
+    """
+    Download and reassemble a file uploaded via upload_file_chunked().
+    Reads the manifest first to determine chunk count, then downloads
+    each chunk using the standard download_file() logic.
+    """
+    if available_csps is None:
+        available_csps = list(range(NUM_CSP))
+
+    # Read manifest (try each available CSP until one responds)
+    manifest = None
+    for csp_i in available_csps:
+        try:
+            raw = download_object(ENDPOINTS[csp_i], f"{file_id}/manifest.json")
+            manifest = json.loads(raw)
+            break
+        except Exception:
+            continue
+    if manifest is None:
+        raise RuntimeError(
+            f"download_file_chunked: manifest not found for file_id={file_id!r}. "
+            "Was the file uploaded with upload_file_chunked()?"
+        )
+
+    num_chunks = manifest["num_chunks"]
+    parts = []
+    for i in range(num_chunks):
+        chunk_id = f"{file_id}/chunk_{i:04d}"
+        part = download_file(chunk_id, available_csps=available_csps)
+        parts.append(part)
+
+    return b"".join(parts)
