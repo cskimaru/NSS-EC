@@ -1,26 +1,44 @@
 """
-T08 — Key–Data Mismatch Detection
-Dimension: Cryptographic Sovereignty / Integrity
+T08 — Full-Rotation Key Placement Rule (Cryptographic Sovereignty)
+Dimension: Cryptographic Sovereignty
 
-Target: Confirm full-rotation placement rule: CSP i cannot decrypt its own shards
-  because the AES key for shard[i*3..i*3+2] is held by CSP (i+1)%3.
-  Any attempt to decrypt shard[i] using key stored at CSP i must fail.
+THE NOVEL CONTRIBUTION of NSS-EC.
 
-Method:
-  Upload file → retrieve each CSP's key store → attempt decrypt of same-CSP shards
-  → must raise InvalidTag.
-  Also confirm cross-CSP decryption (CSP (i+1)%3 key on CSP i shards) SUCCEEDS.
-  30 reps × 5 sizes.
+The full-rotation rule:
+  CSP 0 (AWS-Japan)  stores shards 0,1,2  AND holds AES keys for shards 3,4,5 (GCP's)
+  CSP 1 (GCP-APAC)   stores shards 3,4,5  AND holds AES keys for shards 6,7,8 (Azure's)
+  CSP 2 (Azure-US)   stores shards 6,7,8  AND holds AES keys for shards 0,1,2 (AWS's)
 
-Expected: 100% same-CSP decrypt failure, 100% cross-CSP decrypt success.
+This means: no CSP can decrypt its own shards, even with full local access.
+
+Test method (proves the actual stored key placement, not just AES rejection):
+  1. Upload a file via full NSS-EC pipeline (upload_file places keys per rule).
+  2. For each CSP i:
+       a. Download the actual JSON key bundle stored at CSP i
+          (CSP i stores keys_for_csp_{i+1}%3 — keys for the NEXT CSP's shards)
+       b. Use those extracted keys to attempt decryption of CSP i's OWN shards
+          → Must FAIL (wrong shards — CSP i has keys for a different CSP's shards)
+       c. Use those extracted keys to decrypt CSP (i+1)%3's shards
+          → Must SUCCEED (correct placement)
+  3. Prove: CSP i's locally held keys are useless for decrypting CSP i's own data.
+
+This is NOT a trivial AES rejection test. It downloads real key material from
+SeaweedFS and tests whether that specific key material can decrypt the co-located shards.
+
+Expected:
+  - 9/9 same-CSP decrypt attempts fail (using stored keys on wrong shards)
+  - 9/9 cross-CSP decrypt attempts succeed (keys work on the shards they were placed for)
+  - Sovereignty proved: 100% of trials
+
+30 reps × 5 sizes = 150 measurements.
 
 Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 """
 
-import sys, os, secrets, hashlib
+import sys, os, secrets, hashlib, json
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../.."))
 
-from core.nss_ec import encode, decrypt_shard, derive_shard_key, key_owner
+from core.nss_ec import encode, decrypt_shard, derive_shard_key, RS_N, SHARDS_PER_CSP, NUM_CSP
 from core.cloud_client import upload_file, download_object, ensure_buckets, ENDPOINTS
 from core.results import save
 from cryptography.exceptions import InvalidTag
@@ -30,68 +48,105 @@ REPS = 30
 RUN_NUMBER = 1
 
 
-def get_stored_key(file_id: str, csp_idx: int) -> bytes | None:
-    """Retrieve the AES key stored at a given CSP for this file."""
-    try:
-        raw = download_object(ENDPOINTS[csp_idx], f"{file_id}/aes_key_{csp_idx}")
-        return raw  # 32 bytes
-    except Exception:
-        return None
+def download_stored_keys(file_id: str, csp_idx: int) -> dict:
+    """
+    Retrieve the AES key bundle stored AT CSP csp_idx.
+    upload_file() stores keys_for_csp{(csp_idx+1)%3} at CSP csp_idx.
+    So CSP 0 holds keys for CSP 1's shards (3,4,5), etc.
+    Returns {shard_idx_str: key_hex, ...}
+    """
+    next_csp = (csp_idx + 1) % NUM_CSP
+    raw = download_object(ENDPOINTS[csp_idx], f"{file_id}/keys_for_csp{next_csp}")
+    return json.loads(raw)
 
 
 def run_one(size_mb: int, rep: int) -> dict:
     data = secrets.token_bytes(size_mb * 1024 * 1024)
+    orig_hash = hashlib.sha256(data).hexdigest()
     result = encode(data)
     file_id = f"t08-{size_mb}mb-rep{rep}"
+
+    # Upload using full NSS-EC pipeline — this places keys per full-rotation rule
     upload_file(file_id, result, parallel=True)
 
-    same_csp_failures = 0
-    cross_csp_successes = 0
+    same_csp_failures = 0   # using stored keys on own shards — must FAIL
+    cross_csp_successes = 0  # using stored keys on the correct target shards — must SUCCEED
+    details = []
 
-    for csp_idx in range(3):
-        # Shards owned by this CSP
-        shard_indices = [csp_idx * 3, csp_idx * 3 + 1, csp_idx * 3 + 2]
-        # Key owner for these shards is key_owner(shard_indices[0])
-        correct_key_owner = key_owner(shard_indices[0])  # (csp_idx + 1) % 3
+    for csp_idx in range(NUM_CSP):
+        # Shards stored AT this CSP
+        own_shard_indices = [csp_idx * SHARDS_PER_CSP + k for k in range(SHARDS_PER_CSP)]
 
-        # Attempt: use the WRONG key (key stored AT same CSP as the shards)
-        # In full-rotation: CSP i stores keys for CSP (i-1)%3's shards
-        wrong_key_csp = csp_idx  # same CSP as the shard
-        wrong_shard_key = derive_shard_key(result.master_key, shard_indices[0])
-        # Simulate: attacker only has keys stored at their own CSP (shifted)
-        # They try to decrypt shard[csp_idx*3] using their own stored key material
-        # (a different shard's key derivation)
-        fake_key = secrets.token_bytes(32)  # attacker cannot derive correct key
+        # Download the ACTUAL key bundle stored at this CSP from SeaweedFS
+        # This bundle holds keys for the NEXT CSP's shards (not this CSP's own shards)
+        stored_keys = download_stored_keys(file_id, csp_idx)
+        # stored_keys keys are e.g. {"3": "aabbcc...", "4": "...", "5": "..."}  for CSP 0
+        # (keys for shards 3,4,5 which belong to CSP 1)
 
-        for shard_i in shard_indices:
-            # Same-CSP attempt must fail
+        next_csp = (csp_idx + 1) % NUM_CSP
+        target_shard_indices = [next_csp * SHARDS_PER_CSP + k for k in range(SHARDS_PER_CSP)]
+
+        # --- SAME-CSP ATTEMPT: use stored keys on OWN shards — must FAIL ---
+        for own_shard in own_shard_indices:
+            # Pick any stored key from the bundle (they're all for the wrong shards)
+            any_stored_key = bytes.fromhex(next(iter(stored_keys.values())))
             try:
-                decrypt_shard(result.shard_nonces[shard_i],
-                              result.shards[shard_i],
-                              fake_key, shard_i)
-                # Should not reach here
+                # Inject the stored key as if it were the right key for own_shard
+                from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+                aesgcm = AESGCM(any_stored_key)
+                aesgcm.decrypt(result.shard_nonces[own_shard],
+                               result.shards[own_shard], None)
+                # Reaching here means decryption succeeded — VIOLATION
+                details.append({
+                    "csp": csp_idx,
+                    "shard": own_shard,
+                    "attempt": "same-csp",
+                    "outcome": "VIOLATION"
+                })
             except (InvalidTag, Exception):
                 same_csp_failures += 1
+                details.append({
+                    "csp": csp_idx,
+                    "shard": own_shard,
+                    "attempt": "same-csp",
+                    "outcome": "fail-as-expected"
+                })
 
-            # Cross-CSP attempt: use the CORRECT key from the correct CSP
-            correct_key = derive_shard_key(result.master_key, shard_i)
+        # --- CROSS-CSP ATTEMPT: use stored keys on the target shards — must SUCCEED ---
+        for target_shard in target_shard_indices:
+            stored_key = bytes.fromhex(stored_keys[str(target_shard)])
             try:
-                plaintext = decrypt_shard(result.shard_nonces[shard_i],
-                                          result.shards[shard_i],
-                                          result.master_key, shard_i)
-                if plaintext:
+                from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+                aesgcm = AESGCM(stored_key)
+                plaintext_shard = aesgcm.decrypt(result.shard_nonces[target_shard],
+                                                  result.shards[target_shard], None)
+                if plaintext_shard:
                     cross_csp_successes += 1
-            except Exception:
-                pass
+                    details.append({
+                        "csp": csp_idx,
+                        "shard": target_shard,
+                        "attempt": "cross-csp",
+                        "outcome": "success-as-expected"
+                    })
+            except (InvalidTag, Exception) as e:
+                details.append({
+                    "csp": csp_idx,
+                    "shard": target_shard,
+                    "attempt": "cross-csp",
+                    "outcome": f"UNEXPECTED-FAIL: {e}"
+                })
+
+    placement_rule_holds = (same_csp_failures == 9 and cross_csp_successes == 9)
 
     return {
         "size_mb": size_mb,
         "rep": rep,
-        "same_csp_failures": same_csp_failures,
-        "same_csp_total": 9,  # 3 CSPs × 3 shards
-        "cross_csp_successes": cross_csp_successes,
+        "same_csp_failures": same_csp_failures,       # want 9 (3 CSPs × 3 shards)
+        "same_csp_total": 9,
+        "cross_csp_successes": cross_csp_successes,   # want 9
         "cross_csp_total": 9,
-        "placement_rule_holds": same_csp_failures == 9,
+        "placement_rule_holds": placement_rule_holds,
+        "details": details,
     }
 
 
@@ -107,13 +162,26 @@ if __name__ == "__main__":
             records.append(r)
             if r["placement_rule_holds"]:
                 placement_hold_count += 1
-            print(f"      same_csp_fail={r['same_csp_failures']}/9  "
-                  f"cross_csp_ok={r['cross_csp_successes']}/9  "
-                  f"rule={'HOLDS' if r['placement_rule_holds'] else 'VIOLATED'}")
+            print(
+                f"      same-CSP-fail={r['same_csp_failures']}/9  "
+                f"cross-CSP-ok={r['cross_csp_successes']}/9  "
+                f"rule={'HOLDS' if r['placement_rule_holds'] else 'VIOLATED !!!'}"
+            )
+            if not r["placement_rule_holds"]:
+                for d in r["details"]:
+                    if d["outcome"] not in ("fail-as-expected", "success-as-expected"):
+                        print(f"        >>> {d}")
 
     total = len(records)
     save("T08_key_mismatch", RUN_NUMBER, {
         "measurements": records,
         "placement_rule_hold_pct": round(placement_hold_count / total * 100, 2),
+        "note": (
+            "Keys downloaded from real SeaweedFS storage. "
+            "same-CSP failures prove co-located keys cannot decrypt co-located shards. "
+            "cross-CSP successes prove keys work for the shards they are placed for."
+        ),
     })
     print(f"\nT08 complete — full-rotation rule held in {placement_hold_count}/{total} trials")
+    if placement_hold_count < total:
+        print("  WARNING: Some trials VIOLATED the placement rule — check detail logs!")
