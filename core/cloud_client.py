@@ -35,11 +35,11 @@ from core.quic_transport import SyncQUICEndpoint
 # QUIC endpoint definitions — mirrors SeaweedFS bucket layout
 # ---------------------------------------------------------------------------
 ENDPOINTS = [
-    {"name": "AWS-Japan", "quic_host": "127.0.0.1", "quic_port": 14433,
+    {"name": "AWS-Japan", "quic_host": "133.16.241.60", "quic_port": 14433,
      "bucket": "nss-aws"},
-    {"name": "GCP-APAC",  "quic_host": "127.0.0.1", "quic_port": 14434,
+    {"name": "GCP-APAC",  "quic_host": "133.16.241.60", "quic_port": 14434,
      "bucket": "nss-gcp"},
-    {"name": "Azure-US",  "quic_host": "127.0.0.1", "quic_port": 14435,
+    {"name": "Azure-US",  "quic_host": "133.16.241.60", "quic_port": 14435,
      "bucket": "nss-azure"},
 ]
 
