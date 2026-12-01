@@ -30,6 +30,7 @@ Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 """
 
 import sys
+import os
 import subprocess
 import time
 import argparse
@@ -82,7 +83,7 @@ def run_test(test_id: str, script: str, description: str) -> bool:
     print(f"  {test_id}: {description}")
     print(f"{'='*70}")
     t0 = time.time()
-    result = subprocess.run([sys.executable, script], cwd="/home/claude/nss-ec")
+    result = subprocess.run([sys.executable, script], cwd=os.path.dirname(os.path.abspath(__file__)))
     elapsed = time.time() - t0
     status = "PASS" if result.returncode == 0 else "FAIL"
     print(f"\n  [{status}] {test_id} completed in {elapsed:.1f}s")
