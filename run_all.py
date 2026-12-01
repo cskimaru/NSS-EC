@@ -54,7 +54,7 @@ ALL_TESTS = [
     ("T06", "tests/T04_recovery/run.py",
      "Single CSP failure: recovery from any one provider going offline"),
 
-    ("T07", "tests/T13_cascading_failure/run.py",
+    ("T07", "tests/T07_cascading_failure/run.py",
      "Cascading failure: 3 sequential CSP failures, all data recovered"),
 
     ("T08", "tests/T11_rekeying/run.py",
