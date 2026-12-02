@@ -48,19 +48,73 @@ Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 
 import asyncio
 import os
+import socket as _socket
 import struct
 import threading
+from contextlib import asynccontextmanager
 from typing import Optional
 
-from aioquic.asyncio import connect
 from aioquic.asyncio.protocol import QuicConnectionProtocol
 from aioquic.quic.configuration import QuicConfiguration
+from aioquic.quic.connection import QuicConnection
 from aioquic.quic.events import StreamDataReceived
 
 ALPN    = "nss-ec-quic/1"
 TIMEOUT = 30.0  # seconds per operation
 
 CERT_FILE = os.path.join(os.path.dirname(__file__), "..", "infra", "quic_proxy.crt")
+
+
+# ---------------------------------------------------------------------------
+# IPv4-forced connect() — replaces aioquic.asyncio.connect()
+#
+# aioquic's built-in connect() hardcodes AF_INET6 (dual-stack intent).
+# On machines with IPv6 disabled, the socket binds to :: silently, the IPv4
+# address is mapped to ::ffff:x.x.x.x, and sendto fails without error.
+# Zero UDP packets reach the server → ConnectionTerminated → ConnectionError.
+#
+# This replacement creates AF_INET only and passes a plain (host, port) addr.
+# API-compatible with aioquic's connect(): same __aenter__/__aexit__ shape.
+# ---------------------------------------------------------------------------
+@asynccontextmanager
+async def _connect_ipv4(host: str, port: int, *,
+                        configuration: QuicConfiguration,
+                        create_protocol=QuicConnectionProtocol):
+    loop = asyncio.get_running_loop()
+
+    # Resolve — force AF_INET so addr is always a 2-tuple (ip, port)
+    infos = await loop.getaddrinfo(host, port,
+                                   family=_socket.AF_INET,
+                                   type=_socket.SOCK_DGRAM)
+    addr = infos[0][4]  # ('127.0.0.1', 14433)
+
+    # TLS server name for ClientHello
+    if configuration.server_name is None:
+        configuration.server_name = host
+
+    # QUIC connection object (client mode)
+    connection = QuicConnection(
+        configuration=configuration,
+        session_ticket_handler=None,
+        token_handler=None,
+    )
+
+    # IPv4 UDP socket — no IPv6 involved at all
+    sock = _socket.socket(_socket.AF_INET, _socket.SOCK_DGRAM)
+    sock.bind(("0.0.0.0", 0))
+
+    transport, protocol = await loop.create_datagram_endpoint(
+        lambda: create_protocol(connection, stream_handler=None),
+        sock=sock,
+    )
+    try:
+        protocol.connect(addr, transmit=True)
+        await protocol.wait_connected()
+        yield protocol
+    finally:
+        protocol.close()
+        await protocol.wait_closed()
+        transport.close()
 
 OP_PUT    = 0x01
 OP_GET    = 0x02
@@ -163,7 +217,7 @@ class QUICEndpoint:
         cfg.alpn_protocols = [ALPN]
         cfg.max_datagram_size = 65536
 
-        self._cm = connect(
+        self._cm = _connect_ipv4(
             self.host, self.port,
             configuration=cfg,
             create_protocol=_NSS_QUICProtocol,
@@ -224,7 +278,7 @@ class SyncQUICEndpoint:
         cfg = QuicConfiguration(is_client=True, cafile=CERT_FILE)
         cfg.alpn_protocols = [ALPN]
         cfg.max_datagram_size = 65536
-        self._cm = connect(
+        self._cm = _connect_ipv4(
             self.host, self.port,
             configuration=cfg,
             create_protocol=_NSS_QUICProtocol,
