@@ -60,7 +60,7 @@ from aioquic.quic.connection import QuicConnection
 from aioquic.quic.events import StreamDataReceived
 
 ALPN    = "nss-ec-quic/1"
-TIMEOUT = 30.0  # seconds per operation
+TIMEOUT = 120.0  # seconds per operation
 
 CERT_FILE = os.path.join(os.path.dirname(__file__), "..", "infra", "quic_proxy.crt")
 

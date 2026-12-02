@@ -25,6 +25,9 @@ import time
 import concurrent.futures
 from typing import Optional
 
+import boto3
+from botocore.config import Config
+
 from core.nss_ec import (
     RS_N, NUM_CSP, SHARDS_PER_CSP, key_owner,
     EncodeResult, encode, decode, derive_shard_key, NONCE_LEN,
@@ -32,21 +35,48 @@ from core.nss_ec import (
 from core.quic_transport import SyncQUICEndpoint
 
 # ---------------------------------------------------------------------------
-# QUIC endpoint definitions — mirrors SeaweedFS bucket layout
+# QUIC endpoint definitions — mirrors MinIO bucket layout
+# Data-plane: QUIC via proxies at 127.0.0.1:14433/14434/14435
+# Admin-plane: direct boto3/S3 to MinIO at 133.16.241.50:9000/9010/9020
+#   (used for LIST, migration, storage measurement, comparison benchmarks only)
 # ---------------------------------------------------------------------------
 ENDPOINTS = [
     {"name": "AWS-Japan", "quic_host": "127.0.0.1", "quic_port": 14433,
-     "bucket": "nss-aws"},
+     "bucket": "nss-aws",
+     "s3_url": "http://133.16.241.50:9000",
+     "s3_access_key": "minioadmin-aws", "s3_secret_key": "NestedSSS_AWS_2025!"},
     {"name": "GCP-APAC",  "quic_host": "127.0.0.1", "quic_port": 14434,
-     "bucket": "nss-gcp"},
+     "bucket": "nss-gcp",
+     "s3_url": "http://133.16.241.50:9010",
+     "s3_access_key": "minioadmin-gcp", "s3_secret_key": "NestedSSS_GCP_2025!"},
     {"name": "Azure-US",  "quic_host": "127.0.0.1", "quic_port": 14435,
-     "bucket": "nss-azure"},
+     "bucket": "nss-azure",
+     "s3_url": "http://133.16.241.50:9020",
+     "s3_access_key": "minioadmin-azure", "s3_secret_key": "NestedSSS_Azure_2025!"},
 ]
+
+_S3_CFG = Config(max_pool_connections=20, connect_timeout=5, read_timeout=60,
+                 retries={"max_attempts": 2, "mode": "adaptive"})
 
 
 def _make_endpoint(ep: dict) -> SyncQUICEndpoint:
-    """Open a synchronous QUIC connection to one CSP proxy."""
+    """Open a synchronous QUIC connection to one CSP proxy (data-plane)."""
     return SyncQUICEndpoint(ep["quic_host"], ep["quic_port"])
+
+
+def _make_client(ep: dict):
+    """
+    Direct boto3/S3 client to MinIO (admin-plane: LIST, migration, benchmarks).
+    NOT for the main data path — use _make_endpoint / upload_file / download_file.
+    """
+    return boto3.client(
+        "s3",
+        endpoint_url=ep["s3_url"],
+        aws_access_key_id=ep["s3_access_key"],
+        aws_secret_access_key=ep["s3_secret_key"],
+        region_name="us-east-1",
+        config=_S3_CFG,
+    )
 
 
 def ensure_buckets():
