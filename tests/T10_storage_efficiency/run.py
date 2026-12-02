@@ -77,7 +77,7 @@ if __name__ == "__main__":
                   f"total_stored={r['total_bytes']//1024//1024}MB  "
                   f"overhead={r['overhead_ratio']:.3f}×")
 
-    save("T12_storage_efficiency", RUN_NUMBER, {
+    save("T10_storage_efficiency", RUN_NUMBER, {
         "measurements": records,
         "mean_overhead_ratio": round(
             sum(r["overhead_ratio"] for r in records) / len(records), 4),

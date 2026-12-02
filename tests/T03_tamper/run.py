@@ -122,7 +122,7 @@ if __name__ == "__main__":
                 print(f"      shard {r['corrupted_shard']}: {status}")
 
     total = len(all_records)
-    save("T06_tamper", RUN_NUMBER, {
+    save("T03_tamper", RUN_NUMBER, {
         "measurements": all_records,
         "total": total,
         "detection_rate_pct": round(detected_count / total * 100, 2),

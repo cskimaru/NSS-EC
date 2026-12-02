@@ -58,5 +58,5 @@ if __name__ == "__main__":
                 records.append(r)
                 print(f"      throughput={r['throughput_mb_s']} MB/s  upload={r['upload_s']}s")
 
-    save("T01_parallel", RUN_NUMBER, {"measurements": records, "total": len(records)})
+    save("T12_parallel", RUN_NUMBER, {"measurements": records, "total": len(records)})
     print(f"\nT01 complete — {len(records)} measurements saved.")

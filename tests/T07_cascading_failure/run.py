@@ -84,7 +84,7 @@ if __name__ == "__main__":
                       f"{'PASS' if r['correct_behaviour'] else 'FAIL'}")
 
     total = len(records)
-    save("T13_cascading_failure", RUN_NUMBER, {
+    save("T07_cascading_failure", RUN_NUMBER, {
         "measurements": records,
         "correct_behaviour_pct": round(correct_count / total * 100, 2),
     })

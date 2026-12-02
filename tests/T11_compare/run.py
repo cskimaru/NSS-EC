@@ -320,7 +320,7 @@ if __name__ == "__main__":
                 "count": len(arch_records),
             }
 
-    save("T_COMPARE", RUN_NUMBER, {
+    save("T11_compare", RUN_NUMBER, {
         "measurements": records,
         "summary_by_arch": summary,
         "total": len(records),

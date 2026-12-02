@@ -318,7 +318,7 @@ if __name__ == "__main__":
             )
 
     total = len(records)
-    save("T_ADVERSARY", RUN_NUMBER, {
+    save("T05_adversary", RUN_NUMBER, {
         "measurements": records,
         "sovereignty_held_pct": round(sovereignty_count / total * 100, 2),
         "threshold_correct_pct": round(threshold_correct_count / total * 100, 2),

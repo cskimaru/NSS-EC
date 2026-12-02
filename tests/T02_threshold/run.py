@@ -171,7 +171,7 @@ if __name__ == "__main__":
     total_k1 = REPS * 3
     total_k2 = REPS * 3
     total_k3 = REPS
-    save("T07_threshold", RUN_NUMBER, {
+    save("T02_threshold", RUN_NUMBER, {
         "measurements": records,
         "k1_success_rate_pct": round(summary["k1_success"] / total_k1 * 100, 2),
         "k2_success_rate_pct": round(summary["k2_success"] / total_k2 * 100, 2),

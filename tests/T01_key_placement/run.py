@@ -181,7 +181,7 @@ if __name__ == "__main__":
                         print(f"        >>> {d}")
 
     total = len(records)
-    save("T08_key_mismatch", RUN_NUMBER, {
+    save("T01_key_placement", RUN_NUMBER, {
         "measurements": records,
         "placement_rule_hold_pct": round(placement_hold_count / total * 100, 2),
         "note": (

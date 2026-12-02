@@ -204,7 +204,7 @@ if __name__ == "__main__":
                     print("        *** WARNING: New shares uploaded but don't work ***")
 
     total = len(records)
-    save("T11_rekeying", RUN_NUMBER, {
+    save("T08_rekeying", RUN_NUMBER, {
         "measurements": records,
         "rekey_success_pct": round(success / total * 100, 2),
         "methodology_note": (

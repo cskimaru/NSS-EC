@@ -66,7 +66,7 @@ if __name__ == "__main__":
                 print(f"      hash_match={r['hash_match']}  recovery={r['recovery_s']}s")
 
     total = len(records)
-    save("T04_recovery", RUN_NUMBER, {
+    save("T06_recovery", RUN_NUMBER, {
         "measurements": records,
         "total": total,
         "success_rate_pct": round(success / total * 100, 2),

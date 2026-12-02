@@ -37,40 +37,40 @@ import argparse
 
 # Ordered test registry — T01 through T13
 ALL_TESTS = [
-    ("T01", "tests/T08_key_mismatch/run.py",
+    ("T01", "tests/T01_key_placement/run.py",
      "Full-rotation key placement rule [novel contribution]"),
 
-    ("T02", "tests/T07_threshold/run.py",
+    ("T02", "tests/T02_threshold/run.py",
      "Shamir threshold: k=2 passes, k=1 fails (Shamir layer isolated)"),
 
-    ("T03", "tests/T06_tamper/run.py",
+    ("T03", "tests/T03_tamper/run.py",
      "Integrity: AES-256-GCM tamper detection (all 9 shards per trial)"),
 
-    ("T04", "tests/T10_erasure_coding/run.py",
+    ("T04", "tests/T04_erasure_coding/run.py",
      "RS(9,6) exhaustive threshold: all C(9,6)=84 shard combinations"),
 
     ("T05", "tests/T05_adversary/run.py",
      "Adversarial model: legal subpoena + full CSP cooperation"),
 
-    ("T06", "tests/T04_recovery/run.py",
+    ("T06", "tests/T06_recovery/run.py",
      "Single CSP failure: recovery from any one provider going offline"),
 
     ("T07", "tests/T07_cascading_failure/run.py",
      "Cascading failure: 3 sequential CSP failures, all data recovered"),
 
-    ("T08", "tests/T11_rekeying/run.py",
+    ("T08", "tests/T08_rekeying/run.py",
      "Proactive rekeying: old shares blocked, new shares reconstruct correctly"),
 
     ("T09", "tests/T09_provider_replacement/run.py",
      "Provider replacement: live migration without plaintext exposure"),
 
-    ("T10", "tests/T12_storage_efficiency/run.py",
+    ("T10", "tests/T10_storage_efficiency/run.py",
      "Storage overhead: NSS-EC vs SSS-on-data vs RS-only"),
 
     ("T11", "tests/T11_compare/run.py",
      "Comparative baseline: NSS-EC vs Plain S3 vs AES-only vs RS-only"),
 
-    ("T12", "tests/T01_parallel/run.py",
+    ("T12", "tests/T12_parallel/run.py",
      "Throughput profiling: parallel vs sequential upload, 10 sizes × 20 reps"),
 
     ("T13", "tests/T13_tcp_rto/run.py",

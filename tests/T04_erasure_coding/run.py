@@ -83,7 +83,7 @@ if __name__ == "__main__":
                   f"{'PASS' if r['rs_threshold_proven'] else 'FAIL'}")
 
     total = len(records)
-    save("T10_erasure_coding", RUN_NUMBER, {
+    save("T04_erasure_coding", RUN_NUMBER, {
         "measurements": records,
         "threshold_proven_pct": round(proven / total * 100, 2),
     })
