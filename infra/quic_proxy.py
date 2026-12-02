@@ -160,7 +160,6 @@ async def main(quic_host: str, quic_port: int, s3_url: str, bucket: str,
     cfg = QuicConfiguration(is_client=False)
     cfg.load_cert_chain(CERT, KEY)
     cfg.alpn_protocols = [ALPN]
-    cfg.max_datagram_size = 65536
 
     def make_protocol(*args, **kwargs):
         return ProxyProtocol(*args, s3_client=s3, bucket=bucket, **kwargs)

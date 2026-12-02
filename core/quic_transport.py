@@ -215,7 +215,6 @@ class QUICEndpoint:
     async def __aenter__(self) -> "_NSS_QUICProtocol":
         cfg = QuicConfiguration(is_client=True, cafile=CERT_FILE)
         cfg.alpn_protocols = [ALPN]
-        cfg.max_datagram_size = 65536
 
         self._cm = _connect_ipv4(
             self.host, self.port,
@@ -277,7 +276,6 @@ class SyncQUICEndpoint:
     async def _connect(self):
         cfg = QuicConfiguration(is_client=True, cafile=CERT_FILE)
         cfg.alpn_protocols = [ALPN]
-        cfg.max_datagram_size = 65536
         self._cm = _connect_ipv4(
             self.host, self.port,
             configuration=cfg,
