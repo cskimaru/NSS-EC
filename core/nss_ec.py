@@ -83,7 +83,13 @@ def shamir_split_key(master_key: bytes) -> list[tuple[int,int]]:
 
 def shamir_reconstruct_key(shares: list[tuple[int,int]]) -> bytes:
     secret_int = _shamir_reconstruct(shares, SHAMIR_PRIME)
-    return secret_int.to_bytes(AES_KEY_LEN, 'big')
+    # With k >= SHAMIR_K shares, Lagrange recovers the original 256-bit secret
+    # and secret_int fits in AES_KEY_LEN bytes exactly.
+    # With k < SHAMIR_K shares (T02 k=1 test), the result is a raw GF(M521)
+    # element up to 521 bits.  Truncate to AES_KEY_LEN bytes: the truncated
+    # value is still cryptographically unpredictable, so AES-GCM will raise
+    # InvalidTag and Hamming-distance analysis of wrong keys remains valid.
+    return (secret_int % (1 << (AES_KEY_LEN * 8))).to_bytes(AES_KEY_LEN, 'big')
 
 
 # ---------------------------------------------------------------------------
