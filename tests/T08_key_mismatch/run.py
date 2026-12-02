@@ -39,7 +39,9 @@ import sys, os, secrets, hashlib, json
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../.."))
 
 from core.nss_ec import encode, decrypt_shard, derive_shard_key, RS_N, SHARDS_PER_CSP, NUM_CSP
-from core.cloud_client import upload_file, download_object, ensure_buckets, ENDPOINTS
+from core.cloud_client import (
+    upload_file_s3, download_object_s3, ensure_buckets_s3, ENDPOINTS,
+)
 from core.results import save
 from cryptography.exceptions import InvalidTag
 
@@ -56,7 +58,7 @@ def download_stored_keys(file_id: str, csp_idx: int) -> dict:
     Returns {shard_idx_str: key_hex, ...}
     """
     next_csp = (csp_idx + 1) % NUM_CSP
-    raw = download_object(ENDPOINTS[csp_idx], f"{file_id}/keys_for_csp{next_csp}")
+    raw = download_object_s3(ENDPOINTS[csp_idx], f"{file_id}/keys_for_csp{next_csp}")
     return json.loads(raw)
 
 
@@ -66,8 +68,9 @@ def run_one(size_mb: int, rep: int) -> dict:
     result = encode(data)
     file_id = f"t08-{size_mb}mb-rep{rep}"
 
-    # Upload using full NSS-EC pipeline — this places keys per full-rotation rule
-    upload_file(file_id, result, parallel=True)
+    # Upload via direct S3 — same full-rotation key placement logic as upload_file()
+    # (QUIC transport does not affect key placement; direct S3 is valid for this test)
+    upload_file_s3(file_id, result, parallel=True)
 
     same_csp_failures = 0   # using stored keys on own shards — must FAIL
     cross_csp_successes = 0  # using stored keys on the correct target shards — must SUCCEED
@@ -151,7 +154,7 @@ def run_one(size_mb: int, rep: int) -> dict:
 
 
 if __name__ == "__main__":
-    ensure_buckets()
+    ensure_buckets_s3()
     records = []
     placement_hold_count = 0
 

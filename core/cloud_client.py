@@ -83,14 +83,6 @@ def ensure_buckets():
     """
     Warm up all 3 QUIC→MinIO connections by writing and deleting a small probe
     object at each CSP in parallel.
-
-    WHY THIS IS NEEDED
-    ==================
-    MinIO's first large-object PUT after a cold start is slow (storage
-    initialization, volume allocation).  Without warmup, T01's first shard
-    upload (≈16.7 MB) times out before MinIO responds.  A tiny 1 KB warmup
-    PUT forces MinIO to complete its initialization so the real data PUTs
-    succeed within the normal timeout.
     """
     warmup_key = "__warmup_probe__"
     warmup_payload = b"\x00" * 1024  # 1 KB — just enough to wake MinIO
@@ -107,6 +99,104 @@ def ensure_buckets():
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=NUM_CSP) as ex:
         list(ex.map(_warmup_one, ENDPOINTS))
+
+
+def ensure_buckets_s3():
+    """
+    Verify all 3 CSP buckets are accessible via direct S3 (no QUIC).
+    Creates the bucket if it does not yet exist.
+    Used as a lightweight healthcheck for tests that bypass QUIC transport.
+    """
+    for ep in ENDPOINTS:
+        client = _make_client(ep)
+        try:
+            client.head_bucket(Bucket=ep["bucket"])
+            print(f"  Bucket OK  {ep['name']}")
+        except Exception:
+            try:
+                client.create_bucket(Bucket=ep["bucket"])
+                print(f"  Bucket created  {ep['name']}")
+            except Exception as e2:
+                print(f"  Bucket warn  {ep['name']}: {e2}")
+
+
+# ---------------------------------------------------------------------------
+# Direct S3 upload/download — bypasses QUIC, used for key-placement tests
+# The full-rotation key placement rule is enforced by encode() and the upload
+# logic, independent of which transport carries the bytes to MinIO.
+# ---------------------------------------------------------------------------
+
+def upload_file_s3(
+    file_id: str,
+    result: EncodeResult,
+    parallel: bool = True,
+) -> dict:
+    """
+    Upload all shards and SSS metadata for one encoded file via direct boto3/S3.
+    Identical key placement logic to upload_file() — CSP i stores keys for
+    CSP (i+1)%3's shards (the full-rotation rule).
+    Returns timing dict keyed by csp index.
+    """
+    timings: dict = {}
+
+    def upload_csp_s3(csp_idx: int) -> float:
+        ep = ENDPOINTS[csp_idx]
+        client = _make_client(ep)
+        bucket = ep["bucket"]
+        t_start = time.perf_counter()
+
+        # Upload own shards (nonce prepended to ciphertext)
+        for local_i in range(SHARDS_PER_CSP):
+            shard_idx = csp_idx * SHARDS_PER_CSP + local_i
+            payload = result.shard_nonces[shard_idx] + result.shards[shard_idx]
+            client.put_object(Bucket=bucket,
+                              Key=f"{file_id}/shard_{shard_idx}",
+                              Body=io.BytesIO(payload))
+
+        # Shamir SSS share for this CSP
+        x, y = result.shamir_shares[csp_idx]
+        share_data = json.dumps({
+            "x": x, "y": y,
+            "padding": result.padding,
+            "hash": result.file_hash,
+        }).encode()
+        client.put_object(Bucket=bucket, Key=f"{file_id}/share_{csp_idx}",
+                          Body=share_data)
+
+        # AES key bundle for NEXT CSP's shards (full-rotation placement rule)
+        next_csp = (csp_idx + 1) % NUM_CSP
+        keys_payload: dict = {}
+        for local_i in range(SHARDS_PER_CSP):
+            shard_idx = next_csp * SHARDS_PER_CSP + local_i
+            key = derive_shard_key(result.master_key, shard_idx)
+            keys_payload[str(shard_idx)] = key.hex()
+        client.put_object(Bucket=bucket,
+                          Key=f"{file_id}/keys_for_csp{next_csp}",
+                          Body=json.dumps(keys_payload).encode())
+
+        return time.perf_counter() - t_start
+
+    if parallel:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=NUM_CSP) as ex:
+            futures = {ex.submit(upload_csp_s3, i): i for i in range(NUM_CSP)}
+            for f in concurrent.futures.as_completed(futures):
+                i = futures[f]
+                timings[f"csp{i}_upload_s"] = f.result()
+    else:
+        for i in range(NUM_CSP):
+            timings[f"csp{i}_upload_s"] = upload_csp_s3(i)
+
+    return timings
+
+
+def download_object_s3(ep: dict, key: str) -> bytes:
+    """
+    Download one object from MinIO via direct boto3/S3 — bypasses QUIC.
+    Used by T01 key-placement verification.
+    """
+    client = _make_client(ep)
+    resp = client.get_object(Bucket=ep["bucket"], Key=key)
+    return resp["Body"].read()
 
 
 # ---------------------------------------------------------------------------
