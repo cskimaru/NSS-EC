@@ -27,7 +27,7 @@ import sys, os, secrets
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../.."))
 
 from core.nss_ec import encode, NONCE_LEN
-from core.cloud_client import upload_file, download_file, ensure_buckets, _make_client, ENDPOINTS
+from core.cloud_client import upload_file, download_file, ensure_buckets, _make_endpoint, ENDPOINTS
 from core.results import save
 from cryptography.exceptions import InvalidTag
 
@@ -36,37 +36,34 @@ REPS = 10          # 10 reps × 5 sizes × 9 shards = 450 tamper tests
 RUN_NUMBER = 1
 
 
-def _csp_for_shard(shard_idx: int) -> tuple:
-    """Return (csp_idx, client, bucket) for the given shard."""
-    csp_idx = shard_idx // 3
-    client = _make_client(ENDPOINTS[csp_idx])
-    bucket = ENDPOINTS[csp_idx]["bucket"]
-    return csp_idx, client, bucket
+def _ep_for_shard(shard_idx: int) -> dict:
+    """Return QUIC endpoint dict for the given shard."""
+    return ENDPOINTS[shard_idx // 3]
 
 
 def corrupt_shard(file_id: str, shard_idx: int) -> bytes:
     """
-    Flip one byte in the ciphertext portion of the stored shard on SeaweedFS.
+    Flip one byte in the ciphertext portion of the stored shard.
     Returns original payload so it can be restored after the test.
     """
-    _, client, bucket = _csp_for_shard(shard_idx)
+    ep = _ep_for_shard(shard_idx)
     key = f"{file_id}/shard_{shard_idx}"
-
-    obj = client.get_object(Bucket=bucket, Key=key)
-    original = obj["Body"].read()
-    corrupted = bytearray(original)
-    # Flip byte at NONCE_LEN + 10 (inside ciphertext, well after nonce + GCM tag start)
-    pos = NONCE_LEN + 10
-    corrupted[pos] ^= 0xFF
-    client.put_object(Bucket=bucket, Key=key, Body=bytes(corrupted))
+    with _make_endpoint(ep) as client:
+        original = client.get(key)
+        corrupted = bytearray(original)
+        # Flip byte at NONCE_LEN + 10 (inside ciphertext, after nonce + GCM tag start)
+        pos = NONCE_LEN + 10
+        corrupted[pos] ^= 0xFF
+        client.put(key, bytes(corrupted))
     return original  # caller restores this
 
 
 def restore_shard(file_id: str, shard_idx: int, original: bytes):
     """Put the original shard bytes back after the tamper test."""
-    _, client, bucket = _csp_for_shard(shard_idx)
+    ep = _ep_for_shard(shard_idx)
     key = f"{file_id}/shard_{shard_idx}"
-    client.put_object(Bucket=bucket, Key=key, Body=original)
+    with _make_endpoint(ep) as client:
+        client.put(key, original)
 
 
 def run_one(size_mb: int, rep: int) -> list[dict]:
