@@ -1,5 +1,5 @@
 """
-T07 — Shamir Threshold Proof
+T02 — Shamir Threshold Proof
 Dimension: Cryptographic Sovereignty
 
 Target: Prove k=2 threshold: any 2 shares reconstruct master key; any 1 share fails.
@@ -162,7 +162,7 @@ if __name__ == "__main__":
         k1_ok = (summary["k1_success"] == 0)
         k2_ok = (summary["k2_success"] == rep * 3)
         k3_ok = (summary["k3_success"] == rep)
-        print(f"T07 | rep {rep}/{REPS}  "
+        print(f"T02 | rep {rep}/{REPS}  "
               f"k1_breach={summary['k1_success']}(want 0)  "
               f"k2_ok={summary['k2_success']}/{rep*3}  "
               f"k3_ok={summary['k3_success']}/{rep}  "
@@ -182,7 +182,7 @@ if __name__ == "__main__":
             "This isolates the two thresholds as independent security properties."
         ),
     })
-    print(f"\nT07 complete")
+    print(f"\nT02 complete")
     print(f"  k=1 (must fail):    {summary['k1_success']}/{total_k1} succeeded — "
           f"PASS: {summary['k1_success'] == 0}")
     print(f"  k=2 (must succeed): {summary['k2_success']}/{total_k2} succeeded — "
