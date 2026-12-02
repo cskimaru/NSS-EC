@@ -72,17 +72,16 @@ def build_stored_keys(result, csp_idx: int) -> dict:
     return keys
 
 
-def build_needed_keys(result, csp_idx: int) -> dict:
+def provider_holding_needed_keys(csp_idx: int) -> int:
     """
-    The keys CSP i would NEED to decrypt its own shards.
-    CSP i stores shards [i*3 .. i*3+2], so it needs keys for those exact indices.
-    Returns {shard_idx: key_bytes}
+    By the full-rotation rule, the keys CSP i needs to decrypt its own shards
+    are held by CSP (i+2)%3 — the previous CSP in the rotation.
+      CSP 0 needs keys for shards 0,1,2 → held by CSP 2
+      CSP 1 needs keys for shards 3,4,5 → held by CSP 0
+      CSP 2 needs keys for shards 6,7,8 → held by CSP 1
+    This function returns the index of the CSP that actually holds those keys.
     """
-    keys = {}
-    for local_i in range(SHARDS_PER_CSP):
-        shard_idx = csp_idx * SHARDS_PER_CSP + local_i
-        keys[shard_idx] = derive_shard_key(result.master_key, shard_idx)
-    return keys
+    return (csp_idx + 2) % NUM_CSP
 
 
 def run_one(size_mb: int, rep: int) -> dict:
@@ -97,21 +96,30 @@ def run_one(size_mb: int, rep: int) -> dict:
     avg_shard_size_bytes = sum(len(s) for s in result.shards) / len(result.shards)
 
     # --- Hamming distance: key bit independence measurement ---
+    # Build all three CSPs' key bundles up front
+    all_held_keys = {i: build_stored_keys(result, i) for i in range(NUM_CSP)}
+
     all_hamming = []  # all 27 pair distances this trial
     per_csp_hamming = {}
 
     for csp_idx in range(NUM_CSP):
-        held_keys  = build_stored_keys(result, csp_idx)   # keys CSP i HOLDS
-        needed_keys = build_needed_keys(result, csp_idx)  # keys CSP i NEEDS
+        # Keys THIS CSP holds (for the next CSP's shards)
+        my_keys = all_held_keys[csp_idx]
+
+        # Keys THIS CSP needs are held by provider_holding_needed_keys(csp_idx)
+        # e.g. CSP 0 needs shards 0,1,2 decrypted → those keys live at CSP 2
+        source_csp = provider_holding_needed_keys(csp_idx)
+        needed_keys = all_held_keys[source_csp]
 
         csp_distances = []
-        for held_shard, held_key in held_keys.items():
-            for needed_shard, needed_key in needed_keys.items():
-                dist = hamming_bits(held_key, needed_key)
+        for _, my_key in my_keys.items():
+            for _, needed_key in needed_keys.items():
+                dist = hamming_bits(my_key, needed_key)
                 csp_distances.append(dist)
                 all_hamming.append(dist)
 
         per_csp_hamming[csp_idx] = {
+            "needs_keys_from_csp": source_csp,   # explicit: which CSP holds the needed keys
             "hamming_min":  min(csp_distances),
             "hamming_max":  max(csp_distances),
             "hamming_mean": round(sum(csp_distances) / len(csp_distances), 2),
@@ -129,14 +137,14 @@ def run_one(size_mb: int, rep: int) -> dict:
 
     for csp_idx in range(NUM_CSP):
         own_shard_indices = [csp_idx * SHARDS_PER_CSP + k for k in range(SHARDS_PER_CSP)]
-        stored_keys = build_stored_keys(result, csp_idx)
+        my_keys = all_held_keys[csp_idx]  # reuse already-built bundles
 
         next_csp = (csp_idx + 1) % NUM_CSP
         target_shard_indices = [next_csp * SHARDS_PER_CSP + k for k in range(SHARDS_PER_CSP)]
 
-        # SAME-CSP: use held keys on own shards — must FAIL (key is ~128 bits wrong)
+        # SAME-CSP: use held keys on own shards — must FAIL (~128 bits wrong)
         for own_shard in own_shard_indices:
-            any_held_key = next(iter(stored_keys.values()))
+            any_held_key = next(iter(my_keys.values()))
             try:
                 AESGCM(any_held_key).decrypt(
                     result.shard_nonces[own_shard], result.shards[own_shard], None)
@@ -145,7 +153,7 @@ def run_one(size_mb: int, rep: int) -> dict:
 
         # CROSS-CSP: use held keys on the shards they were placed for — must SUCCEED
         for target_shard in target_shard_indices:
-            stored_key = stored_keys[target_shard]
+            stored_key = my_keys[target_shard]
             try:
                 pt = AESGCM(stored_key).decrypt(
                     result.shard_nonces[target_shard], result.shards[target_shard], None)
