@@ -9,8 +9,8 @@ dist/
 build/
 .eggs/
 
-# Results (raw data — do not commit, may be large)
-results/
+# Results are committed inside each test folder: tests/<test>/results/
+# (no longer excluded)
 
 # Virtual environments
 venv/
