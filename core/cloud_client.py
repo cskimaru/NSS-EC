@@ -81,11 +81,32 @@ def _make_client(ep: dict):
 
 def ensure_buckets():
     """
-    Buckets are created by the QUIC proxies automatically on first PUT.
-    This function is kept for API compatibility — it's a no-op here because
-    infra/quic_proxy.py calls create_bucket when it starts.
+    Warm up all 3 QUIC→MinIO connections by writing and deleting a small probe
+    object at each CSP in parallel.
+
+    WHY THIS IS NEEDED
+    ==================
+    MinIO's first large-object PUT after a cold start is slow (storage
+    initialization, volume allocation).  Without warmup, T01's first shard
+    upload (≈16.7 MB) times out before MinIO responds.  A tiny 1 KB warmup
+    PUT forces MinIO to complete its initialization so the real data PUTs
+    succeed within the normal timeout.
     """
-    pass
+    warmup_key = "__warmup_probe__"
+    warmup_payload = b"\x00" * 1024  # 1 KB — just enough to wake MinIO
+
+    def _warmup_one(ep: dict):
+        try:
+            with _make_endpoint(ep) as client:
+                client.put(warmup_key, warmup_payload)
+                client.delete(warmup_key)
+            print(f"  Warmup OK  {ep['name']}")
+        except Exception as e:
+            # Non-fatal — worst case the first real PUT is slow
+            print(f"  Warmup warn  {ep['name']}: {e}")
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=NUM_CSP) as ex:
+        list(ex.map(_warmup_one, ENDPOINTS))
 
 
 # ---------------------------------------------------------------------------
