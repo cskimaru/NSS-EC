@@ -159,10 +159,8 @@ class QUICEndpoint:
         self._proto: Optional[_NSS_QUICProtocol] = None
 
     async def __aenter__(self) -> "_NSS_QUICProtocol":
-        cfg = QuicConfiguration(is_client=True)
+        cfg = QuicConfiguration(is_client=True, cafile=CERT_FILE)
         cfg.alpn_protocols = [ALPN]
-        # Load the proxy's self-signed cert as the trusted CA
-        cfg.load_verify_locations(cafile=CERT_FILE)
         cfg.max_datagram_size = 65536
 
         self._cm = connect(
@@ -223,10 +221,8 @@ class SyncQUICEndpoint:
         fut.result(timeout=10)
 
     async def _connect(self):
-        cfg = QuicConfiguration(is_client=True)
+        cfg = QuicConfiguration(is_client=True, cafile=CERT_FILE)
         cfg.alpn_protocols = [ALPN]
-        # Load the proxy's self-signed cert as the trusted CA
-        cfg.load_verify_locations(cafile=CERT_FILE)
         cfg.max_datagram_size = 65536
         self._cm = connect(
             self.host, self.port,
