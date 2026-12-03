@@ -19,12 +19,18 @@ import time
 import tracemalloc
 from dataclasses import dataclass, field
 from typing import Optional
+from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor, as_completed
+import multiprocessing
 
 import zfec
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.backends import default_backend
+
+# Number of worker processes for parallel shard encryption/decryption.
+# RS_N=9 shards; use min(9, logical CPUs) so we never over-subscribe.
+_WORKERS = min(9, multiprocessing.cpu_count())
 
 # ---------------------------------------------------------------------------
 # Constants
@@ -149,6 +155,18 @@ def decrypt_shard(nonce: bytes, ciphertext: bytes, master_key: bytes, shard_inde
     aesgcm = AESGCM(key)
     return aesgcm.decrypt(nonce, ciphertext, None)
 
+# Module-level wrappers required for ProcessPoolExecutor pickling
+def _encrypt_shard_task(args: tuple) -> tuple[int, bytes, bytes]:
+    """Worker task: returns (index, nonce, ciphertext)."""
+    idx, shard, master_key = args
+    nonce, ct = encrypt_shard(shard, master_key, idx)
+    return idx, nonce, ct
+
+def _decrypt_shard_task(args: tuple) -> tuple[int, bytes]:
+    """Worker task: returns (position, plaintext)."""
+    pos, nonce, ct, master_key, shard_idx = args
+    return pos, decrypt_shard(nonce, ct, master_key, shard_idx)
+
 
 # ---------------------------------------------------------------------------
 # High-level pipeline
@@ -185,13 +203,17 @@ def encode(data: bytes, profile: bool = False) -> EncodeResult:
     raw_shards, padding = rs_encode(data)
     timings['rs_encode_ms'] = (time.perf_counter() - t1) * 1000
 
-    # 3. AES-256-GCM encrypt each shard
+    # 3. AES-256-GCM encrypt each shard — parallel via threads.
+    # OpenSSL releases the GIL during AES-NI operations, so ThreadPoolExecutor
+    # achieves true CPU parallelism with zero IPC/pickling overhead.
     t2 = time.perf_counter()
-    nonces, enc_shards = [], []
-    for i, shard in enumerate(raw_shards):
-        nonce, ct = encrypt_shard(shard, master_key, i)
-        nonces.append(nonce)
-        enc_shards.append(ct)
+    tasks = [(i, shard, master_key) for i, shard in enumerate(raw_shards)]
+    nonces = [None] * RS_N
+    enc_shards = [None] * RS_N
+    with ThreadPoolExecutor(max_workers=_WORKERS) as ex:
+        for idx, nonce, ct in ex.map(_encrypt_shard_task, tasks):
+            nonces[idx] = nonce
+            enc_shards[idx] = ct
     timings['aes_encrypt_ms'] = (time.perf_counter() - t2) * 1000
 
     # 4. Shamir split master key
@@ -235,11 +257,14 @@ def decode(
     # 1. Reconstruct master key
     master_key = shamir_reconstruct_key(shamir_shares[:SHAMIR_K])
 
-    # 2. Decrypt shards
-    raw_shards = [
-        decrypt_shard(nonces[i], enc_shards[i], master_key, shard_indices[i])
-        for i in range(len(enc_shards))
-    ]
+    # 2. Decrypt shards — parallel via threads (GIL released by OpenSSL AES-NI)
+    n = len(enc_shards)
+    tasks = [(pos, nonces[pos], enc_shards[pos], master_key, shard_indices[pos])
+             for pos in range(n)]
+    raw_shards = [None] * n
+    with ThreadPoolExecutor(max_workers=min(n, _WORKERS)) as ex:
+        for pos, plaintext in ex.map(_decrypt_shard_task, tasks):
+            raw_shards[pos] = plaintext
 
     # 3. Reed-Solomon decode
     data = rs_decode(raw_shards, shard_indices, padding)
@@ -264,4 +289,11 @@ def encode_chunked(data: bytes, chunk_size_mb: float = 4.0) -> list[EncodeResult
     """
     chunk_bytes = int(chunk_size_mb * 1024 * 1024)
     chunks = [data[i:i+chunk_bytes] for i in range(0, len(data), chunk_bytes)]
-    return [encode(chunk) for chunk in chunks]
+    # Encode chunks in parallel (each chunk is independent, threads safe here
+    # because encode() is stateless and OpenSSL releases GIL for AES-NI)
+    results = [None] * len(chunks)
+    with ThreadPoolExecutor(max_workers=min(len(chunks), _WORKERS)) as ex:
+        futures = {ex.submit(encode, chunk): i for i, chunk in enumerate(chunks)}
+        for fut in as_completed(futures):
+            results[futures[fut]] = fut.result()
+    return results
