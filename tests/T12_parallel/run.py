@@ -53,7 +53,7 @@ if __name__ == "__main__":
     for size_mb in FILE_SIZES_MB:
         for mode, parallel in [("sequential", False), ("parallel", True)]:
             for rep in range(1, REPS + 1):
-                print(f"T01 | {size_mb} MB | {mode} | rep {rep}/{REPS}")
+                print(f"T12 | {size_mb} MB | {mode} | rep {rep}/{REPS}")
                 r = run_one(size_mb, parallel, rep)
                 records.append(r)
                 print(f"      throughput={r['throughput_mb_s']} MB/s  upload={r['upload_s']}s")

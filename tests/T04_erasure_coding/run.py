@@ -1,5 +1,5 @@
 """
-T10 — Erasure Coding Recovery
+T04 — Erasure Coding Recovery
 Dimension: Availability
 
 Target: Confirm RS(9,6) recovery: any 6-of-9 shards reconstruct original data.
@@ -74,7 +74,7 @@ if __name__ == "__main__":
 
     for size_mb in FILE_SIZES_MB:
         for rep in range(1, REPS + 1):
-            print(f"T10 | {size_mb} MB | rep {rep}/{REPS}")
+            print(f"T04 | {size_mb} MB | rep {rep}/{REPS}")
             r = run_one(size_mb, rep)
             records.append(r)
             if r["rs_threshold_proven"]:
@@ -87,4 +87,4 @@ if __name__ == "__main__":
         "measurements": records,
         "threshold_proven_pct": round(proven / total * 100, 2),
     })
-    print(f"\nT10 complete — RS(9,6) threshold proven in {proven}/{total} trials")
+    print(f"\nT04 complete — RS(9,6) threshold proven in {proven}/{total} trials")

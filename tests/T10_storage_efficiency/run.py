@@ -70,7 +70,7 @@ if __name__ == "__main__":
 
     for size_mb in FILE_SIZES_MB:
         for rep in range(1, REPS + 1):
-            print(f"T12 | {size_mb} MB | rep {rep}/{REPS}")
+            print(f"T10 | {size_mb} MB | rep {rep}/{REPS}")
             r = run_one(size_mb, rep)
             records.append(r)
             print(f"      original={r['original_bytes']//1024//1024}MB  "

@@ -112,7 +112,7 @@ if __name__ == "__main__":
 
     for size_mb in FILE_SIZES_MB:
         for rep in range(1, REPS + 1):
-            print(f"T06 | {size_mb} MB | rep {rep}/{REPS} — testing all 9 shards")
+            print(f"T03 | {size_mb} MB | rep {rep}/{REPS} — testing all 9 shards")
             records = run_one(size_mb, rep)
             for r in records:
                 all_records.append(r)

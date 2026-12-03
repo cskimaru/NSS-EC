@@ -58,7 +58,7 @@ if __name__ == "__main__":
     for size_mb in FILE_SIZES_MB:
         for rep in range(1, REPS + 1):
             for offline_csp in range(NUM_CSP):
-                print(f"T04 | {size_mb} MB | rep {rep} | CSP{offline_csp} offline")
+                print(f"T06 | {size_mb} MB | rep {rep} | CSP{offline_csp} offline")
                 r = run_one(size_mb, rep, offline_csp)
                 records.append(r)
                 if r["hash_match"]:

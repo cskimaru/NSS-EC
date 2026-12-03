@@ -74,7 +74,7 @@ if __name__ == "__main__":
     for size_mb in FILE_SIZES_MB:
         for rep in range(1, REPS + 1):
             for only_csp in range(3):
-                print(f"T13 | {size_mb} MB | rep {rep} | only CSP{only_csp}")
+                print(f"T07 | {size_mb} MB | rep {rep} | only CSP{only_csp}")
                 r = run_one(size_mb, rep, only_csp)
                 records.append(r)
                 if r["correct_behaviour"]:
