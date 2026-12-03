@@ -1,0 +1,3138 @@
+{
+  "test_id": "T07_threshold",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-02T01:45:48.743441+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "SeaweedFS-3node",
+    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+  },
+  "measurements": [
+    {
+      "rep": 1,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 1,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 1,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 1,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 1,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 1,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 1,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 2,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 2,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 2,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 2,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 2,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 2,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 2,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 3,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 3,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 3,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 3,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 3,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 3,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 3,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 4,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 4,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 4,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 4,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 4,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 4,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 4,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 5,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 5,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 5,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 5,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 5,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 5,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 5,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 6,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 6,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 6,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 6,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 6,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 6,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 6,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 7,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 7,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 7,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 7,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 7,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 7,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 7,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 8,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 8,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 8,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 8,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 8,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 8,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 8,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 9,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 9,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 9,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 9,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 9,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 9,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 9,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 10,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 10,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 10,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 10,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 10,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 10,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 10,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 11,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 11,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 11,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 11,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 11,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 11,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 11,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 12,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 12,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 12,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 12,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 12,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 12,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 12,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 13,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 13,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 13,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 13,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 13,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 13,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 13,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 14,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 14,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 14,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 14,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 14,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 14,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 14,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 15,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 15,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 15,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 15,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 15,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 15,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 15,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 16,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 16,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 16,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 16,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 16,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 16,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 16,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 17,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 17,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 17,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 17,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 17,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 17,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 17,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 18,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 18,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 18,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 18,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 18,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 18,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 18,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 19,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 19,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 19,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 19,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 19,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 19,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 19,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 20,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 20,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 20,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 20,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 20,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 20,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 20,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 21,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 21,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 21,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 21,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 21,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 21,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 21,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 22,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 22,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 22,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 22,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 22,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 22,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 22,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 23,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 23,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 23,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 23,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 23,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 23,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 23,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 24,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 24,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 24,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 24,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 24,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 24,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 24,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 25,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 25,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 25,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 25,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 25,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 25,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 25,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 26,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 26,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 26,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 26,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 26,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 26,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 26,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 27,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 27,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 27,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 27,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 27,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 27,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 27,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 28,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 28,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 28,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 28,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 28,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 28,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 28,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 29,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 29,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 29,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 29,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 29,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 29,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 29,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 30,
+      "k": 1,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csp": 0,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 30,
+      "k": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csp": 1,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 30,
+      "k": 1,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "share_csp": 2,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "hash_match": false,
+      "error": "OverflowError"
+    },
+    {
+      "rep": 30,
+      "k": 2,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "share_csps": [
+        0,
+        1
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 30,
+      "k": 2,
+      "shard_csps": [
+        0,
+        2
+      ],
+      "share_csps": [
+        0,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 30,
+      "k": 2,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "share_csps": [
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    },
+    {
+      "rep": 30,
+      "k": 3,
+      "shard_csps": [
+        0,
+        1,
+        2
+      ],
+      "share_csps": [
+        0,
+        1,
+        2
+      ],
+      "success": true,
+      "hash_match": true,
+      "error": null
+    }
+  ],
+  "k1_success_rate_pct": 0.0,
+  "k2_success_rate_pct": 100.0,
+  "k3_success_rate_pct": 100.0,
+  "methodology_note": "k=1 test provides 6 shards (RS threshold met) but only 1 Shamir share. Failure is unambiguously at the Shamir layer, not RS. This isolates the two thresholds as independent security properties."
+}
