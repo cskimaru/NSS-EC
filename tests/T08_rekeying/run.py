@@ -1,5 +1,5 @@
 """
-T11 — Proactive Rekeying
+T08 — Proactive Rekeying
 Dimension: Cryptographic Agility / Long-term Security
 
 Target: Rekey a stored file (new AES master key, new Shamir shares, re-encrypt all

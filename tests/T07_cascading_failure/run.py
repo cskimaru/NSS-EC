@@ -1,5 +1,5 @@
 """
-T13 — Cascading Failure (Two CSPs Offline)
+T07 — Cascading Failure (Two CSPs Offline)
 Dimension: Availability / Failure Boundary
 
 Target: Prove NSS-EC CANNOT reconstruct when 2 of 3 CSPs are offline.

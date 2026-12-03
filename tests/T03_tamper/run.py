@@ -1,5 +1,5 @@
 """
-T06 — Tamper Detection
+T03 — Tamper Detection
 Dimension: Integrity
 
 Target: AES-256-GCM detects any byte-level modification to stored shards.

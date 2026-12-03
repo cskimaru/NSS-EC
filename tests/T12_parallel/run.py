@@ -1,5 +1,5 @@
 """
-T01 — Throughput: Parallel vs Sequential Transfer
+T12 — Throughput: Parallel vs Sequential Transfer
 Dimension: Performance
 
 Target: Show parallel upload of 9 shards is significantly faster than sequential.

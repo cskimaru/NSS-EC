@@ -1,5 +1,5 @@
 """
-T04 — One-Cloud Offline Recovery
+T06 — One-Cloud Offline Recovery
 Dimension: Availability
 
 Target: 100% master-key and data recovery with one CSP offline.

@@ -287,7 +287,7 @@ if __name__ == "__main__":
                        if r.get("immunity_proven") is True)
     stall_tests  = sum(1 for r in records if r.get("phase") == 2)
 
-    save("T13_quic", RUN_NUMBER, {
+    save("T13_tcp_rto", RUN_NUMBER, {
         "measurements": records,
         "total": len(records),
         "protocol": "QUIC (RFC 9000, aioquic)",
