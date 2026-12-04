@@ -1,0 +1,25 @@
+id: T04
+title: Reed-Solomon RS(9,6) Exhaustive Threshold
+property: Availability
+rq: RQ2
+hypothesis: >
+  Every one of the C(9,6) = 84 six-shard subsets rebuilds the file exactly, and
+  none of the C(9,5) = 126 five-shard subsets does. Decode latency per subset is
+  measured to show whether losing data shards (parity decode) costs more.
+kind: correctness
+network: none
+sizes: performance        # decode latency is reported against file size
+reps: correctness
+pass_criteria:
+  - 84/84 six-shard subsets rebuild the file (SHA-256 match) in every trial
+  - 0/126 five-shard subsets rebuild the file in every trial
+report:
+  group_by: [size_mb]
+  fields: [encode_throughput_mb_s, decode_mean_ms, decode_parity_mean_ms, decode_systematic_ms]
+  figures:
+    - {x: size_mb, y: decode_mean_ms, title: "Mean RS decode time per 6-shard subset", ylabel: "ms"}
+  findings:
+    - "All 84 six-shard subsets rebuilt the file in {k6_full_pct:.1f}% of {trials} trials."
+    - "Five-shard subsets rebuilt the file {k5_successes} times out of {k5_attempts} attempts."
+  limitations:
+    - "Shards are decoded in memory after decryption; transfer cost is in T07 and T14."

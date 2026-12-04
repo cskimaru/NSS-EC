@@ -1,0 +1,27 @@
+id: T09
+title: Malicious and Stale Provider Responses
+property: Integrity
+rq: RQ3
+hypothesis: >
+  When one provider returns corrupted shards, a corrupted Shamir share, an old
+  version of the file (rollback) or nothing at all, the client detects it,
+  identifies the provider, and still returns the current file. When two
+  providers consistently replay an old version, the client detects the
+  rollback if it keeps a version record; without one it cannot (freshness
+  needs client state, which is reported as a limitation).
+kind: correctness
+network: none
+sizes: correctness
+reps: correctness
+pass_criteria:
+  - single-provider corrupt shards, corrupt share, rollback and missing objects - 100% current file returned, for each provider
+  - corrupted shards always flagged; the misbehaving provider is identified in 100% of corrupt cases
+  - two-provider consistent rollback is detected in 100% of cases when the client keeps a version record
+report:
+  group_by: [scenario]
+  fields: [download_ms, attempts]
+  findings:
+    - "Single-provider misbehaviour: the current file was returned in {single_ok} of {single} cases and the provider identified in {identified} of {identify_cases}."
+    - "Two-provider rollback: detected in {rb2_detected_with_index} of {rb2} cases with a client version record, and in {rb2_detected_without_index} of {rb2} cases without one."
+  limitations:
+    - "Freshness against colluding providers needs client-side state (a version record); this is a property of any storage that clients do not sign."

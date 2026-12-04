@@ -1,0 +1,27 @@
+id: T01
+title: Full-Rotation Key Placement
+property: Confidentiality (sovereignty)
+rq: RQ1
+hypothesis: >
+  No provider holds a key that decrypts the shards it stores. The keys a provider
+  holds are independent of the keys it needs (mean Hamming distance 128 bits),
+  and every same-provider decryption fails while every intended cross-provider
+  decryption succeeds.
+kind: correctness
+network: none
+sizes: performance        # 100-1000 MB: encode cost is also reported per size
+reps: 30                  # 30 reps: Hamming distance is a statistical measure
+pass_criteria:
+  - placement rule holds in 100% of trials (9/9 same-provider decryptions fail, 9/9 cross-provider succeed)
+  - minimum Hamming distance over all key pairs > 64 bits
+  - mean Hamming distance within 128 +/- 2 bits
+report:
+  group_by: [size_mb]
+  fields: [hamming_mean_bits, hamming_min_bits, encode_throughput_mb_s, key_check_ms]
+  figures:
+    - {x: size_mb, y: encode_throughput_mb_s, title: "Encode throughput by file size", ylabel: "MB/s"}
+  findings:
+    - "The placement rule held in {placement_rule_hold_pct:.1f}% of {trials} trials."
+    - "Mean Hamming distance between held and needed keys was {hamming_mean:.2f} bits (expected 128); the minimum over {pairs} key pairs was {hamming_min} bits."
+  limitations:
+    - "Keys are checked in memory after encode; storage transport is not involved."

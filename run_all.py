@@ -1,141 +1,78 @@
 """
-NSS-EC — Master Test Runner
-Cryptographically Sovereign Multi-Cloud Storage:
-A Nested Secret Sharing and Erasure-Coded Architecture for Data Sovereignty
-Without Sovereign Infrastructure
+NSS-EC master runner for T01-T16.
 
-Usage:
-  python run_all.py                    # run all 13 tests in order
-  python run_all.py --only T01,T02     # specific tests by ID
-  python run_all.py --skip T12,T13     # skip specific tests
-  python run_all.py --list             # print test index and exit
+  python run_all.py --list                 # test index
+  python run_all.py --dry-run              # every test, 1 MB, in-memory storage, any machine
+  python run_all.py --only T01,T02         # selected tests on the testbed
+  python run_all.py --skip T15
+  python run_all.py --with-real-cloud      # also T16 (optional real providers)
 
-Test index (T01–T13):
+T16 (real cloud) is optional and is skipped unless --with-real-cloud or --only T16.
+  python run_all.py --report               # also build each test's Word report from its newest result
 
-  T01   Full-rotation key placement rule [novel contribution — sovereignty proof]
-  T02   Shamir threshold: k=2 passes, k=1 fails (Shamir layer independently tested)
-  T03   Integrity: AES-256-GCM tamper detection (all 9 shards per trial)
-  T04   Reed-Solomon RS(9,6) exhaustive threshold: all C(9,6)=84 shard combos
-  T05   Adversarial model: legal subpoena / full CSP cooperation cannot recover data
-  T06   Single CSP failure: recovery from any one provider going offline
-  T07   Cascading failure: 3 sequential CSP failures, all data recovered
-  T08   Proactive rekeying: old shares blocked, new shares reconstruct correctly
-  T09   Provider replacement: migration to new bucket without plaintext exposure
-  T10   Storage overhead: NSS-EC (1.5×) vs raw SSS (3×) vs RS-only
-  T11   Comparative baseline: NSS-EC vs Plain S3 vs AES-only vs RS-only
-  T12   Performance profiling: throughput (all stages) + memory per stage
-  T13   TCP RTO cliff: discovery → kernel fix attempt (negative) → chunked solution
+Each test writes tests/<T..>/results/run_<run-id>.json and exits non-zero on FAIL.
+See PROTOCOL.md for what PASS means.
 
 Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 """
-
-import sys
-import os
-import subprocess
-import time
 import argparse
+import subprocess
+import sys
+import time
+from pathlib import Path
 
-# Ordered test registry — T01 through T13
-ALL_TESTS = [
-    ("T01", "tests/T01_key_placement/run.py",
-     "Full-rotation key placement rule [novel contribution]"),
+import yaml
 
-    ("T02", "tests/T02_threshold/run.py",
-     "Shamir threshold: k=2 passes, k=1 fails (Shamir layer isolated)"),
-
-    ("T03", "tests/T03_tamper/run.py",
-     "Integrity: AES-256-GCM tamper detection (all 9 shards per trial)"),
-
-    ("T04", "tests/T04_erasure_coding/run.py",
-     "RS(9,6) exhaustive threshold: all C(9,6)=84 shard combinations"),
-
-    ("T05", "tests/T05_adversary/run.py",
-     "Adversarial model: legal subpoena + full CSP cooperation"),
-
-    ("T06", "tests/T06_recovery/run.py",
-     "Single CSP failure: recovery from any one provider going offline"),
-
-    ("T07", "tests/T07_cascading_failure/run.py",
-     "Cascading failure: 3 sequential CSP failures, all data recovered"),
-
-    ("T08", "tests/T08_rekeying/run.py",
-     "Proactive rekeying: old shares blocked, new shares reconstruct correctly"),
-
-    ("T09", "tests/T09_provider_replacement/run.py",
-     "Provider replacement: live migration without plaintext exposure"),
-
-    ("T10", "tests/T10_storage_efficiency/run.py",
-     "Storage overhead: NSS-EC vs SSS-on-data vs RS-only"),
-
-    ("T11", "tests/T11_compare/run.py",
-     "Comparative baseline: NSS-EC vs Plain S3 vs AES-only vs RS-only"),
-
-    ("T12", "tests/T12_parallel/run.py",
-     "Throughput profiling: parallel vs sequential upload, 10 sizes × 20 reps"),
-
-    ("T13", "tests/T13_tcp_rto/run.py",
-     "QUIC transport: RTT sweep + stall immunity + stream parallelism"),
-]
+ROOT = Path(__file__).resolve().parent
 
 
-def run_test(test_id: str, script: str, description: str) -> bool:
-    print(f"\n{'='*70}")
-    print(f"  {test_id}: {description}")
-    print(f"{'='*70}")
-    t0 = time.time()
-    result = subprocess.run([sys.executable, script], cwd=os.path.dirname(os.path.abspath(__file__)))
-    elapsed = time.time() - t0
-    status = "PASS" if result.returncode == 0 else "FAIL"
-    print(f"\n  [{status}] {test_id} completed in {elapsed:.1f}s")
-    return result.returncode == 0
+def tests() -> list[tuple[str, Path, dict]]:
+    out = []
+    for d in sorted((ROOT / "tests").glob("T[0-9][0-9]_*")):
+        spec = yaml.safe_load((d / "spec.yaml").read_text())
+        out.append((spec["id"], d, spec))
+    return out
 
 
 def main():
-    parser = argparse.ArgumentParser(description="NSS-EC Master Test Runner")
-    parser.add_argument("--only", help="Comma-separated test IDs to run (e.g. T01,T03,T13)")
-    parser.add_argument("--skip", help="Comma-separated test IDs to skip")
-    parser.add_argument("--list", action="store_true", help="Print test index and exit")
-    args = parser.parse_args()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--only"); ap.add_argument("--skip")
+    ap.add_argument("--list", action="store_true")
+    ap.add_argument("--with-real-cloud", action="store_true", help="also run optional T16")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--report", action="store_true")
+    a = ap.parse_args()
 
-    if args.list:
-        print("\nNSS-EC Test Index")
-        print(f"{'─'*70}")
-        for tid, _, desc in ALL_TESTS:
-            print(f"  {tid:<6}  {desc}")
-        print()
+    all_tests = tests()
+    if a.list:
+        for tid, d, spec in all_tests:
+            print(f"  {tid}  {spec['title']:<55} {spec['property']}  [{spec['rq']}]")
         return
-
-    run_list = ALL_TESTS
-
-    if args.only:
-        only_set = set(x.strip() for x in args.only.split(","))
-        run_list = [(tid, s, d) for tid, s, d in ALL_TESTS if tid in only_set]
-        missing = only_set - {tid for tid, _, _ in run_list}
-        if missing:
-            print(f"Unknown test IDs: {missing}")
-            sys.exit(1)
-
-    if args.skip:
-        skip_set = set(x.strip() for x in args.skip.split(","))
-        run_list = [(tid, s, d) for tid, s, d in run_list if tid not in skip_set]
-
-    print(f"\nNSS-EC Test Suite — T01 through T13")
-    print(f"Cryptographically Sovereign Multi-Cloud Storage")
-    print(f"{'─'*70}")
-    print(f"Running {len(run_list)} test(s)\n")
+    run = all_tests
+    if a.only:
+        want = {x.strip() for x in a.only.split(",")}
+        unknown = want - {t[0] for t in all_tests}
+        if unknown:
+            sys.exit(f"unknown test ids: {sorted(unknown)}")
+        run = [t for t in run if t[0] in want]
+    elif not a.with_real_cloud:
+        run = [t for t in run if not t[2].get("optional")]
+    if a.skip:
+        skip = {x.strip() for x in a.skip.split(",")}
+        run = [t for t in run if t[0] not in skip]
 
     passed, failed = [], []
-    for tid, script, desc in run_list:
-        ok = run_test(tid, script, desc)
-        (passed if ok else failed).append(tid)
-
-    print(f"\n{'='*70}")
-    print(f"RESULTS: {len(passed)} passed, {len(failed)} failed")
-    if passed:
-        print(f"  Passed: {', '.join(passed)}")
-    if failed:
-        print(f"  FAILED: {', '.join(failed)}")
-        sys.exit(1)
+    for tid, d, spec in run:
+        print(f"\n{'=' * 72}\n{tid}  {spec['title']}\n{'=' * 72}")
+        t0 = time.time()
+        cmd = [sys.executable, str(d / "run.py")] + (["--dry-run"] if a.dry_run else [])
+        rc = subprocess.run(cmd, cwd=ROOT).returncode
+        (passed if rc == 0 else failed).append(tid)
+        print(f"[{'ok' if rc == 0 else 'FAIL'}] {tid} in {time.time() - t0:.1f}s")
+        if a.report:
+            subprocess.run([sys.executable, "-m", "nssec.report", tid] + (["--dry-run"] if a.dry_run else []), cwd=ROOT)
+    print(f"\n{len(passed)} passed, {len(failed)} failed" + (f": {', '.join(failed)}" if failed else ""))
+    sys.exit(1 if failed else 0)
 
 
 if __name__ == "__main__":

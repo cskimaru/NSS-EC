@@ -1,0 +1,24 @@
+id: T07
+title: Single Provider Failure Recovery
+property: Availability
+rq: RQ5
+hypothesis: >
+  With any one of the three providers offline, the file is always rebuilt
+  correctly from the other two (6 shards, 2 shares). Recovery time is compared
+  with a normal download from all three providers under the same network profile.
+kind: correctness
+network: standard          # shaped if run as root; times are secondary to the pass/fail result
+sizes: performance
+reps: correctness
+pass_criteria:
+  - 100% of recoveries match the original file MAC and SHA-256, for each offline provider
+report:
+  group_by: [offline_csp, size_mb]
+  fields: [download_s, normal_download_s, recovery_vs_normal_pct]
+  figures:
+    - {x: size_mb, y: download_s, group: offline_csp, title: "Recovery time with one provider offline", ylabel: "s"}
+  findings:
+    - "The file was rebuilt in {recovered} of {trials} single-provider outages."
+    - "Recovery took {recovery_vs_normal_mean:+.1f}% time relative to a normal download (mean over all trials); this is less data read, not lower overhead."
+  limitations:
+    - "An offline provider is simulated by not contacting it; partial failures and slow providers are covered by T09 and T15."

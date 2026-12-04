@@ -1,0 +1,85 @@
+# NSS-EC testbed configuration. One file, read by every test through nssec.config.
+# Every value here is copied into each result file, so a result always says
+# exactly which backend, transport and network profile produced it.
+# Credentials live in config/secrets.yaml (git-ignored); see secrets.example.yaml.
+
+testbed:
+  name: "HP Z2 SFF G4 client (133.16.241.60) + TrueNAS SCALE 25 storage server with SeaweedFS (133.16.241.50)"
+  # Results are only accepted from these hosts (acceptance criterion 1).
+  allowed_hosts: ["nkimr25-HP-Z2-SFF-G4-Workstation"]
+  nic: eno1                    # client NIC that tc-netem shapes
+  client_host: 133.16.241.60   # encodes, shards, encrypts, rotates keys
+  storage_host: 133.16.241.50  # all three emulated CSPs (SeaweedFS S3) live here
+
+# Storage backend: SeaweedFS S3 (infra/docker-compose.yml) on the TrueNAS host,
+# which replaced MinIO (MinIO is no longer provided by TrueNAS). Results before
+# Dec 2026 that used MinIO on 8333/8334/8335 are labelled "minio" in their files.
+backend: seaweedfs
+
+# Data-plane transport for the main pipeline:
+#   quic        custom QUIC protocol through infra/quic_proxy.py (DEFAULT: the
+#               supervisor advised QUIC or enhanced TCP to avoid the TCP RTO
+#               cliff, and the whole setup was moved to QUIC in Nov 2026)
+#   s3          boto3 S3 over TCP (baseline in T15; also used by T16 real cloud)
+#   s3-chunked  boto3 S3 over TCP, file encoded and sent in chunk_size_mb pieces
+# T15 compares quic, s3, s3-chunked and s3-bbr (enhanced TCP: BBR + BDP buffers).
+transport: quic
+chunk_size_mb: 4
+
+# Where the QUIC proxies listen. For the performance tests (T13-T15) the proxy
+# must run on the storage host so that QUIC, not the proxy's TCP leg, crosses
+# the shaped network; the harness refuses shaped QUIC results from 127.0.0.1.
+# Correctness tests (T01-T12) are valid with either location.
+quic_host: 133.16.241.50
+
+csps:
+  - name: CSP0-Japan
+    s3_url: http://133.16.241.50:8333
+    s3_port: 8333
+    bucket: nss-aws
+    quic_port: 14433
+    network: {rtt_ms: 2, jitter_ms: 0.5, rate_mbit: 1000, loss_pct: 0.0}
+  - name: CSP1-APAC
+    s3_url: http://133.16.241.50:8334
+    s3_port: 8334
+    bucket: nss-gcp
+    quic_port: 14434
+    network: {rtt_ms: 80, jitter_ms: 5, rate_mbit: 100, loss_pct: 0.01}
+  - name: CSP2-US
+    s3_url: http://133.16.241.50:8335
+    s3_port: 8335
+    bucket: nss-azure
+    quic_port: 14435
+    network: {rtt_ms: 180, jitter_ms: 10, rate_mbit: 50, loss_pct: 0.02}
+
+# OPTIONAL, not part of the default suite: real providers for T16, tried for one
+# day only. run_all.py skips T16 unless asked (--with-real-cloud or --only T16).
+# Endpoints only; keys go in secrets.yaml.
+real_cloud:
+  - name: Cloudflare-R2
+    s3_url: https://<account-id>.r2.cloudflarestorage.com
+    region: auto
+    bucket: nss-ec-r2
+  - name: Wasabi-AP-Northeast-2
+    s3_url: https://s3.ap-northeast-2.wasabisys.com
+    region: ap-northeast-2
+    bucket: nss-ec-wasabi
+  - name: Backblaze-B2-US-East
+    s3_url: https://s3.us-east-005.backblazeb2.com
+    region: us-east-005
+    bucket: nss-ec-b2
+
+# The fixed standard (PROTOCOL.md section 2). Tests refer to these by name.
+standard:
+  sizes_mb:
+    performance: [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000]
+    correctness: [1, 10, 100, 500, 1000]
+    real_cloud: [1, 10, 100]
+  reps:
+    performance: 30
+    correctness: 10
+  warmup_runs: 2
+  dry_run:            # used by --dry-run on any machine, never valid for the thesis
+    sizes_mb: [1]
+    reps: 2
+    warmup_runs: 0

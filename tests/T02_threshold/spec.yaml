@@ -1,0 +1,26 @@
+id: T02
+title: Shamir (2,3) Threshold
+property: Confidentiality
+rq: RQ2
+hypothesis: >
+  With the RS threshold met (6 shards), one Shamir share never rebuilds the file
+  (the wrong key is ~128 bits from the true key and AES-GCM rejects it), while
+  any two shares and all three shares always do. The Shamir layer is tested
+  in isolation from the RS layer.
+kind: correctness
+network: none
+sizes: [100]              # threshold behaviour does not depend on size; fixed as in the Dec 2026 plan
+reps: 30
+pass_criteria:
+  - k=1 success rate 0% over all 3 single shares
+  - k=2 success rate 100% over all 3 pairs; k=3 success rate 100%
+  - every k=1 failure is AES-GCM InvalidTag
+  - k=1 wrong-key Hamming distance mean within 128 +/- 4 bits
+report:
+  group_by: [k]
+  fields: [decode_ms, wrong_key_hamming_bits]
+  findings:
+    - "k=1 rebuilt the file in {k1_success} of {k1_trials} trials; k=2 in {k2_success} of {k2_trials}; k=3 in {k3_success} of {k3_trials}."
+    - "One share gave a key {k1_hamming_mean:.1f} bits from the true key on average (expected 128)."
+  limitations:
+    - "Shares are taken from memory; storage is not involved."
