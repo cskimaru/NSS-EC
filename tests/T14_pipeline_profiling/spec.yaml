@@ -5,7 +5,9 @@ rq: RQ4
 hypothesis: >
   The time and peak memory of each pipeline stage (RS encode, AES-GCM, Shamir,
   MAC; and the reverse on download) grow linearly with file size, Shamir cost
-  is constant, and uploading to the three providers in parallel is faster than
+  is constant. RS encode (zfec, no hardware acceleration) dominates the
+  pre-upload stall; AES-GCM is small because the client CPU (Xeon E-2124G)
+  has AES-NI, which the environment record confirms. Uploading to the three providers in parallel is faster than
   one after another under the asymmetric standard profile.
 kind: performance
 network: required

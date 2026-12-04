@@ -5,17 +5,19 @@ rq: RQ4
 hypothesis: >
   Throughput of the full pipeline falls with RTT and loss. Whether there is a
   sharp cliff near 50 ms RTT (seen in the old T16B with TCP) is tested again
-  with the network shaping fixed, for three transports: S3 over TCP, S3 over
-  TCP with 4 MB chunks, and QUIC. The asymmetric standard profile (2 / 80 /
-  180 ms) is measured for all three.
+  with the network shaping fixed, for four transports: QUIC (the default),
+  S3 over TCP, S3 over TCP with 4 MB chunks, and S3 over enhanced TCP (BBR and
+  BDP-sized buffers), the two remedies the supervisor proposed. QUIC is
+  expected to show no cliff. The asymmetric standard profile (2 / 80 / 180 ms)
+  is measured for all four.
 kind: performance
 network: required
-sizes: [100, 500]            # deviation: 2 sizes x 11 RTT x 3 transports keeps runtime near 15 h
+sizes: [100, 500]            # deviation: 2 sizes keep runtime manageable; 500 MB is where the old cliff compounded
 reps: 10                     # deviation: 10 reps per point; the sweep has 66 points per transport
 rtt_sweep_ms: [2, 10, 20, 30, 40, 45, 50, 55, 60, 100, 200]
 sweep_rate_mbit: 100
 loss_sweep_pct: [0, 0.1, 0.5, 1, 2]
-transports: [s3, s3-chunked, quic]
+transports: [quic, s3, s3-chunked, s3-bbr]
 pass_criteria:
   - every round trip verified
   - all points measured with the network shaped as recorded

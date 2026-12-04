@@ -86,3 +86,33 @@ if __name__ == "__main__":
     elif cmd == "clear":
         clear(cfg["testbed"]["nic"]); print("cleared")
     print(snapshot(cfg["testbed"]["nic"]))
+
+
+# Enhanced TCP for a big fat pipe (supervisor's advice): BBR congestion control
+# and socket buffers sized for the bandwidth-delay product (128 MB max).
+ENHANCED_TCP = {
+    "net.ipv4.tcp_congestion_control": "bbr",
+    "net.core.rmem_max": "134217728",
+    "net.core.wmem_max": "134217728",
+    "net.ipv4.tcp_rmem": "4096 87380 134217728",
+    "net.ipv4.tcp_wmem": "4096 65536 134217728",
+}
+
+
+def _sysctl_get(key: str) -> str:
+    return subprocess.run(["sysctl", "-n", key], capture_output=True, text=True).stdout.strip()
+
+
+def tcp_enhanced() -> dict:
+    """Apply ENHANCED_TCP and return the previous values for tcp_restore()."""
+    prev = {k: _sysctl_get(k) for k in ENHANCED_TCP}
+    subprocess.run(["modprobe", "tcp_bbr"], capture_output=True)
+    for k, v in ENHANCED_TCP.items():
+        subprocess.run(["sysctl", "-w", f"{k}={v}"], capture_output=True, check=True)
+    return prev
+
+
+def tcp_restore(prev: dict) -> None:
+    for k, v in prev.items():
+        if v:
+            subprocess.run(["sysctl", "-w", f"{k}={v}"], capture_output=True)

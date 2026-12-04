@@ -10,6 +10,16 @@ and the tests it affects (PROTOCOL.md criterion 10).
   8333/8334/8335 (MinIO on 9000/9010/9020 is no longer running). `backend: seaweedfs`.
 * T16 real cloud (R2, Wasabi, B2) was a one-day trial: it is now optional and skipped by `run_all.py`
   unless `--with-real-cloud` or `--only T16`.
+* Checked against the "multi-cloud paper writing" chat (Nov–Dec 2026):
+  * Default transport is QUIC (the whole setup moved to QUIC). The loopback-proxy rule now applies only to
+    the shaped performance tests (T13–T15); correctness tests accept a proxy on the client.
+  * T15 adds enhanced TCP (`s3-bbr`: BBR + 128 MB BDP buffers), the supervisor's second remedy, next to
+    QUIC, plain S3 and 4 MB chunking. The old T16A–E series stays consolidated in one test (T15).
+  * T14 hypothesis: RS encode dominates the stall; the client CPU has AES-NI, so AES is not the bottleneck
+    (the old "no AES-NI" root cause was wrong).
+  * Kept against the chat, with reasons: T08 tests up to 3 provider failures but expects survival of only
+    one (2 of 3 CSPs down leaves 3 shards < 6 and 1 share < 2, so recovery is impossible by design);
+    reps stay at 10 for correctness and 30 for performance, as in the suite that was running.
 
 **Repository**
 * One library, `nssec/` (was `core/`): `pipeline`, `storage`, `harness`, `stats`, `network`, `report`, `config`.

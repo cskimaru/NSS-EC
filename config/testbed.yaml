@@ -17,16 +17,19 @@ testbed:
 backend: seaweedfs
 
 # Data-plane transport for the main pipeline:
-#   s3          boto3 S3 over TCP (works with real clouds; default)
+#   quic        custom QUIC protocol through infra/quic_proxy.py (DEFAULT: the
+#               supervisor advised QUIC or enhanced TCP to avoid the TCP RTO
+#               cliff, and the whole setup was moved to QUIC in Nov 2026)
+#   s3          boto3 S3 over TCP (baseline in T15; also used by T16 real cloud)
 #   s3-chunked  boto3 S3 over TCP, file encoded and sent in chunk_size_mb pieces
-#   quic        custom QUIC protocol through infra/quic_proxy.py
-# DECISION PENDING: confirm the default. T15 measures all three regardless.
-transport: s3
+# T15 compares quic, s3, s3-chunked and s3-bbr (enhanced TCP: BBR + BDP buffers).
+transport: quic
 chunk_size_mb: 4
 
-# The QUIC proxy must run on the storage host so that QUIC (not the proxy's
-# TCP leg) crosses the shaped network. A proxy on 127.0.0.1 makes QUIC
-# results invalid; the harness refuses to accept them.
+# Where the QUIC proxies listen. For the performance tests (T13-T15) the proxy
+# must run on the storage host so that QUIC, not the proxy's TCP leg, crosses
+# the shaped network; the harness refuses shaped QUIC results from 127.0.0.1.
+# Correctness tests (T01-T12) are valid with either location.
 quic_host: 133.16.241.50
 
 csps:

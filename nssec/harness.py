@@ -314,7 +314,7 @@ class Run:
         }
         if needs_net:
             auto["network_shaped"] = self.dry or self.network_shaped
-        if self.transport == "quic" and not self.dry:
+        if self.transport == "quic" and not self.dry and needs_net:
             auto["quic_proxy_on_storage_host"] = self.cfg.get("quic_host") not in ("127.0.0.1", "localhost")
         status = "DRY-RUN" if self.dry else ("PASS" if all(auto.values()) else "FAIL")
 

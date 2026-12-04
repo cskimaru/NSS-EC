@@ -5,13 +5,15 @@ Phases:
   rtt_sweep   same RTT and 100 Mbit/s for all providers, RTT from 2 to 200 ms
   loss_sweep  asymmetric standard profile with 0-2 % loss on every link
   standard    asymmetric standard profile, no extra loss
-Each point is measured with each transport.
+Each point is measured with each transport. s3-bbr is S3 over enhanced TCP
+(BBR + BDP-sized buffers, nssec.network.ENHANCED_TCP), set only for its own
+trials and restored afterwards.
 """
 import hashlib, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from nssec import pipeline as P
+from nssec import network, pipeline as P
 from nssec.harness import Run
 
 
@@ -34,7 +36,7 @@ if __name__ == "__main__":
             skipped.append("quic (proxy on loopback would bypass the shaped link)")
             continue
         transports.append(tr)
-    clients = {tr: run.client(tr) for tr in transports}
+    clients = {tr: run.client("s3" if tr == "s3-bbr" else tr) for tr in transports}
 
     points = [("rtt_sweep", rtt, 0.0, [{"rtt_ms": rtt, "jitter_ms": 0, "rate_mbit": run.spec["sweep_rate_mbit"],
                                         "loss_pct": 0} for _ in range(3)]) for rtt in run.spec["rtt_sweep_ms"]]
@@ -46,6 +48,7 @@ if __name__ == "__main__":
         for size in run.sizes:
             for tr in transports:
                 cl = clients[tr]
+                prev = network.tcp_enhanced() if tr == "s3-bbr" and not run.dry else None
                 run.warmup(lambda: (roundtrip(cl, run.fid("warmup"), run.payload(size), tr), cl.delete(run.fid("warmup"))))
                 for rep in run.reps:
                     fid = run.fid(phase, rtt, loss, size, tr, rep)
@@ -55,6 +58,8 @@ if __name__ == "__main__":
                                 "profiles": profiles, "network_shaped": run.network_shaped}
                     run.safe(go, phase=phase, rtt_ms=rtt, loss_pct=loss, size_mb=size, transport=tr, rep=rep)
                     cl.delete(fid)
+                if prev is not None:
+                    network.tcp_restore(prev)
                 last = run.trials[-run.n_reps:]
                 print(f"  {phase:10} rtt={rtt} loss={loss} {size} MB {tr:10} "
                       f"{sum(t.get('upload_mb_s', 0) for t in last) / len(last):.2f} MB/s")
