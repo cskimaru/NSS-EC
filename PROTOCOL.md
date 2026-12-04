@@ -22,7 +22,7 @@ with a CHANGELOG entry, and rerun every test the change affects.
 | T13 | Same-hardware baseline comparison | Cost of security | RQ4 |
 | T14 | Pipeline profiling: stage time, memory, parallel vs sequential | Performance | RQ4 |
 | T15 | Network conditions: RTT, loss and transport | Performance | RQ4 |
-| T16 | Real multi-cloud validation | All, real conditions | RQ1–RQ5 |
+| T16 | Real multi-cloud validation (optional) | All, real conditions | RQ1–RQ5 |
 
 IDs are permanent. A new experiment gets T17 or later; it never reuses or renumbers an ID.
 
@@ -98,10 +98,11 @@ sudo -E python run_all.py --only T01 --report           # on the testbed (root f
 ```
 
 Run order on the testbed: T01–T12 (correctness, no shaping needed except T07), then
-T13–T15 (performance, root), then T16 (real providers, credentials needed).
+T13–T15 (performance, root). T16 (real providers) is optional and runs only with
+`--with-real-cloud` or `--only T16`; the lab SeaweedFS testbed is the reference for the thesis.
 
 ## 6. Known limitations of the testbed
 
 * `tc` shapes egress only. Uploads see the RTT, rate and loss; downloads see the RTT but not the rate cap.
 * The three emulated providers share one storage server and one physical link.
-* The SeaweedFS compose file runs one master for all three endpoints, so they are not independent providers; MinIO on TrueNAS runs three instances.
+* The SeaweedFS compose file runs one master for all three endpoints, so they are not fully independent providers (shared master and disk).

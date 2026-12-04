@@ -2,6 +2,7 @@ id: T16
 title: Real Multi-Cloud Validation
 property: Confidentiality, integrity and availability under real conditions
 rq: RQ1-RQ5
+optional: true             # not in the default suite; the lab SeaweedFS testbed is the default
 hypothesis: >
   On three real, independent S3-compatible providers in different
   jurisdictions, NSS-EC round trips verify, the file survives the loss of any

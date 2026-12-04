@@ -68,7 +68,7 @@ NSS-EC/
 | T13 | Same-hardware baseline comparison | Cost of security | RQ4 |
 | T14 | Pipeline profiling | Performance | RQ4 |
 | T15 | Network conditions: RTT, loss, transport | Performance | RQ4 |
-| T16 | Real multi-cloud validation | All, real conditions | RQ1–RQ5 |
+| T16 | Real multi-cloud validation (optional) | All, real conditions | RQ1–RQ5 |
 
 Each test's hypothesis, parameters and pass criteria are in its `spec.yaml`.
 
@@ -76,11 +76,13 @@ Each test's hypothesis, parameters and pass criteria are in its `spec.yaml`.
 
 | Emulated provider | Endpoint | Network profile (RTT / rate / loss) |
 | --- | --- | --- |
-| CSP0-Japan | 133.16.241.50:9000 | 2 ms / 1 Gbit/s / 0 % |
-| CSP1-APAC | 133.16.241.50:9010 | 80 ms / 100 Mbit/s / 0.01 % |
-| CSP2-US | 133.16.241.50:9020 | 180 ms / 50 Mbit/s / 0.02 % |
+| CSP0-Japan | 133.16.241.50:8333 | 2 ms / 1 Gbit/s / 0 % |
+| CSP1-APAC | 133.16.241.50:8334 | 80 ms / 100 Mbit/s / 0.01 % |
+| CSP2-US | 133.16.241.50:8335 | 180 ms / 50 Mbit/s / 0.02 % |
 
-Client: HP Z2 SFF G4 workstation. Storage: TrueNAS SCALE 25. Shaping: `tc` HTB + netem on
+Client: HP Z2 SFF G4 workstation at 133.16.241.60 (encoding, sharding, encryption, key rotation).
+Storage: TrueNAS SCALE 25 at 133.16.241.50 running SeaweedFS S3 (`infra/docker-compose.yml`), which replaced MinIO.
+Real cloud providers (T16) are optional and not part of the default run. Shaping: `tc` HTB + netem on
 the client NIC, one class per provider (`python -m nssec.network status`).
 
 ## Quick start

@@ -5,6 +5,12 @@ and the tests it affects (PROTOCOL.md criterion 10).
 
 ## 2026-12-04 — Protocol v1.0: fixed T01–T16 suite
 
+**Testbed (corrected)**
+* Default testbed: HP Z2 client at 133.16.241.60 and TrueNAS at 133.16.241.50 with SeaweedFS S3 on
+  8333/8334/8335 (MinIO on 9000/9010/9020 is no longer running). `backend: seaweedfs`.
+* T16 real cloud (R2, Wasabi, B2) was a one-day trial: it is now optional and skipped by `run_all.py`
+  unless `--with-real-cloud` or `--only T16`.
+
 **Repository**
 * One library, `nssec/` (was `core/`): `pipeline`, `storage`, `harness`, `stats`, `network`, `report`, `config`.
 * Tests renumbered to the approved T01–T16 list; each folder has `spec.yaml`, `run.py`, `results/`, `report/`.

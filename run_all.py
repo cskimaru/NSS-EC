@@ -4,7 +4,10 @@ NSS-EC master runner for T01-T16.
   python run_all.py --list                 # test index
   python run_all.py --dry-run              # every test, 1 MB, in-memory storage, any machine
   python run_all.py --only T01,T02         # selected tests on the testbed
-  python run_all.py --skip T15,T16
+  python run_all.py --skip T15
+  python run_all.py --with-real-cloud      # also T16 (optional real providers)
+
+T16 (real cloud) is optional and is skipped unless --with-real-cloud or --only T16.
   python run_all.py --report               # also build each test's Word report from its newest result
 
 Each test writes tests/<T..>/results/run_<run-id>.json and exits non-zero on FAIL.
@@ -35,6 +38,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only"); ap.add_argument("--skip")
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--with-real-cloud", action="store_true", help="also run optional T16")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--report", action="store_true")
     a = ap.parse_args()
@@ -51,6 +55,8 @@ def main():
         if unknown:
             sys.exit(f"unknown test ids: {sorted(unknown)}")
         run = [t for t in run if t[0] in want]
+    elif not a.with_real_cloud:
+        run = [t for t in run if not t[2].get("optional")]
     if a.skip:
         skip = {x.strip() for x in a.skip.split(",")}
         run = [t for t in run if t[0] not in skip]

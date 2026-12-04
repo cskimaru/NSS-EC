@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Start the three QUIC proxies ON THE STORAGE HOST (133.16.241.50), so that the
 # QUIC leg is the one that crosses the tc-shaped network. Each proxy forwards to
-# its local MinIO/SeaweedFS S3 port. Credentials come from config/secrets.yaml.
+# its local SeaweedFS S3 port. Credentials come from config/secrets.yaml.
 #
 # Usage (on the storage host, from the repo root):
 #   bash infra/make_quic_cert.sh 133.16.241.50     # once
