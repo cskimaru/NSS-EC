@@ -1,0 +1,27 @@
+id: T14
+title: Pipeline Profiling - Stage Time, Memory, Parallel vs Sequential
+property: Performance
+rq: RQ4
+hypothesis: >
+  The time and peak memory of each pipeline stage (RS encode, AES-GCM, Shamir,
+  MAC; and the reverse on download) grow linearly with file size, Shamir cost
+  is constant, and uploading to the three providers in parallel is faster than
+  one after another under the asymmetric standard profile.
+kind: performance
+network: required
+sizes: performance
+reps: performance
+pass_criteria:
+  - all round trips verified
+  - all trials completed on the shaped standard profile
+report:
+  group_by: [mode, size_mb]
+  fields: [rs_encode_ms, aes_encrypt_ms, shamir_split_ms, encode_peak_mb, upload_s, download_s, end_to_end_mb_s]
+  figures:
+    - {x: size_mb, y: rs_encode_ms, title: "RS encode time", ylabel: "ms"}
+    - {x: size_mb, y: end_to_end_mb_s, group: mode, title: "End-to-end upload throughput", ylabel: "MB/s"}
+  findings:
+    - "Parallel upload was {parallel_speedup:.2f}x faster than sequential on average."
+    - "Shamir split took {shamir_ms_mean:.3f} ms on average regardless of size; RS encode took {rs_ms_per_100mb:.1f} ms per 100 MB."
+  limitations:
+    - "tracemalloc measures Python-visible allocations; native buffers inside zfec and OpenSSL are not all counted."

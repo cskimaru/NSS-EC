@@ -1,0 +1,30 @@
+id: T11
+title: Provider Replacement Without Plaintext Exposure
+property: Sovereignty (provider replaceability)
+rq: RQ5
+hypothesis: >
+  A provider can be replaced in two ways without any plaintext reaching a
+  provider: (copy) moving its ciphertext objects while it is still reachable,
+  and (regenerate) rebuilding its shards, share and key bundle from the other
+  two providers after it has disappeared. A rekey afterwards makes anything
+  the old provider kept useless. The replacement then works in every
+  two-provider combination.
+kind: correctness
+network: none
+sizes: correctness
+reps: correctness
+replacement_bucket: nss-replacement
+replaced_provider: 2
+pass_criteria:
+  - after copy and after regenerate, the file is rebuilt from every pair that includes the replacement (100%)
+  - no object written to the replacement contains a 64-byte plaintext sample
+  - after regenerate + rekey, the old provider's share combined with any current share decrypts 0 shards
+report:
+  group_by: [mode, size_mb]
+  fields: [replace_s]
+  findings:
+    - "Replacement by copy and by regeneration succeeded in {ok} of {trials} trials, tested with every pair that includes the new provider."
+    - "Plaintext samples found in replacement objects: {plaintext_hits}."
+    - "After regeneration and rekey, the retired provider's share decrypted {retired_share_hits} shards."
+  limitations:
+    - "The replacement bucket sits on the testbed storage server; T16 repeats the idea on real providers."

@@ -1,0 +1,26 @@
+id: T08
+title: Cascading Provider Failure
+property: Availability
+rq: RQ5
+hypothesis: >
+  Providers fail one after another in all 3! = 6 orders. After the first
+  failure the file is still rebuilt. After the second and third failures
+  recovery is impossible by design (3 shards and 1 share remain), and the
+  client reports the loss explicitly: it never returns wrong data.
+  (The Dec 2026 plan expected survival of two failures; that contradicts the
+  (2,3) and RS(9,6) thresholds and is corrected here.)
+kind: correctness
+network: none
+sizes: correctness
+reps: correctness
+pass_criteria:
+  - after 1 failure, 100% recovered with matching MAC
+  - after 2 and 3 failures, 100% explicit RecoveryError and 0 silent corruptions
+report:
+  group_by: [failed_count]
+  fields: [detect_ms]
+  findings:
+    - "After one failure the file was recovered in {after1_ok} of {after1} cases."
+    - "After two or three failures the client reported the loss in {after23_detected} of {after23} cases, with {silent} silent corruptions."
+  limitations:
+    - "Failures are simulated by excluding providers; the threshold arithmetic, not the network, decides the outcome."

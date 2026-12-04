@@ -1,0 +1,27 @@
+id: T13
+title: Same-Hardware Baseline Comparison
+property: Cost of security
+rq: RQ4
+hypothesis: >
+  On the same hardware, storage and asymmetric network profile, the cost of
+  each security layer is measurable: plain S3 and AES-only to one provider,
+  RS-only across three providers, and full NSS-EC. Single-provider baselines
+  are run against each provider so the comparison does not favour the fastest
+  link. This replaces the cross-paper comparison (Table X) the SNPD reviewers rejected.
+kind: performance
+network: required
+sizes: [100, 500, 1000]     # deviation: 3 sizes keep runtime near 10 h on the 50 Mbit/s link
+reps: performance
+pass_criteria:
+  - every round trip verified (SHA-256 match) for every architecture
+  - all trials completed on the shaped standard profile
+report:
+  group_by: [arch, size_mb]
+  fields: [encode_s, upload_s, download_s, upload_throughput_mb_s]
+  figures:
+    - {x: size_mb, y: upload_throughput_mb_s, group: arch, title: "Upload throughput by architecture", ylabel: "MB/s"}
+  findings:
+    - "Mean upload throughput (MB/s): {throughput_by_arch}."
+    - "NSS-EC took {nssec_vs_rs_pct:+.1f}% upload time relative to RS-only on the same links; this is the cost of AES-GCM, Shamir and key bundles."
+  limitations:
+    - "Rate limits apply to uploads only (tc shapes egress); downloads see the RTT but not the rate cap."

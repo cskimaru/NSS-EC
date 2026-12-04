@@ -1,0 +1,28 @@
+id: T10
+title: Proactive Rekeying
+property: Confidentiality over time
+rq: RQ5
+hypothesis: >
+  After a rekey, shares captured before it (alone, or mixed with one new
+  share) cannot rebuild the new key or decrypt any new shard, old key bundles
+  no longer decrypt stored shards, and the new shares rebuild the same file.
+  No plaintext is written to any provider during the rekey.
+kind: correctness
+network: none
+sizes: correctness
+reps: correctness
+pass_criteria:
+  - old share pairs decrypt 0 new shards (all 3 pairs)
+  - mixed old+new share pairs decrypt 0 new shards (all 6 combinations)
+  - old key bundles decrypt 0 new shards
+  - new shares rebuild the original file with a matching MAC in 100% of trials
+report:
+  group_by: [size_mb]
+  fields: [rekey_s, rekey_crypto_s]
+  figures:
+    - {x: size_mb, y: rekey_s, title: "Rekey time by file size", ylabel: "s"}
+  findings:
+    - "Old shares, mixed old+new shares and old key bundles decrypted {old_material_successes} of {old_material_attempts} new shards."
+    - "The file was rebuilt with the new shares in {new_ok} of {trials} trials."
+  limitations:
+    - "The client holds the plaintext shards in memory during a rekey; client compromise is out of scope."

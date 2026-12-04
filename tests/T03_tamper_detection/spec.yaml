@@ -1,0 +1,24 @@
+id: T03
+title: AES-256-GCM Tamper Detection
+property: Integrity
+rq: RQ1
+hypothesis: >
+  Flipping one byte anywhere in any stored shard (ciphertext or tag) is always
+  detected by AES-GCM, the tampered shard is identified, and the file is still
+  rebuilt correctly from the remaining shards.
+kind: correctness
+network: none
+sizes: correctness
+reps: correctness
+pass_criteria:
+  - 100% of tampered shards detected and identified (9 shard positions per trial)
+  - 100% of files still rebuilt with a matching file MAC
+  - no false positives (no untampered shard flagged)
+report:
+  group_by: [size_mb]
+  fields: [download_s]
+  findings:
+    - "{detected} of {tamper_tests} single-byte tampers were detected and attributed to the right shard."
+    - "The file was still rebuilt correctly in {recovered} of {tamper_tests} cases; false positives: {false_positives}."
+  limitations:
+    - "One byte per test; multi-shard or coordinated tampering is covered by T09."

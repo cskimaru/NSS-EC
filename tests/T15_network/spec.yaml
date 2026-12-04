@@ -1,0 +1,34 @@
+id: T15
+title: Network Conditions - RTT, Loss and Transport
+property: Performance
+rq: RQ4
+hypothesis: >
+  Throughput of the full pipeline falls with RTT and loss. Whether there is a
+  sharp cliff near 50 ms RTT (seen in the old T16B with TCP) is tested again
+  with the network shaping fixed, for three transports: S3 over TCP, S3 over
+  TCP with 4 MB chunks, and QUIC. The asymmetric standard profile (2 / 80 /
+  180 ms) is measured for all three.
+kind: performance
+network: required
+sizes: [100, 500]            # deviation: 2 sizes x 11 RTT x 3 transports keeps runtime near 15 h
+reps: 10                     # deviation: 10 reps per point; the sweep has 66 points per transport
+rtt_sweep_ms: [2, 10, 20, 30, 40, 45, 50, 55, 60, 100, 200]
+sweep_rate_mbit: 100
+loss_sweep_pct: [0, 0.1, 0.5, 1, 2]
+transports: [s3, s3-chunked, quic]
+pass_criteria:
+  - every round trip verified
+  - all points measured with the network shaped as recorded
+  - QUIC points only accepted when the QUIC proxy runs on the storage host
+report:
+  group_by: [phase, transport, rtt_ms, loss_pct, size_mb]
+  fields: [upload_mb_s, download_s]
+  figures:
+    - {x: rtt_ms, y: upload_mb_s, group: transport, filter: {phase: rtt_sweep, size_mb: 100}, title: "Upload throughput vs RTT (100 MB, 100 Mbit/s)", ylabel: "MB/s"}
+    - {x: loss_pct, y: upload_mb_s, group: transport, filter: {phase: loss_sweep, size_mb: 100}, title: "Upload throughput vs loss (standard profile, 100 MB)", ylabel: "MB/s"}
+  findings:
+    - "Transports measured: {transports_run}; skipped: {transports_skipped}."
+    - "Largest drop between neighbouring RTT points (S3, 100 MB): {largest_drop_pct:.1f}% between {largest_drop_between} ms."
+  limitations:
+    - "tc shapes egress only: the rate cap applies to uploads; downloads see the RTT but not the cap."
+    - "The emulated providers share one storage server; real providers are measured in T16."

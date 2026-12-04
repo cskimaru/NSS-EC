@@ -9,7 +9,7 @@ dist/
 build/
 .eggs/
 
-# Results are committed inside each test folder: tests/<test>/results/
+# Testbed results are committed: tests/<T..>/results/run_<id>.json
 # (no longer excluded)
 
 # Virtual environments
@@ -28,3 +28,13 @@ Thumbs.db
 
 # Logs
 *.log
+
+# NSS-EC: secrets and generated material never go to git
+config/secrets.yaml
+infra/quic_proxy.key
+infra/quic_proxy.crt
+# Dry runs are for checking code, not thesis data
+tests/*/results/_dryrun/
+*.trials.jsonl
+*.tmp
+.pytest_cache/

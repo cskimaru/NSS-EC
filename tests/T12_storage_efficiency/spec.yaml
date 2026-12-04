@@ -1,0 +1,28 @@
+id: T12
+title: Storage Overhead
+property: Efficiency
+rq: RQ4
+hypothesis: >
+  NSS-EC stores about 1.5x the file size (the RS(9,6) factor) plus a fixed
+  metadata cost of under 2 KB per file, the same as RS alone, against 3x for
+  Shamir sharing of the data itself and 1x for single-provider AES.
+kind: correctness
+network: none
+sizes: correctness          # 1 MB and 10 MB show the fixed metadata cost
+reps: correctness
+pass_criteria:
+  - measured NSS-EC overhead within 1.5x + 0.1% for files >= 100 MB
+  - measured NSS-EC metadata (shares + key bundles) under 2 KB per file
+  - per-provider storage balanced within 1% (each provider holds one third of the shard bytes)
+report:
+  group_by: [size_mb]
+  fields: [nss_ec_ratio, rs_only_ratio, aes_only_ratio, metadata_bytes]
+  figures:
+    - {x: size_mb, y: nss_ec_ratio, title: "Stored bytes / file size", ylabel: "ratio"}
+  findings:
+    - "NSS-EC stored {nss_ec_ratio_large:.4f}x the file size for files of 100 MB and more."
+    - "Metadata (shares and key bundles) cost {metadata_bytes_max} bytes per file at most."
+    - "For comparison: RS only {rs_only_ratio_large:.4f}x, AES only {aes_only_ratio_large:.4f}x, Shamir over data 3.0x (analytical)."
+  limitations:
+    - "Shamir sharing of the full data is computed analytically (each share equals the file size); it is not uploaded."
+    - "Provider-side replication or erasure coding inside each storage service is not counted."

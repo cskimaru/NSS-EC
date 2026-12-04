@@ -61,6 +61,9 @@ NSS-EC is the first system (to this author's knowledge) to implement:
    The two thresholds are orthogonal: RS ensures *data availability*; Shamir ensures
    *key availability*. Both must be satisfied for reconstruction.
 
+> Note (4 Dec 2026): points 4 and 5 come from the old T16 series, run before the network-shaping
+> fixes in CHANGELOG.md. They are hypotheses until T15 confirms them on the fixed testbed.
+
 4. **Empirical characterisation of the RS/TCP interaction**: The ~487 ms RS encode stall
    at 100 MB exceeds Linux's TCP RTO_MIN (200 ms) floor, causing a cwnd reset at RTT ≥ 50 ms.
    This is the first quantitative mapping of this interaction in a secret-sharing context.

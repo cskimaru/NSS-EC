@@ -1,0 +1,28 @@
+id: T16
+title: Real Multi-Cloud Validation
+property: Confidentiality, integrity and availability under real conditions
+rq: RQ1-RQ5
+hypothesis: >
+  On three real, independent S3-compatible providers in different
+  jurisdictions, NSS-EC round trips verify, the file survives the loss of any
+  one provider, and a provider-side view still yields no plaintext. Real RTT,
+  bandwidth and their variation are measured, starting with small files as the
+  supervisor advised (1 Oct 2026 meeting).
+kind: performance
+network: real               # no tc shaping; the real Internet path is measured
+section: real_cloud
+sizes: real_cloud
+reps: correctness
+latency_probes: 5
+pass_criteria:
+  - every round trip and every one-provider-offline recovery verified
+  - single-provider view decrypts nothing (same check as T06)
+report:
+  group_by: [size_mb]
+  fields: [upload_s, download_s, upload_mb_s, slowest_provider_upload_s]
+  findings:
+    - "Round trips verified: {verified} of {trials}; one-provider-offline recoveries verified: {offline_ok} of {offline_total}."
+    - "Median small-object latency per provider (ms): {latency_by_provider}."
+  limitations:
+    - "Results depend on the time of day and the university network path; the run timestamp and per-trial times are recorded."
+    - "Provider storage and egress costs are not measured."

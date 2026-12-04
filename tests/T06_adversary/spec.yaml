@@ -1,0 +1,27 @@
+id: T06
+title: Adversary Model - Subpoena, Collusion and Brute Force
+property: Confidentiality
+rq: RQ3
+hypothesis: >
+  An adversary who obtains everything one provider stores (legal order or full
+  provider cooperation) recovers no plaintext, for each of the three providers.
+  Two cooperating providers do recover the file, which is the designed (2,3)
+  threshold. Guessing the missing Shamir share never succeeds.
+kind: correctness
+network: none
+sizes: correctness
+reps: correctness
+brute_force_candidates: 1000
+pass_criteria:
+  - single-provider attack recovers nothing for all 3 providers in 100% of trials
+  - two-provider collusion recovers the file in 100% of trials for all 3 pairs (threshold behaves as designed)
+  - 0 successful brute-force guesses
+report:
+  group_by: [size_mb]
+  fields: [attack_s]
+  findings:
+    - "A single provider recovered plaintext in {single_breaches} of {single_attacks} attacks (all three providers tested)."
+    - "Two colluding providers recovered the file in {pair_successes} of {pair_attacks} attempts, as designed."
+    - "{brute_successes} of {brute_attempts} guessed second shares produced a working key."
+  limitations:
+    - "Attacks use the stored objects only; side channels and client compromise are out of scope (Chapter 3 threat model)."

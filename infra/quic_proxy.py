@@ -1,11 +1,10 @@
 """
 NSS-EC QUIC Proxy Server
-Bridges QUIC transport (from cloud_client.py) to SeaweedFS S3.
+Bridges QUIC transport (nssec/transport/quic.py) to an S3 backend.
 
-Three instances run alongside SeaweedFS — one per simulated CSP:
-  CSP 0  AWS-Japan   QUIC :14433  →  SeaweedFS S3 :8333  bucket nss-aws
-  CSP 1  GCP-APAC    QUIC :14434  →  SeaweedFS S3 :8334  bucket nss-gcp
-  CSP 2  Azure-US    QUIC :14435  →  SeaweedFS S3 :8335  bucket nss-azure
+Run three instances ON THE STORAGE HOST with infra/start_quic_proxies.sh, one
+per emulated CSP (ports and buckets come from config/testbed.yaml), so that the
+QUIC leg crosses the tc-shaped network and the proxy's S3 leg stays local.
 
 Wire protocol (each QUIC stream = one operation):
   Request:  [1B op][4B key_len][key][4B data_len][data]

@@ -1,0 +1,31 @@
+id: T05
+title: Ciphertext Entropy and Single-Provider Leakage
+property: Confidentiality
+rq: RQ1
+hypothesis: >
+  For low-entropy plaintexts (all zeros, structured text) as well as random data,
+  every object a provider stores is statistically indistinguishable from uniform
+  random bytes (Shannon entropy > 7.99 bits/byte, chi-square test not rejected at
+  the 1% level), while the same data after RS alone keeps the plaintext's low
+  entropy. A provider cannot confirm a guessed file from stored metadata.
+kind: correctness
+network: none
+sizes: correctness
+reps: correctness
+plaintexts: [zeros, text, random]   # random data alone would prove nothing (old T05 used only random)
+pass_criteria:
+  - every encrypted shard has entropy > 7.99 bits/byte for files >= 1 MB
+  - chi-square uniformity is rejected (p < 0.01) for at most 2% of shards (the false-alarm rate is 1%)
+  - RS-only systematic shards of zeros/text plaintexts have entropy < 7 bits/byte (the control works)
+  - no stored object contains the plaintext SHA-256 (no confirmation-of-file leak)
+report:
+  group_by: [plaintext, size_mb]
+  fields: [cipher_entropy_min, rs_only_entropy_min, chi2_max]
+  findings:
+    - "Minimum ciphertext entropy over {shards} stored shards was {cipher_entropy_min:.5f} bits/byte."
+    - "Chi-square uniformity was rejected at the 1% level for {chi2_rejections} of {shards} shards."
+    - "Without encryption (RS only), data shards of zeros/text plaintexts reached at most {rs_only_entropy_max_lowent:.3f} bits/byte."
+    - "Plaintext SHA-256 found in stored objects: {hash_leaks} times."
+  limitations:
+    - "Entropy and chi-square are necessary, not sufficient, evidence of confidentiality; the security argument rests on AES-GCM and Shamir (Chapter 3)."
+    - "Object sizes reveal the file size to each provider."
