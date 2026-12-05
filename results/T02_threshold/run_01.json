@@ -1,0 +1,3291 @@
+{
+  "test_id": "T02_threshold",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-05T12:52:09.918155+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "SeaweedFS-3node",
+    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+  },
+  "measurements": [
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 1,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 118,
+      "decode_latency_ms": 42.741
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 1,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 23.263
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 1,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 123,
+      "decode_latency_ms": 18.399
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 1,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 536.658
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 1,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 753.911
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 1,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 749.318
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 1,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 543.845
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 2,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 135,
+      "decode_latency_ms": 36.629
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 2,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 131,
+      "decode_latency_ms": 16.718
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 2,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 21.934
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 2,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 482.899
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 2,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 676.632
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 2,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 669.142
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 2,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 510.531
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 3,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 140,
+      "decode_latency_ms": 22.568
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 3,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 137,
+      "decode_latency_ms": 26.314
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 3,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 22.391
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 3,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 560.83
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 3,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 714.904
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 3,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 709.177
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 3,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 523.763
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 4,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 119,
+      "decode_latency_ms": 39.548
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 4,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 117,
+      "decode_latency_ms": 28.626
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 4,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 30.797
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 4,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 507.584
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 4,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 726.882
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 4,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 720.736
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 4,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 512.094
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 5,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 114,
+      "decode_latency_ms": 17.984
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 5,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 118,
+      "decode_latency_ms": 16.512
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 5,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 124,
+      "decode_latency_ms": 16.848
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 5,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 521.742
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 5,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 706.773
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 5,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 707.295
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 5,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 519.896
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 6,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 122,
+      "decode_latency_ms": 18.671
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 6,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 131,
+      "decode_latency_ms": 26.939
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 6,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 119,
+      "decode_latency_ms": 29.266
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 6,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 556.565
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 6,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 747.327
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 6,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 731.854
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 6,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 529.974
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 7,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 147,
+      "decode_latency_ms": 13.824
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 7,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 22.627
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 7,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 146,
+      "decode_latency_ms": 14.53
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 7,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 474.226
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 7,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 673.402
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 7,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 666.396
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 7,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 480.481
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 8,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 125,
+      "decode_latency_ms": 33.818
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 8,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 35.124
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 8,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 133,
+      "decode_latency_ms": 31.533
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 8,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 534.694
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 8,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 736.666
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 8,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 722.239
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 8,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 549.664
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 9,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 125,
+      "decode_latency_ms": 15.564
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 9,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 133,
+      "decode_latency_ms": 23.118
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 9,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 130,
+      "decode_latency_ms": 18.315
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 9,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 523.274
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 9,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 726.344
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 9,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 720.917
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 9,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 529.798
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 10,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 41.268
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 10,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 18.096
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 10,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 26.095
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 10,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 503.887
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 10,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 677.819
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 10,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 674.581
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 10,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 492.318
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 11,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 132,
+      "decode_latency_ms": 14.482
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 11,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 130,
+      "decode_latency_ms": 14.393
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 11,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 137,
+      "decode_latency_ms": 16.187
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 11,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 521.116
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 11,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 716.799
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 11,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 720.263
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 11,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 529.853
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 12,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 135,
+      "decode_latency_ms": 16.88
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 12,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 132,
+      "decode_latency_ms": 24.333
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 12,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 123,
+      "decode_latency_ms": 16.943
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 12,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 485.112
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 12,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 715.652
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 12,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 714.055
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 12,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 486.152
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 13,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 16.188
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 13,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 125,
+      "decode_latency_ms": 20.082
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 13,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 137,
+      "decode_latency_ms": 14.249
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 13,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 525.206
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 13,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 740.714
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 13,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 719.372
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 13,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 523.99
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 14,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 132,
+      "decode_latency_ms": 44.165
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 14,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 41.297
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 14,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 118,
+      "decode_latency_ms": 16.251
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 14,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 562.858
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 14,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 715.707
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 14,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 712.824
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 14,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 533.763
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 15,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 122,
+      "decode_latency_ms": 13.277
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 15,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 130,
+      "decode_latency_ms": 17.933
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 15,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 136,
+      "decode_latency_ms": 18.973
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 15,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 528.087
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 15,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 735.137
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 15,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 715.912
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 15,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 539.038
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 16,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 131,
+      "decode_latency_ms": 17.238
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 16,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 11.062
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 16,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 14.157
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 16,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 523.537
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 16,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 714.465
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 16,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 714.136
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 16,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 524.241
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 17,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 130,
+      "decode_latency_ms": 28.092
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 17,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 125,
+      "decode_latency_ms": 19.105
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 17,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 26.822
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 17,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 547.74
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 17,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 745.539
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 17,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 740.834
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 17,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 547.295
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 18,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 133,
+      "decode_latency_ms": 14.86
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 18,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 138,
+      "decode_latency_ms": 17.119
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 18,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 129,
+      "decode_latency_ms": 17.549
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 18,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 522.729
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 18,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 715.467
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 18,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 727.24
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 18,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 519.726
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 19,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 122,
+      "decode_latency_ms": 23.753
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 19,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 118,
+      "decode_latency_ms": 19.577
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 19,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 131,
+      "decode_latency_ms": 18.558
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 19,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 536.799
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 19,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 717.146
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 19,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 723.165
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 19,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 587.637
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 20,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 124,
+      "decode_latency_ms": 17.477
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 20,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 115,
+      "decode_latency_ms": 14.059
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 20,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 122,
+      "decode_latency_ms": 14.777
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 20,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 526.369
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 20,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 712.273
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 20,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 709.152
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 20,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 518.586
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 21,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 120,
+      "decode_latency_ms": 14.742
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 21,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 121,
+      "decode_latency_ms": 14.112
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 21,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 122,
+      "decode_latency_ms": 21.529
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 21,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 527.886
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 21,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 716.018
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 21,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 713.242
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 21,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 524.741
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 22,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 135,
+      "decode_latency_ms": 16.871
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 22,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 129,
+      "decode_latency_ms": 14.306
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 22,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 14.419
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 22,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 523.053
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 22,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 724.534
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 22,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 836.714
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 22,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 520.556
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 23,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 122,
+      "decode_latency_ms": 22.824
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 23,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 124,
+      "decode_latency_ms": 21.091
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 23,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 117,
+      "decode_latency_ms": 21.389
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 23,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 533.567
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 23,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 718.555
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 23,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 713.533
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 23,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 533.868
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 24,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 38.528
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 24,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 124,
+      "decode_latency_ms": 25.934
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 24,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 121,
+      "decode_latency_ms": 22.695
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 24,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 629.035
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 24,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 768.594
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 24,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 729.76
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 24,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 534.101
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 25,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 127,
+      "decode_latency_ms": 15.477
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 25,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 113,
+      "decode_latency_ms": 38.866
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 25,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 116,
+      "decode_latency_ms": 17.613
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 25,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 528.408
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 25,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 725.407
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 25,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 720.819
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 25,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 532.506
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 26,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 130,
+      "decode_latency_ms": 16.102
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 26,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 133,
+      "decode_latency_ms": 13.402
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 26,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 121,
+      "decode_latency_ms": 14.224
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 26,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 531.139
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 26,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 709.404
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 26,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 710.89
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 26,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 527.911
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 27,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 131,
+      "decode_latency_ms": 16.815
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 27,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 130,
+      "decode_latency_ms": 14.086
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 27,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 136,
+      "decode_latency_ms": 14.444
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 27,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 521.847
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 27,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 716.533
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 27,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 715.163
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 27,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 520.993
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 28,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 111,
+      "decode_latency_ms": 18.379
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 28,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 120,
+      "decode_latency_ms": 18.082
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 28,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 119,
+      "decode_latency_ms": 16.56
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 28,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 525.879
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 28,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 706.55
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 28,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 705.592
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 28,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 524.155
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 29,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 126,
+      "decode_latency_ms": 15.77
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 29,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 121,
+      "decode_latency_ms": 14.897
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 29,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 122,
+      "decode_latency_ms": 15.988
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 29,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 523.689
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 29,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 705.562
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 29,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 703.444
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 29,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 525.075
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 30,
+      "k": 1,
+      "share_csp": 0,
+      "shard_csps": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 132,
+      "decode_latency_ms": 15.988
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 30,
+      "k": 1,
+      "share_csp": 1,
+      "shard_csps": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 131,
+      "decode_latency_ms": 20.212
+    },
+    {
+      "trial_type": "k1_must_fail",
+      "rep": 30,
+      "k": 1,
+      "share_csp": 2,
+      "shard_csps": [
+        2,
+        0
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": false,
+      "success": false,
+      "error_type": "InvalidTag",
+      "is_invalid_tag": true,
+      "wrong_key_hamming_bits": 137,
+      "decode_latency_ms": 17.072
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 30,
+      "k": 2,
+      "csp_pair": [
+        0,
+        1
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 524.736
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 30,
+      "k": 2,
+      "csp_pair": [
+        0,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 716.036
+    },
+    {
+      "trial_type": "k2_must_succeed",
+      "rep": 30,
+      "k": 2,
+      "csp_pair": [
+        1,
+        2
+      ],
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 713.484
+    },
+    {
+      "trial_type": "k3_must_succeed",
+      "rep": 30,
+      "k": 3,
+      "rs_threshold_met": true,
+      "shamir_threshold_met": true,
+      "success": true,
+      "hash_match": true,
+      "error_type": null,
+      "decode_latency_ms": 526.244
+    }
+  ],
+  "total_trials": 210,
+  "total_k1": 90,
+  "total_k2": 90,
+  "total_k3": 30,
+  "k1_success_count": 0,
+  "k1_success_rate_pct": 0.0,
+  "k2_success_count": 90,
+  "k2_success_rate_pct": 100.0,
+  "k3_success_count": 30,
+  "k3_success_rate_pct": 100.0,
+  "k1_wrong_key_hamming": {
+    "n": 90,
+    "mean": 126.7667,
+    "std": 6.9235,
+    "min": 111,
+    "max": 147
+  },
+  "k1_hamming_theoretical_mean": 128.0,
+  "k1_hamming_theoretical_std": 8.0,
+  "k1_per_share_hamming": {
+    "share_0": {
+      "n": 30,
+      "mean": 127.3667,
+      "std": 7.4274,
+      "min": 111,
+      "max": 147
+    },
+    "share_1": {
+      "n": 30,
+      "mean": 126.1667,
+      "std": 6.1323,
+      "min": 113,
+      "max": 138
+    },
+    "share_2": {
+      "n": 30,
+      "mean": 126.7667,
+      "std": 7.0931,
+      "min": 116,
+      "max": 146
+    }
+  },
+  "k1_decode_latency_ms": {
+    "n": 90,
+    "mean": 21.0257,
+    "std": 7.8026,
+    "min": 11.062,
+    "max": 44.165
+  },
+  "k2_decode_latency_ms": {
+    "n": 90,
+    "mean": 655.1017,
+    "std": 93.171,
+    "min": 474.226,
+    "max": 836.714
+  },
+  "k3_decode_latency_ms": {
+    "n": 30,
+    "mean": 525.7598,
+    "std": 19.1568,
+    "min": 480.481,
+    "max": 587.637
+  },
+  "k1_error_types": {
+    "InvalidTag": 90
+  },
+  "methodology_note": "k=1 test provides exactly 6 shards (RS k=6 threshold met) from 2 CSPs but only 1 Shamir share.  RS can proceed IF the master key is correctly reconstructed, but Lagrange interpolation on 1 share returns f(x1) != f(0). The wrong master key causes AES-GCM InvalidTag on first shard decryption. Failure is unambiguously at the Shamir layer, not the RS layer."
+}

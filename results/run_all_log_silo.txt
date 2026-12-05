@@ -1,0 +1,885 @@
+T01 | 100 MB | rep 1/30
+      hamming=127.4 bits (min=117, max=150)  encode=0.575s  throughput=173.9 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 2/30
+      hamming=128.3 bits (min=113, max=140)  encode=0.546s  throughput=183.0 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 3/30
+      hamming=127.2 bits (min=107, max=147)  encode=0.535s  throughput=186.8 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 4/30
+      hamming=129.0 bits (min=112, max=147)  encode=0.539s  throughput=185.4 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 5/30
+      hamming=127.3 bits (min=111, max=147)  encode=0.530s  throughput=188.5 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 6/30
+      hamming=127.5 bits (min=103, max=140)  encode=0.503s  throughput=199.0 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 7/30
+      hamming=129.8 bits (min=105, max=150)  encode=0.539s  throughput=185.6 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 8/30
+      hamming=128.4 bits (min=112, max=140)  encode=0.542s  throughput=184.6 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 9/30
+      hamming=128.8 bits (min=109, max=145)  encode=0.534s  throughput=187.1 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 10/30
+      hamming=129.5 bits (min=109, max=151)  encode=0.502s  throughput=199.2 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 11/30
+      hamming=128.0 bits (min=111, max=146)  encode=0.551s  throughput=181.4 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 12/30
+      hamming=127.3 bits (min=115, max=138)  encode=0.545s  throughput=183.3 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 13/30
+      hamming=129.1 bits (min=117, max=146)  encode=0.539s  throughput=185.4 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 14/30
+      hamming=128.3 bits (min=114, max=146)  encode=0.543s  throughput=184.0 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 15/30
+      hamming=125.1 bits (min=105, max=141)  encode=0.530s  throughput=188.5 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 16/30
+      hamming=128.0 bits (min=111, max=142)  encode=0.497s  throughput=201.2 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 17/30
+      hamming=126.2 bits (min=110, max=138)  encode=0.551s  throughput=181.5 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 18/30
+      hamming=127.5 bits (min=107, max=149)  encode=0.530s  throughput=188.7 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 19/30
+      hamming=129.9 bits (min=119, max=145)  encode=0.542s  throughput=184.5 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 20/30
+      hamming=130.1 bits (min=116, max=144)  encode=0.530s  throughput=188.6 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 21/30
+      hamming=128.0 bits (min=110, max=143)  encode=0.496s  throughput=201.4 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 22/30
+      hamming=129.9 bits (min=118, max=150)  encode=0.553s  throughput=180.9 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 23/30
+      hamming=128.6 bits (min=112, max=141)  encode=0.551s  throughput=181.5 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 24/30
+      hamming=129.7 bits (min=114, max=142)  encode=0.559s  throughput=178.8 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 25/30
+      hamming=131.0 bits (min=116, max=144)  encode=0.545s  throughput=183.3 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 26/30
+      hamming=127.8 bits (min=116, max=140)  encode=0.559s  throughput=178.8 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 27/30
+      hamming=131.6 bits (min=121, max=142)  encode=0.553s  throughput=180.8 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 28/30
+      hamming=130.2 bits (min=114, max=153)  encode=0.550s  throughput=181.9 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 29/30
+      hamming=128.1 bits (min=109, max=145)  encode=0.558s  throughput=179.3 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 100 MB | rep 30/30
+      hamming=128.0 bits (min=105, max=142)  encode=0.565s  throughput=177.2 MB/s  shard=16.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 1/30
+      hamming=125.8 bits (min=107, max=141)  encode=1.114s  throughput=179.6 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 2/30
+      hamming=130.2 bits (min=108, max=148)  encode=1.115s  throughput=179.3 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 3/30
+      hamming=127.8 bits (min=114, max=143)  encode=1.102s  throughput=181.4 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 4/30
+      hamming=128.9 bits (min=115, max=143)  encode=1.105s  throughput=180.9 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 5/30
+      hamming=128.1 bits (min=116, max=139)  encode=1.104s  throughput=181.2 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 6/30
+      hamming=127.6 bits (min=109, max=144)  encode=1.143s  throughput=175.0 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 7/30
+      hamming=125.2 bits (min=109, max=144)  encode=1.141s  throughput=175.3 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 8/30
+      hamming=128.8 bits (min=112, max=146)  encode=1.145s  throughput=174.7 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 9/30
+      hamming=130.2 bits (min=118, max=143)  encode=1.143s  throughput=175.0 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 10/30
+      hamming=128.7 bits (min=115, max=143)  encode=1.173s  throughput=170.5 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 11/30
+      hamming=129.0 bits (min=111, max=140)  encode=1.155s  throughput=173.1 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 12/30
+      hamming=130.8 bits (min=113, max=144)  encode=1.141s  throughput=175.3 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 13/30
+      hamming=128.0 bits (min=114, max=142)  encode=1.150s  throughput=173.9 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 14/30
+      hamming=128.3 bits (min=114, max=147)  encode=1.147s  throughput=174.3 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 15/30
+      hamming=128.4 bits (min=114, max=145)  encode=1.155s  throughput=173.2 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 16/30
+      hamming=129.1 bits (min=118, max=144)  encode=1.141s  throughput=175.3 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 17/30
+      hamming=129.1 bits (min=116, max=143)  encode=1.144s  throughput=174.9 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 18/30
+      hamming=128.0 bits (min=112, max=142)  encode=1.139s  throughput=175.7 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 19/30
+      hamming=127.6 bits (min=114, max=138)  encode=1.142s  throughput=175.1 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 20/30
+      hamming=127.5 bits (min=110, max=145)  encode=1.139s  throughput=175.6 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 21/30
+      hamming=129.8 bits (min=114, max=140)  encode=1.141s  throughput=175.2 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 22/30
+      hamming=127.8 bits (min=114, max=141)  encode=1.144s  throughput=174.8 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 23/30
+      hamming=129.9 bits (min=114, max=145)  encode=1.166s  throughput=171.5 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 24/30
+      hamming=129.7 bits (min=116, max=145)  encode=1.149s  throughput=174.0 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 25/30
+      hamming=129.6 bits (min=113, max=143)  encode=1.147s  throughput=174.4 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 26/30
+      hamming=129.3 bits (min=113, max=148)  encode=1.145s  throughput=174.6 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 27/30
+      hamming=126.8 bits (min=110, max=141)  encode=1.141s  throughput=175.3 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 28/30
+      hamming=128.4 bits (min=105, max=145)  encode=1.139s  throughput=175.6 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 29/30
+      hamming=128.4 bits (min=100, max=146)  encode=1.148s  throughput=174.2 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 200 MB | rep 30/30
+      hamming=130.2 bits (min=110, max=144)  encode=1.142s  throughput=175.2 MB/s  shard=33.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 1/30
+      hamming=129.0 bits (min=109, max=146)  encode=1.572s  throughput=190.9 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 2/30
+      hamming=130.1 bits (min=114, max=145)  encode=1.615s  throughput=185.8 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 3/30
+      hamming=126.4 bits (min=109, max=144)  encode=1.585s  throughput=189.3 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 4/30
+      hamming=129.3 bits (min=115, max=150)  encode=1.568s  throughput=191.3 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 5/30
+      hamming=125.8 bits (min=111, max=141)  encode=1.572s  throughput=190.8 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 6/30
+      hamming=129.8 bits (min=109, max=148)  encode=1.583s  throughput=189.6 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 7/30
+      hamming=126.1 bits (min=104, max=147)  encode=1.573s  throughput=190.7 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 8/30
+      hamming=128.3 bits (min=114, max=139)  encode=1.580s  throughput=189.8 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 9/30
+      hamming=130.1 bits (min=116, max=153)  encode=1.566s  throughput=191.6 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 10/30
+      hamming=129.3 bits (min=114, max=145)  encode=1.579s  throughput=190.0 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 11/30
+      hamming=130.4 bits (min=117, max=144)  encode=1.566s  throughput=191.5 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 12/30
+      hamming=126.4 bits (min=114, max=142)  encode=1.575s  throughput=190.4 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 13/30
+      hamming=127.8 bits (min=112, max=142)  encode=1.575s  throughput=190.5 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 14/30
+      hamming=129.6 bits (min=107, max=138)  encode=1.568s  throughput=191.3 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 15/30
+      hamming=127.0 bits (min=114, max=141)  encode=1.569s  throughput=191.2 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 16/30
+      hamming=125.8 bits (min=109, max=141)  encode=1.579s  throughput=190.0 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 17/30
+      hamming=128.4 bits (min=116, max=145)  encode=1.573s  throughput=190.7 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 18/30
+      hamming=129.8 bits (min=116, max=148)  encode=1.565s  throughput=191.7 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 19/30
+      hamming=126.5 bits (min=111, max=142)  encode=1.570s  throughput=191.1 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 20/30
+      hamming=126.2 bits (min=117, max=136)  encode=1.567s  throughput=191.4 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 21/30
+      hamming=127.0 bits (min=108, max=144)  encode=1.563s  throughput=191.9 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 22/30
+      hamming=127.3 bits (min=111, max=145)  encode=1.564s  throughput=191.8 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 23/30
+      hamming=127.5 bits (min=109, max=138)  encode=1.562s  throughput=192.0 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 24/30
+      hamming=127.4 bits (min=112, max=144)  encode=1.567s  throughput=191.5 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 25/30
+      hamming=125.9 bits (min=114, max=144)  encode=1.561s  throughput=192.2 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 26/30
+      hamming=131.0 bits (min=123, max=139)  encode=1.564s  throughput=191.8 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 27/30
+      hamming=127.9 bits (min=108, max=151)  encode=1.563s  throughput=191.9 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 28/30
+      hamming=129.4 bits (min=104, max=143)  encode=1.569s  throughput=191.2 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 29/30
+      hamming=128.2 bits (min=106, max=140)  encode=1.562s  throughput=192.1 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 300 MB | rep 30/30
+      hamming=130.2 bits (min=116, max=147)  encode=1.558s  throughput=192.6 MB/s  shard=50.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 1/30
+      hamming=128.4 bits (min=114, max=144)  encode=2.306s  throughput=173.4 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 2/30
+      hamming=127.9 bits (min=108, max=141)  encode=2.301s  throughput=173.8 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 3/30
+      hamming=123.6 bits (min=106, max=143)  encode=2.299s  throughput=174.0 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 4/30
+      hamming=128.4 bits (min=110, max=144)  encode=2.342s  throughput=170.8 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 5/30
+      hamming=128.2 bits (min=111, max=153)  encode=2.467s  throughput=162.1 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 6/30
+      hamming=128.4 bits (min=109, max=149)  encode=2.363s  throughput=169.3 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 7/30
+      hamming=126.4 bits (min=112, max=144)  encode=2.324s  throughput=172.1 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 8/30
+      hamming=128.7 bits (min=113, max=146)  encode=2.308s  throughput=173.3 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 9/30
+      hamming=128.9 bits (min=110, max=138)  encode=2.311s  throughput=173.1 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 10/30
+      hamming=124.1 bits (min=106, max=140)  encode=2.305s  throughput=173.5 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 11/30
+      hamming=129.2 bits (min=115, max=142)  encode=2.307s  throughput=173.4 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 12/30
+      hamming=130.8 bits (min=115, max=147)  encode=2.308s  throughput=173.3 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 13/30
+      hamming=127.3 bits (min=110, max=142)  encode=2.318s  throughput=172.6 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 14/30
+      hamming=128.2 bits (min=112, max=147)  encode=2.314s  throughput=172.9 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 15/30
+      hamming=127.7 bits (min=116, max=141)  encode=2.307s  throughput=173.4 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 16/30
+      hamming=129.3 bits (min=116, max=144)  encode=2.310s  throughput=173.2 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 17/30
+      hamming=125.1 bits (min=114, max=145)  encode=2.315s  throughput=172.8 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 18/30
+      hamming=128.2 bits (min=108, max=145)  encode=2.307s  throughput=173.4 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 19/30
+      hamming=130.5 bits (min=113, max=148)  encode=2.318s  throughput=172.6 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 20/30
+      hamming=128.1 bits (min=117, max=141)  encode=2.325s  throughput=172.0 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 21/30
+      hamming=126.2 bits (min=111, max=143)  encode=2.304s  throughput=173.6 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 22/30
+      hamming=129.5 bits (min=116, max=155)  encode=2.322s  throughput=172.2 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 23/30
+      hamming=126.2 bits (min=112, max=151)  encode=2.335s  throughput=171.3 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 24/30
+      hamming=128.0 bits (min=109, max=148)  encode=2.320s  throughput=172.4 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 25/30
+      hamming=127.9 bits (min=107, max=147)  encode=2.304s  throughput=173.6 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 26/30
+      hamming=125.8 bits (min=112, max=144)  encode=2.324s  throughput=172.1 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 27/30
+      hamming=129.6 bits (min=115, max=148)  encode=2.316s  throughput=172.7 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 28/30
+      hamming=128.5 bits (min=115, max=143)  encode=2.309s  throughput=173.2 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 29/30
+      hamming=125.3 bits (min=104, max=149)  encode=2.310s  throughput=173.2 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 400 MB | rep 30/30
+      hamming=129.9 bits (min=113, max=143)  encode=2.301s  throughput=173.9 MB/s  shard=66.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 1/30
+      hamming=125.6 bits (min=112, max=150)  encode=2.891s  throughput=172.9 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 2/30
+      hamming=129.4 bits (min=118, max=142)  encode=2.888s  throughput=173.1 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 3/30
+      hamming=128.4 bits (min=107, max=148)  encode=2.892s  throughput=172.9 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 4/30
+      hamming=129.0 bits (min=109, max=143)  encode=2.883s  throughput=173.5 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 5/30
+      hamming=127.9 bits (min=111, max=142)  encode=2.883s  throughput=173.4 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 6/30
+      hamming=129.6 bits (min=114, max=150)  encode=2.878s  throughput=173.7 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 7/30
+      hamming=128.2 bits (min=113, max=145)  encode=2.889s  throughput=173.1 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 8/30
+      hamming=128.2 bits (min=112, max=143)  encode=2.893s  throughput=172.8 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 9/30
+      hamming=127.4 bits (min=117, max=141)  encode=2.893s  throughput=172.8 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 10/30
+      hamming=127.0 bits (min=116, max=145)  encode=2.889s  throughput=173.1 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 11/30
+      hamming=127.9 bits (min=112, max=147)  encode=2.900s  throughput=172.4 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 12/30
+      hamming=129.1 bits (min=118, max=141)  encode=2.894s  throughput=172.8 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 13/30
+      hamming=129.0 bits (min=119, max=148)  encode=2.894s  throughput=172.8 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 14/30
+      hamming=129.6 bits (min=114, max=146)  encode=2.887s  throughput=173.2 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 15/30
+      hamming=127.1 bits (min=112, max=148)  encode=2.885s  throughput=173.3 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 16/30
+      hamming=127.6 bits (min=115, max=144)  encode=2.893s  throughput=172.8 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 17/30
+      hamming=126.3 bits (min=110, max=144)  encode=2.884s  throughput=173.4 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 18/30
+      hamming=129.4 bits (min=116, max=143)  encode=2.893s  throughput=172.8 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 19/30
+      hamming=131.1 bits (min=119, max=148)  encode=3.172s  throughput=157.6 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 20/30
+      hamming=126.4 bits (min=107, max=139)  encode=2.920s  throughput=171.2 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 21/30
+      hamming=126.0 bits (min=106, max=142)  encode=2.891s  throughput=172.9 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 22/30
+      hamming=126.4 bits (min=110, max=141)  encode=2.888s  throughput=173.2 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 23/30
+      hamming=128.0 bits (min=115, max=139)  encode=2.890s  throughput=173.0 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 24/30
+      hamming=132.2 bits (min=117, max=149)  encode=2.891s  throughput=173.0 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 25/30
+      hamming=128.3 bits (min=112, max=145)  encode=2.888s  throughput=173.1 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 26/30
+      hamming=130.5 bits (min=112, max=145)  encode=2.888s  throughput=173.1 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 27/30
+      hamming=128.7 bits (min=111, max=146)  encode=2.892s  throughput=172.9 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 28/30
+      hamming=128.4 bits (min=112, max=142)  encode=2.888s  throughput=173.1 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 29/30
+      hamming=128.1 bits (min=110, max=147)  encode=2.893s  throughput=172.8 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 500 MB | rep 30/30
+      hamming=129.2 bits (min=114, max=156)  encode=2.887s  throughput=173.2 MB/s  shard=83.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 1/30
+      hamming=123.8 bits (min=104, max=142)  encode=3.139s  throughput=191.1 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 2/30
+      hamming=127.8 bits (min=112, max=149)  encode=3.135s  throughput=191.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 3/30
+      hamming=127.4 bits (min=110, max=143)  encode=3.138s  throughput=191.2 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 4/30
+      hamming=129.6 bits (min=108, max=150)  encode=3.142s  throughput=191.0 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 5/30
+      hamming=130.5 bits (min=118, max=144)  encode=3.140s  throughput=191.1 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 6/30
+      hamming=128.6 bits (min=113, max=147)  encode=3.138s  throughput=191.2 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 7/30
+      hamming=127.9 bits (min=114, max=141)  encode=3.134s  throughput=191.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 8/30
+      hamming=127.8 bits (min=104, max=146)  encode=3.254s  throughput=184.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 9/30
+      hamming=127.3 bits (min=113, max=142)  encode=3.144s  throughput=190.8 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 10/30
+      hamming=127.5 bits (min=117, max=143)  encode=3.136s  throughput=191.3 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 11/30
+      hamming=128.2 bits (min=115, max=147)  encode=3.134s  throughput=191.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 12/30
+      hamming=126.8 bits (min=106, max=143)  encode=3.143s  throughput=190.9 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 13/30
+      hamming=130.7 bits (min=109, max=148)  encode=3.137s  throughput=191.3 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 14/30
+      hamming=127.1 bits (min=106, max=144)  encode=3.161s  throughput=189.8 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 15/30
+      hamming=125.9 bits (min=108, max=143)  encode=3.151s  throughput=190.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 16/30
+      hamming=129.4 bits (min=118, max=143)  encode=3.137s  throughput=191.2 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 17/30
+      hamming=126.4 bits (min=108, max=147)  encode=3.131s  throughput=191.6 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 18/30
+      hamming=127.6 bits (min=112, max=139)  encode=3.132s  throughput=191.5 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 19/30
+      hamming=128.2 bits (min=110, max=137)  encode=3.144s  throughput=190.8 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 20/30
+      hamming=130.3 bits (min=116, max=147)  encode=3.191s  throughput=188.0 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 21/30
+      hamming=130.2 bits (min=111, max=153)  encode=3.147s  throughput=190.7 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 22/30
+      hamming=127.8 bits (min=116, max=141)  encode=3.145s  throughput=190.8 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 23/30
+      hamming=124.7 bits (min=105, max=139)  encode=3.151s  throughput=190.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 24/30
+      hamming=129.1 bits (min=115, max=141)  encode=3.140s  throughput=191.1 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 25/30
+      hamming=129.0 bits (min=117, max=148)  encode=3.132s  throughput=191.6 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 26/30
+      hamming=130.7 bits (min=121, max=145)  encode=3.135s  throughput=191.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 27/30
+      hamming=127.5 bits (min=114, max=152)  encode=3.141s  throughput=191.0 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 28/30
+      hamming=127.3 bits (min=112, max=144)  encode=3.144s  throughput=190.8 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 29/30
+      hamming=129.8 bits (min=113, max=143)  encode=3.134s  throughput=191.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 600 MB | rep 30/30
+      hamming=129.3 bits (min=110, max=146)  encode=3.135s  throughput=191.4 MB/s  shard=100.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 1/30
+      hamming=128.4 bits (min=112, max=140)  encode=4.066s  throughput=172.1 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 2/30
+      hamming=128.1 bits (min=113, max=144)  encode=4.044s  throughput=173.1 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 3/30
+      hamming=128.6 bits (min=111, max=145)  encode=4.066s  throughput=172.2 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 4/30
+      hamming=130.7 bits (min=113, max=142)  encode=4.061s  throughput=172.4 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 5/30
+      hamming=128.2 bits (min=115, max=145)  encode=4.055s  throughput=172.6 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 6/30
+      hamming=125.0 bits (min=111, max=141)  encode=4.047s  throughput=172.9 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 7/30
+      hamming=129.5 bits (min=117, max=138)  encode=4.053s  throughput=172.7 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 8/30
+      hamming=126.5 bits (min=109, max=139)  encode=4.068s  throughput=172.1 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 9/30
+      hamming=127.3 bits (min=114, max=140)  encode=4.082s  throughput=171.5 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 10/30
+      hamming=130.3 bits (min=116, max=154)  encode=4.085s  throughput=171.3 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 11/30
+      hamming=130.6 bits (min=118, max=146)  encode=4.070s  throughput=172.0 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 12/30
+      hamming=128.8 bits (min=117, max=144)  encode=4.042s  throughput=173.2 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 13/30
+      hamming=129.3 bits (min=107, max=143)  encode=4.069s  throughput=172.0 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 14/30
+      hamming=127.8 bits (min=116, max=144)  encode=4.042s  throughput=173.2 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 15/30
+      hamming=125.8 bits (min=109, max=139)  encode=4.070s  throughput=172.0 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 16/30
+      hamming=126.3 bits (min=107, max=144)  encode=4.057s  throughput=172.5 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 17/30
+      hamming=126.2 bits (min=114, max=144)  encode=4.040s  throughput=173.3 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 18/30
+      hamming=127.5 bits (min=113, max=141)  encode=4.043s  throughput=173.1 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 19/30
+      hamming=128.7 bits (min=115, max=146)  encode=4.040s  throughput=173.3 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 20/30
+      hamming=125.7 bits (min=104, max=145)  encode=4.042s  throughput=173.2 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 21/30
+      hamming=127.5 bits (min=112, max=146)  encode=4.145s  throughput=168.9 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 22/30
+      hamming=126.9 bits (min=109, max=145)  encode=4.099s  throughput=170.8 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 23/30
+      hamming=129.6 bits (min=110, max=141)  encode=4.039s  throughput=173.3 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 24/30
+      hamming=129.3 bits (min=107, max=152)  encode=4.037s  throughput=173.4 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 25/30
+      hamming=129.8 bits (min=115, max=156)  encode=4.035s  throughput=173.5 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 26/30
+      hamming=129.8 bits (min=110, max=145)  encode=4.056s  throughput=172.6 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 27/30
+      hamming=127.9 bits (min=116, max=149)  encode=4.159s  throughput=168.3 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 28/30
+      hamming=124.7 bits (min=110, max=140)  encode=4.028s  throughput=173.8 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 29/30
+      hamming=128.5 bits (min=114, max=140)  encode=4.062s  throughput=172.3 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 700 MB | rep 30/30
+      hamming=128.3 bits (min=115, max=145)  encode=4.028s  throughput=173.8 MB/s  shard=116.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 1/30
+      hamming=127.9 bits (min=113, max=138)  encode=4.709s  throughput=169.9 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 2/30
+      hamming=128.3 bits (min=111, max=136)  encode=4.585s  throughput=174.5 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 3/30
+      hamming=127.5 bits (min=109, max=143)  encode=4.602s  throughput=173.8 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 4/30
+      hamming=126.7 bits (min=111, max=143)  encode=4.653s  throughput=171.9 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 5/30
+      hamming=127.6 bits (min=115, max=149)  encode=4.605s  throughput=173.7 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 6/30
+      hamming=129.7 bits (min=114, max=144)  encode=4.591s  throughput=174.3 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 7/30
+      hamming=128.2 bits (min=108, max=151)  encode=4.599s  throughput=174.0 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 8/30
+      hamming=127.1 bits (min=108, max=140)  encode=4.603s  throughput=173.8 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 9/30
+      hamming=124.9 bits (min=107, max=144)  encode=4.571s  throughput=175.0 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 10/30
+      hamming=129.1 bits (min=117, max=149)  encode=4.579s  throughput=174.7 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 11/30
+      hamming=127.3 bits (min=114, max=139)  encode=4.593s  throughput=174.2 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 12/30
+      hamming=129.3 bits (min=120, max=142)  encode=4.595s  throughput=174.1 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 13/30
+      hamming=128.8 bits (min=103, max=141)  encode=4.590s  throughput=174.3 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 14/30
+      hamming=128.9 bits (min=106, max=147)  encode=4.566s  throughput=175.2 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 15/30
+      hamming=130.4 bits (min=120, max=152)  encode=4.554s  throughput=175.7 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 16/30
+      hamming=126.2 bits (min=109, max=144)  encode=4.534s  throughput=176.5 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 17/30
+      hamming=130.8 bits (min=116, max=143)  encode=4.541s  throughput=176.2 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 18/30
+      hamming=128.9 bits (min=117, max=144)  encode=4.553s  throughput=175.7 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 19/30
+      hamming=127.3 bits (min=110, max=144)  encode=4.587s  throughput=174.4 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 20/30
+      hamming=125.4 bits (min=110, max=143)  encode=4.591s  throughput=174.2 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 21/30
+      hamming=129.5 bits (min=116, max=149)  encode=4.582s  throughput=174.6 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 22/30
+      hamming=129.8 bits (min=112, max=143)  encode=4.707s  throughput=170.0 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 23/30
+      hamming=127.6 bits (min=107, max=143)  encode=4.551s  throughput=175.8 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 24/30
+      hamming=126.2 bits (min=107, max=138)  encode=4.543s  throughput=176.1 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 25/30
+      hamming=130.7 bits (min=115, max=145)  encode=4.588s  throughput=174.4 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 26/30
+      hamming=127.1 bits (min=105, max=145)  encode=4.580s  throughput=174.7 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 27/30
+      hamming=129.6 bits (min=119, max=144)  encode=4.588s  throughput=174.4 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 28/30
+      hamming=128.6 bits (min=118, max=143)  encode=4.598s  throughput=174.0 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 29/30
+      hamming=129.6 bits (min=115, max=148)  encode=4.598s  throughput=174.0 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 800 MB | rep 30/30
+      hamming=125.2 bits (min=100, max=145)  encode=4.670s  throughput=171.3 MB/s  shard=133.33 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 1/30
+      hamming=125.8 bits (min=107, max=144)  encode=4.708s  throughput=191.2 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 2/30
+      hamming=124.7 bits (min=109, max=142)  encode=4.719s  throughput=190.7 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 3/30
+      hamming=127.0 bits (min=117, max=138)  encode=4.620s  throughput=194.8 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 4/30
+      hamming=129.1 bits (min=113, max=143)  encode=4.774s  throughput=188.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 5/30
+      hamming=129.4 bits (min=118, max=139)  encode=4.666s  throughput=192.9 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 6/30
+      hamming=127.6 bits (min=111, max=142)  encode=4.655s  throughput=193.3 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 7/30
+      hamming=126.8 bits (min=109, max=144)  encode=4.627s  throughput=194.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 8/30
+      hamming=127.6 bits (min=108, max=141)  encode=4.628s  throughput=194.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 9/30
+      hamming=129.0 bits (min=109, max=147)  encode=4.643s  throughput=193.8 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 10/30
+      hamming=126.4 bits (min=102, max=142)  encode=4.629s  throughput=194.4 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 11/30
+      hamming=126.0 bits (min=109, max=141)  encode=4.632s  throughput=194.3 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 12/30
+      hamming=127.8 bits (min=115, max=139)  encode=4.673s  throughput=192.6 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 13/30
+      hamming=128.4 bits (min=113, max=151)  encode=4.635s  throughput=194.2 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 14/30
+      hamming=128.2 bits (min=116, max=147)  encode=4.690s  throughput=191.9 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 15/30
+      hamming=129.6 bits (min=112, max=150)  encode=4.689s  throughput=191.9 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 16/30
+      hamming=128.8 bits (min=116, max=144)  encode=4.665s  throughput=192.9 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 17/30
+      hamming=124.8 bits (min=101, max=135)  encode=4.706s  throughput=191.2 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 18/30
+      hamming=127.9 bits (min=107, max=140)  encode=4.699s  throughput=191.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 19/30
+      hamming=128.2 bits (min=112, max=144)  encode=4.690s  throughput=191.9 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 20/30
+      hamming=126.2 bits (min=114, max=143)  encode=4.646s  throughput=193.7 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 21/30
+      hamming=129.4 bits (min=116, max=142)  encode=4.725s  throughput=190.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 22/30
+      hamming=129.3 bits (min=115, max=146)  encode=4.693s  throughput=191.8 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 23/30
+      hamming=129.8 bits (min=118, max=147)  encode=4.801s  throughput=187.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 24/30
+      hamming=129.4 bits (min=115, max=146)  encode=4.651s  throughput=193.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 25/30
+      hamming=125.7 bits (min=111, max=141)  encode=4.703s  throughput=191.4 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 26/30
+      hamming=127.4 bits (min=112, max=143)  encode=4.684s  throughput=192.1 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 27/30
+      hamming=125.4 bits (min=103, max=152)  encode=4.655s  throughput=193.4 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 28/30
+      hamming=128.0 bits (min=111, max=145)  encode=4.652s  throughput=193.5 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 29/30
+      hamming=127.0 bits (min=114, max=145)  encode=4.636s  throughput=194.1 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 900 MB | rep 30/30
+      hamming=129.5 bits (min=117, max=150)  encode=4.641s  throughput=193.9 MB/s  shard=150.00 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 1/30
+      hamming=130.0 bits (min=109, max=147)  encode=5.729s  throughput=174.6 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 2/30
+      hamming=128.4 bits (min=114, max=147)  encode=5.736s  throughput=174.3 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 3/30
+      hamming=129.1 bits (min=112, max=141)  encode=5.742s  throughput=174.1 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 4/30
+      hamming=128.3 bits (min=119, max=140)  encode=5.752s  throughput=173.8 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 5/30
+      hamming=129.3 bits (min=116, max=141)  encode=5.725s  throughput=174.7 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 6/30
+      hamming=129.8 bits (min=114, max=147)  encode=5.744s  throughput=174.1 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 7/30
+      hamming=128.7 bits (min=111, max=150)  encode=5.739s  throughput=174.3 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 8/30
+      hamming=128.6 bits (min=116, max=144)  encode=5.717s  throughput=174.9 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 9/30
+      hamming=127.1 bits (min=115, max=150)  encode=5.718s  throughput=174.9 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 10/30
+      hamming=127.3 bits (min=115, max=143)  encode=5.735s  throughput=174.4 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 11/30
+      hamming=128.6 bits (min=111, max=142)  encode=5.758s  throughput=173.7 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 12/30
+      hamming=127.6 bits (min=116, max=143)  encode=5.736s  throughput=174.3 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 13/30
+      hamming=126.5 bits (min=113, max=139)  encode=5.724s  throughput=174.7 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 14/30
+      hamming=126.7 bits (min=110, max=147)  encode=5.755s  throughput=173.8 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 15/30
+      hamming=127.3 bits (min=115, max=139)  encode=5.905s  throughput=169.3 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 16/30
+      hamming=126.5 bits (min=113, max=142)  encode=5.748s  throughput=174.0 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 17/30
+      hamming=127.0 bits (min=116, max=147)  encode=5.741s  throughput=174.2 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 18/30
+      hamming=124.0 bits (min=109, max=138)  encode=5.741s  throughput=174.2 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 19/30
+      hamming=128.5 bits (min=118, max=142)  encode=5.772s  throughput=173.2 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 20/30
+      hamming=128.1 bits (min=112, max=143)  encode=5.760s  throughput=173.6 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 21/30
+      hamming=123.7 bits (min=99, max=144)  encode=5.728s  throughput=174.6 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 22/30
+      hamming=127.3 bits (min=114, max=147)  encode=6.189s  throughput=161.6 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 23/30
+      hamming=127.9 bits (min=112, max=143)  encode=5.732s  throughput=174.4 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 24/30
+      hamming=127.3 bits (min=101, max=144)  encode=5.728s  throughput=174.6 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 25/30
+      hamming=130.2 bits (min=106, max=145)  encode=5.731s  throughput=174.5 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 26/30
+      hamming=127.7 bits (min=111, max=140)  encode=5.754s  throughput=173.8 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 27/30
+      hamming=126.7 bits (min=110, max=151)  encode=5.697s  throughput=175.5 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 28/30
+      hamming=128.7 bits (min=116, max=142)  encode=5.733s  throughput=174.4 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 29/30
+      hamming=127.4 bits (min=113, max=145)  encode=5.716s  throughput=174.9 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+T01 | 1000 MB | rep 30/30
+      hamming=128.4 bits (min=118, max=138)  encode=5.732s  throughput=174.5 MB/s  shard=166.67 MB  same-CSP-fail=9/9  rule=HOLDS
+  Saved → /home/nkimr25/nss-ec/tests/T01_key_placement/../../results/T01_key_placement/run_01.json
+
+T01 complete — 300/300 trials HOLD
+
+Per-size summary (Hamming distance = key bit independence from correct keys):
+     Size  Hamming avg  Min ever  Throughput  Shard MB   Hold%
+    100 MB        128.5       103     185.5 MB/s   16.67 MB  100.0%
+    200 MB        128.6       100     175.5 MB/s   33.33 MB  100.0%
+    300 MB        128.1       104     191.0 MB/s   50.00 MB  100.0%
+    400 MB        127.8       104     172.4 MB/s   66.67 MB  100.0%
+    500 MB        128.3       106     172.5 MB/s   83.33 MB  100.0%
+    600 MB        128.2       104     190.8 MB/s  100.00 MB  100.0%
+    700 MB        128.1       104     172.4 MB/s  116.67 MB  100.0%
+    800 MB        128.1       100     174.2 MB/s  133.33 MB  100.0%
+    900 MB        127.7       101     192.6 MB/s  150.00 MB  100.0%
+   1000 MB        127.8        99     173.7 MB/s  166.67 MB  100.0%
+
+  Overall Hamming distance: mean=128.11 bits, min across all trials=99 bits
+  Random baseline (Binomial(256,0.5)): mean=128.0, std≈8.0
+  Total key pairs measured: 8,100  (300 trials × 27 pairs)
+T02 Shamir Threshold Proof — 30 reps × 100 MB
+ Rep  k=1 breach    k=2 ok    k=3 ok  Ham mean  Ham min  Status
+--------------------------------------------------------------------
+   1           0     3/3       1/1      122.67      118  PASS
+   2           0     6/6       2/2      126.67      118  PASS
+   3           0     9/9       3/3      129.22      118  PASS
+   4           0    12/12      4/4      127.08      117  PASS
+   5           0    15/15      5/5      125.40      114  PASS
+   6           0    18/18      6/6      125.17      114  PASS
+   7           0    21/21      7/7      127.24      114  PASS
+   8           0    24/24      8/8      127.38      114  PASS
+   9           0    27/27      9/9      127.59      114  PASS
+  10           0    30/30     10/10     127.53      114  PASS
+  11           0    33/33     11/11     128.03      114  PASS
+  12           0    36/36     12/12     128.19      114  PASS
+  13           0    39/39     13/13     128.31      114  PASS
+  14           0    42/42     14/14     128.10      114  PASS
+  15           0    45/45     15/15     128.18      114  PASS
+  16           0    48/48     16/16     128.15      114  PASS
+  17           0    51/51     17/17     128.10      114  PASS
+  18           0    54/54     18/18     128.39      114  PASS
+  19           0    57/57     19/19     128.14      114  PASS
+  20           0    60/60     20/20     127.75      114  PASS
+  21           0    63/63     21/21     127.43      114  PASS
+  22           0    66/66     22/22     127.55      114  PASS
+  23           0    69/69     23/23     127.26      114  PASS
+  24           0    72/72     24/24     127.12      114  PASS
+  25           0    75/75     25/25     126.79      113  PASS
+  26           0    78/78     26/26     126.83      113  PASS
+  27           0    81/81     27/27     127.04      113  PASS
+  28           0    84/84     28/28     126.67      111  PASS
+  29           0    87/87     29/29     126.54      111  PASS
+  30           0    90/90     30/30     126.77      111  PASS
+  Saved → /home/nkimr25/nss-ec/tests/T02_threshold/../../results/T02_threshold/run_01.json
+
+====================================================================
+T02 Shamir Threshold Proof — Final Results
+====================================================================
+k=1 (must fail):    0/90 succeeded  → PASS
+k=2 (must succeed): 90/90 succeeded  → PASS
+k=3 (must succeed): 30/30 succeeded  → PASS
+
+Quantitative — Wrong-key Hamming distance (k=1 trials):
+  Mean:        126.77 bits  (theoretical 128.00 bits)
+  Std:         6.92 bits  (theoretical 8.00 bits)
+  Min:         111 bits
+  Max:         147 bits
+
+Per-share Hamming symmetry (k=1):
+  share_0: mean=127.37  std=7.43  min=111  max=147
+  share_1: mean=126.17  std=6.13  min=113  max=138
+  share_2: mean=126.77  std=7.09  min=116  max=146
+
+Decode latency by outcome class (ms):
+  k=1 fail:     mean=21.026  std=7.803  min=11.062  max=44.165
+  k=2 success:  mean=655.102  std=93.171  min=474.226  max=836.714
+  k=3 success:  mean=525.760  std=19.157  min=480.481  max=587.637
+
+k=1 error type breakdown:
+  InvalidTag: 90/90 (100.0%)
+=== Running T03_pipeline_overhead ===
+T03 | 100 MB | rep 1/10
+      RS=295.66ms (71.9%)  AES=115.48ms (28.1%)  Stall=411.17ms
+T03 | 100 MB | rep 2/10
+      RS=291.31ms (73.7%)  AES=103.73ms (26.3%)  Stall=395.07ms
+T03 | 100 MB | rep 3/10
+      RS=291.5ms (73.8%)  AES=103.52ms (26.2%)  Stall=395.05ms
+T03 | 100 MB | rep 4/10
+      RS=292.94ms (73.8%)  AES=103.76ms (26.2%)  Stall=396.73ms
+T03 | 100 MB | rep 5/10
+      RS=291.92ms (73.4%)  AES=105.66ms (26.6%)  Stall=397.61ms
+T03 | 100 MB | rep 6/10
+      RS=290.05ms (73.7%)  AES=103.71ms (26.3%)  Stall=393.78ms
+T03 | 100 MB | rep 7/10
+      RS=289.43ms (73.6%)  AES=103.79ms (26.4%)  Stall=393.25ms
+T03 | 100 MB | rep 8/10
+      RS=290.72ms (73.6%)  AES=104.25ms (26.4%)  Stall=394.99ms
+T03 | 100 MB | rep 9/10
+      RS=290.75ms (73.6%)  AES=104.11ms (26.4%)  Stall=394.89ms
+T03 | 100 MB | rep 10/10
+      RS=290.32ms (73.8%)  AES=103.1ms (26.2%)  Stall=393.45ms
+T03 | 200 MB | rep 1/10
+      RS=589.91ms (74.2%)  AES=205.33ms (25.8%)  Stall=795.27ms
+T03 | 200 MB | rep 2/10
+      RS=590.77ms (74.3%)  AES=204.38ms (25.7%)  Stall=795.17ms
+T03 | 200 MB | rep 3/10
+      RS=584.66ms (74.0%)  AES=205.71ms (26.0%)  Stall=790.4ms
+T03 | 200 MB | rep 4/10
+      RS=588.52ms (74.3%)  AES=203.48ms (25.7%)  Stall=792.03ms
+T03 | 200 MB | rep 5/10
+      RS=584.52ms (74.1%)  AES=204.59ms (25.9%)  Stall=789.13ms
+T03 | 200 MB | rep 6/10
+      RS=584.55ms (74.1%)  AES=204.22ms (25.9%)  Stall=788.8ms
+T03 | 200 MB | rep 7/10
+      RS=583.5ms (74.1%)  AES=204.21ms (25.9%)  Stall=787.73ms
+T03 | 200 MB | rep 8/10
+      RS=585.92ms (74.0%)  AES=206.11ms (26.0%)  Stall=792.05ms
+T03 | 200 MB | rep 9/10
+      RS=584.52ms (74.0%)  AES=205.2ms (26.0%)  Stall=789.74ms
+T03 | 200 MB | rep 10/10
+      RS=586.6ms (74.1%)  AES=204.49ms (25.8%)  Stall=791.12ms
+T03 | 300 MB | rep 1/10
+      RS=721.33ms (70.1%)  AES=307.92ms (29.9%)  Stall=1029.28ms
+T03 | 300 MB | rep 2/10
+      RS=721.94ms (70.1%)  AES=307.45ms (29.9%)  Stall=1029.41ms
+T03 | 300 MB | rep 3/10
+      RS=721.35ms (70.2%)  AES=306.22ms (29.8%)  Stall=1027.59ms
+T03 | 300 MB | rep 4/10
+      RS=723.27ms (70.3%)  AES=305.74ms (29.7%)  Stall=1029.04ms
+T03 | 300 MB | rep 5/10
+      RS=724.46ms (70.3%)  AES=306.39ms (29.7%)  Stall=1030.88ms
+T03 | 300 MB | rep 6/10
+      RS=722.31ms (70.3%)  AES=304.9ms (29.7%)  Stall=1027.23ms
+T03 | 300 MB | rep 7/10
+      RS=722.27ms (70.2%)  AES=306.11ms (29.8%)  Stall=1028.41ms
+T03 | 300 MB | rep 8/10
+      RS=721.41ms (70.1%)  AES=308.27ms (29.9%)  Stall=1029.71ms
+T03 | 300 MB | rep 9/10
+      RS=722.55ms (70.3%)  AES=304.95ms (29.7%)  Stall=1027.53ms
+T03 | 300 MB | rep 10/10
+      RS=723.42ms (70.2%)  AES=306.87ms (29.8%)  Stall=1030.32ms
+T03 | 400 MB | rep 1/10
+      RS=1180.51ms (73.7%)  AES=421.27ms (26.3%)  Stall=1601.8ms
+T03 | 400 MB | rep 2/10
+      RS=1178.24ms (73.8%)  AES=419.14ms (26.2%)  Stall=1597.41ms
+T03 | 400 MB | rep 3/10
+      RS=1179.82ms (73.9%)  AES=416.88ms (26.1%)  Stall=1596.72ms
+T03 | 400 MB | rep 4/10
+      RS=1178.11ms (73.8%)  AES=418.99ms (26.2%)  Stall=1597.12ms
+T03 | 400 MB | rep 5/10
+      RS=1176.36ms (73.7%)  AES=418.89ms (26.3%)  Stall=1595.28ms
+T03 | 400 MB | rep 6/10
+      RS=1179.55ms (73.8%)  AES=418.04ms (26.2%)  Stall=1597.61ms
+T03 | 400 MB | rep 7/10
+      RS=1173.02ms (73.7%)  AES=418.08ms (26.3%)  Stall=1591.12ms
+T03 | 400 MB | rep 8/10
+      RS=1171.45ms (73.7%)  AES=418.22ms (26.3%)  Stall=1589.69ms
+T03 | 400 MB | rep 9/10
+      RS=1171.19ms (73.5%)  AES=422.31ms (26.5%)  Stall=1593.53ms
+T03 | 400 MB | rep 10/10
+      RS=1202.95ms (74.3%)  AES=415.0ms (25.6%)  Stall=1617.97ms
+T03 | 500 MB | rep 1/10
+      RS=1540.06ms (74.2%)  AES=534.53ms (25.8%)  Stall=2074.62ms
+T03 | 500 MB | rep 2/10
+      RS=1482.85ms (74.1%)  AES=517.27ms (25.9%)  Stall=2000.14ms
+T03 | 500 MB | rep 3/10
+      RS=1481.72ms (74.0%)  AES=521.73ms (26.0%)  Stall=2003.48ms
+T03 | 500 MB | rep 4/10
+      RS=1482.74ms (74.0%)  AES=521.04ms (26.0%)  Stall=2003.81ms
+T03 | 500 MB | rep 5/10
+      RS=1486.99ms (74.0%)  AES=522.19ms (26.0%)  Stall=2009.2ms
+T03 | 500 MB | rep 6/10
+      RS=1489.36ms (74.0%)  AES=524.37ms (26.0%)  Stall=2013.75ms
+T03 | 500 MB | rep 7/10
+      RS=1482.46ms (74.1%)  AES=518.52ms (25.9%)  Stall=2001.01ms
+T03 | 500 MB | rep 8/10
+      RS=1481.35ms (73.6%)  AES=531.93ms (26.4%)  Stall=2013.32ms
+T03 | 500 MB | rep 9/10
+      RS=1464.35ms (74.0%)  AES=514.12ms (26.0%)  Stall=1978.5ms
+T03 | 500 MB | rep 10/10
+      RS=1467.8ms (74.0%)  AES=514.86ms (26.0%)  Stall=1982.69ms
+T03 | 600 MB | rep 1/10
+      RS=1434.23ms (70.2%)  AES=609.96ms (29.8%)  Stall=2044.22ms
+T03 | 600 MB | rep 2/10
+      RS=1427.96ms (69.8%)  AES=617.31ms (30.2%)  Stall=2045.3ms
+T03 | 600 MB | rep 3/10
+      RS=1428.26ms (70.0%)  AES=613.38ms (30.0%)  Stall=2041.67ms
+T03 | 600 MB | rep 4/10
+      RS=1430.34ms (69.9%)  AES=616.57ms (30.1%)  Stall=2046.94ms
+T03 | 600 MB | rep 5/10
+      RS=1438.61ms (70.2%)  AES=611.84ms (29.8%)  Stall=2050.48ms
+T03 | 600 MB | rep 6/10
+      RS=1432.19ms (69.8%)  AES=619.31ms (30.2%)  Stall=2051.53ms
+T03 | 600 MB | rep 7/10
+      RS=1429.14ms (69.9%)  AES=615.75ms (30.1%)  Stall=2044.92ms
+T03 | 600 MB | rep 8/10
+      RS=1523.19ms (71.4%)  AES=610.14ms (28.6%)  Stall=2133.35ms
+T03 | 600 MB | rep 9/10
+      RS=1430.31ms (70.1%)  AES=609.89ms (29.9%)  Stall=2040.23ms
+T03 | 600 MB | rep 10/10
+      RS=1425.65ms (70.0%)  AES=611.76ms (30.0%)  Stall=2037.44ms
+T03 | 700 MB | rep 1/10
+      RS=2038.03ms (74.0%)  AES=716.67ms (26.0%)  Stall=2754.73ms
+T03 | 700 MB | rep 2/10
+      RS=2089.37ms (74.1%)  AES=729.8ms (25.9%)  Stall=2819.19ms
+T03 | 700 MB | rep 3/10
+      RS=2082.71ms (74.1%)  AES=726.42ms (25.9%)  Stall=2809.16ms
+T03 | 700 MB | rep 4/10
+      RS=2078.5ms (74.2%)  AES=723.55ms (25.8%)  Stall=2802.07ms
+T03 | 700 MB | rep 5/10
+      RS=2078.3ms (73.9%)  AES=734.5ms (26.1%)  Stall=2812.83ms
+T03 | 700 MB | rep 6/10
+      RS=2090.75ms (74.2%)  AES=727.77ms (25.8%)  Stall=2818.54ms
+T03 | 700 MB | rep 7/10
+      RS=2082.97ms (74.0%)  AES=730.06ms (26.0%)  Stall=2813.06ms
+T03 | 700 MB | rep 8/10
+      RS=2081.93ms (74.2%)  AES=723.99ms (25.8%)  Stall=2805.95ms
+T03 | 700 MB | rep 9/10
+      RS=2079.67ms (74.1%)  AES=728.7ms (25.9%)  Stall=2808.4ms
+T03 | 700 MB | rep 10/10
+      RS=2087.33ms (74.2%)  AES=725.62ms (25.8%)  Stall=2812.98ms
+T03 | 800 MB | rep 1/10
+      RS=2390.18ms (74.0%)  AES=838.68ms (26.0%)  Stall=3228.89ms
+T03 | 800 MB | rep 2/10
+      RS=2363.71ms (74.1%)  AES=824.73ms (25.9%)  Stall=3188.47ms
+T03 | 800 MB | rep 3/10
+      RS=2379.26ms (74.0%)  AES=837.61ms (26.0%)  Stall=3216.9ms
+T03 | 800 MB | rep 4/10
+      RS=2374.67ms (74.0%)  AES=833.7ms (26.0%)  Stall=3208.39ms
+T03 | 800 MB | rep 5/10
+      RS=2373.92ms (74.1%)  AES=830.12ms (25.9%)  Stall=3204.07ms
+T03 | 800 MB | rep 6/10
+      RS=2420.84ms (74.2%)  AES=840.27ms (25.8%)  Stall=3261.13ms
+T03 | 800 MB | rep 7/10
+      RS=2374.54ms (74.4%)  AES=817.23ms (25.6%)  Stall=3191.8ms
+T03 | 800 MB | rep 8/10
+      RS=2376.55ms (74.1%)  AES=832.01ms (25.9%)  Stall=3208.59ms
+T03 | 800 MB | rep 9/10
+      RS=2366.79ms (74.1%)  AES=826.36ms (25.9%)  Stall=3193.17ms
+T03 | 800 MB | rep 10/10
+      RS=2378.0ms (74.2%)  AES=827.57ms (25.8%)  Stall=3205.6ms
+T03 | 900 MB | rep 1/10
+      RS=2168.57ms (69.3%)  AES=960.83ms (30.7%)  Stall=3129.43ms
+T03 | 900 MB | rep 2/10
+      RS=2145.49ms (69.0%)  AES=964.12ms (31.0%)  Stall=3109.64ms
+T03 | 900 MB | rep 3/10
+      RS=2141.82ms (68.8%)  AES=971.37ms (31.2%)  Stall=3113.21ms
+T03 | 900 MB | rep 4/10
+      RS=2168.77ms (69.1%)  AES=970.34ms (30.9%)  Stall=3139.14ms
+T03 | 900 MB | rep 5/10
+      RS=2142.16ms (68.8%)  AES=970.15ms (31.2%)  Stall=3112.33ms
+T03 | 900 MB | rep 6/10
+      RS=2139.4ms (68.9%)  AES=966.24ms (31.1%)  Stall=3105.66ms
+T03 | 900 MB | rep 7/10
+      RS=2142.69ms (68.6%)  AES=980.79ms (31.4%)  Stall=3123.51ms
+T03 | 900 MB | rep 8/10
+      RS=2152.42ms (68.8%)  AES=974.29ms (31.2%)  Stall=3126.73ms
+T03 | 900 MB | rep 9/10
+      RS=2139.81ms (69.0%)  AES=961.3ms (31.0%)  Stall=3101.14ms
+T03 | 900 MB | rep 10/10
+      RS=2141.66ms (68.9%)  AES=968.16ms (31.1%)  Stall=3109.85ms
+T03 | 1000 MB | rep 1/10
+      RS=2954.69ms (74.2%)  AES=1025.28ms (25.8%)  Stall=3980.0ms
+T03 | 1000 MB | rep 2/10
+      RS=2941.84ms (74.0%)  AES=1031.81ms (26.0%)  Stall=3973.67ms
+T03 | 1000 MB | rep 3/10
+      RS=2936.66ms (73.8%)  AES=1044.97ms (26.2%)  Stall=3981.66ms
+T03 | 1000 MB | rep 4/10
+      RS=2943.79ms (74.1%)  AES=1030.93ms (25.9%)  Stall=3974.75ms
+T03 | 1000 MB | rep 5/10
+      RS=2943.28ms (74.1%)  AES=1030.06ms (25.9%)  Stall=3973.37ms
+T03 | 1000 MB | rep 6/10
+      RS=2948.63ms (74.0%)  AES=1037.97ms (26.0%)  Stall=3986.63ms
+T03 | 1000 MB | rep 7/10
+      RS=2945.13ms (74.0%)  AES=1035.19ms (26.0%)  Stall=3980.35ms
+T03 | 1000 MB | rep 8/10
+      RS=2945.38ms (74.0%)  AES=1033.63ms (26.0%)  Stall=3979.03ms
+T03 | 1000 MB | rep 9/10
+      RS=2935.86ms (74.0%)  AES=1029.49ms (26.0%)  Stall=3965.38ms
+T03 | 1000 MB | rep 10/10
+      RS=2945.69ms (74.1%)  AES=1031.76ms (25.9%)  Stall=3977.47ms
+  Saved → /home/nkimr25/nss-ec/tests/T03_pipeline_overhead/../../results/T03_pipeline_overhead/run_01.json
+
+T03 complete — 100 measurements saved.
+=== Running T04_erasure_coding ===

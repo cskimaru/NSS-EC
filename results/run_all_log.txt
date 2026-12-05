@@ -1,0 +1,151 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/run.py", line 30, in <module>
+    from core.cloud_client import upload_file, download_file, ensure_buckets, _make_endpoint, ENDPOINTS
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T05_adversary/run.py", line 57, in <module>
+    from core.cloud_client import upload_file, download_object, ensure_buckets, ENDPOINTS
+  File "/home/nkimr25/nss-ec/tests/T05_adversary/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T05_adversary/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/run.py", line 17, in <module>
+    from core.cloud_client import upload_file, download_file, ensure_buckets, NUM_CSP
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T07_cascading_failure/run.py", line 21, in <module>
+    from core.cloud_client import upload_file, download_file, ensure_buckets
+  File "/home/nkimr25/nss-ec/tests/T07_cascading_failure/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T07_cascading_failure/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T08_rekeying/run.py", line 42, in <module>
+    from core.cloud_client import (upload_file, ensure_buckets, download_object,
+  File "/home/nkimr25/nss-ec/tests/T08_rekeying/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T08_rekeying/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T09_provider_replacement/run.py", line 34, in <module>
+    from core.cloud_client import (upload_file, download_file, download_object,
+  File "/home/nkimr25/nss-ec/tests/T09_provider_replacement/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T09_provider_replacement/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T10_storage_efficiency/run.py", line 20, in <module>
+    from core.cloud_client import upload_file, ensure_buckets, _make_client, ENDPOINTS
+  File "/home/nkimr25/nss-ec/tests/T10_storage_efficiency/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T10_storage_efficiency/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T11_compare/run.py", line 54, in <module>
+    from core.cloud_client import (
+  File "/home/nkimr25/nss-ec/tests/T11_compare/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T11_compare/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T12_parallel/run.py", line 16, in <module>
+    from core.cloud_client import upload_file, ensure_buckets
+  File "/home/nkimr25/nss-ec/tests/T12_parallel/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T12_parallel/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T13_tcp_rto/run.py", line 51, in <module>
+    from core.cloud_client import (upload_file, download_file, delete_file_objects,
+  File "/home/nkimr25/nss-ec/tests/T13_tcp_rto/../../core/cloud_client.py", line 35, in <module>
+    from core.quic_transport import SyncQUICEndpoint
+  File "/home/nkimr25/nss-ec/tests/T13_tcp_rto/../../core/quic_transport.py", line 57, in <module>
+    from aioquic.asyncio.protocol import QuicConnectionProtocol
+ModuleNotFoundError: No module named 'aioquic'
+
+NSS-EC Test Suite — T01 through T13
+Cryptographically Sovereign Multi-Cloud Storage
+──────────────────────────────────────────────────────────────────────
+Running 10 test(s)
+
+
+======================================================================
+  T03: Integrity: AES-256-GCM tamper detection (all 9 shards per trial)
+======================================================================
+
+  [FAIL] T03 completed in 0.3s
+
+======================================================================
+  T05: Adversarial model: legal subpoena + full CSP cooperation
+======================================================================
+
+  [FAIL] T05 completed in 0.2s
+
+======================================================================
+  T06: Single CSP failure: recovery from any one provider going offline
+======================================================================
+
+  [FAIL] T06 completed in 0.2s
+
+======================================================================
+  T07: Cascading failure: 3 sequential CSP failures, all data recovered
+======================================================================
+
+  [FAIL] T07 completed in 0.2s
+
+======================================================================
+  T08: Proactive rekeying: old shares blocked, new shares reconstruct correctly
+======================================================================
+
+  [FAIL] T08 completed in 0.2s
+
+======================================================================
+  T09: Provider replacement: live migration without plaintext exposure
+======================================================================
+
+  [FAIL] T09 completed in 0.2s
+
+======================================================================
+  T10: Storage overhead: NSS-EC vs SSS-on-data vs RS-only
+======================================================================
+
+  [FAIL] T10 completed in 0.2s
+
+======================================================================
+  T11: Comparative baseline: NSS-EC vs Plain S3 vs AES-only vs RS-only
+======================================================================
+
+  [FAIL] T11 completed in 0.2s
+
+======================================================================
+  T12: Throughput profiling: parallel vs sequential upload, 10 sizes × 20 reps
+======================================================================
+
+  [FAIL] T12 completed in 0.2s
+
+======================================================================
+  T13: QUIC transport: RTT sweep + stall immunity + stream parallelism
+======================================================================
+
+  [FAIL] T13 completed in 0.2s
+
+======================================================================
+RESULTS: 0 passed, 10 failed
+  FAILED: T03, T05, T06, T07, T08, T09, T10, T11, T12, T13

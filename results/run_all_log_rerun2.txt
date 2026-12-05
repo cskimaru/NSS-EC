@@ -1,0 +1,271 @@
+nohup: ignoring input
+
+NSS-EC Test Suite — T01 through T13
+Cryptographically Sovereign Multi-Cloud Storage
+──────────────────────────────────────────────────────────────────────
+Running 10 test(s)
+
+
+======================================================================
+  T03: Integrity: AES-256-GCM tamper detection (all 9 shards per trial)
+======================================================================
+  Warmup OK  Azure-US
+  Warmup OK  AWS-Japan
+  Warmup OK  GCP-APAC
+T03 | 100 MB | rep 1/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 2/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 3/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 4/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 5/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 6/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 7/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 8/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 9/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 10/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 200 MB | rep 1/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 200 MB | rep 2/10 — testing all 9 shards
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/run.py", line 116, in <module>
+    records = run_one(size_mb, rep)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/run.py", line 78, in run_one
+    upload_file(file_id, result, parallel=True)
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/cloud_client.py", line 301, in upload_file
+    timings[f"csp{i}_upload_s"] = f.result()
+                                  ^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/cloud_client.py", line 273, in upload_csp
+    client.put(f"{file_id}/shard_{shard_idx}", payload)
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/quic_transport.py", line 291, in put
+    self._run(self._proto.put(key, data))
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/quic_transport.py", line 288, in _run
+    return fut.result(timeout=TIMEOUT + 5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/quic_transport.py", line 183, in put
+    self._decode_response(raw)   # raises on error
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/quic_transport.py", line 178, in _decode_response
+    raise RuntimeError(f"QUIC proxy error: {data.decode(errors='replace')}")
+RuntimeError: QUIC proxy error: An error occurred (InternalError) when calling the PutObject operation (reached max retries: 2): We encountered an internal error, please try again.
+
+  [FAIL] T03 completed in 1384.5s
+
+======================================================================
+  T05: Adversarial model: legal subpoena + full CSP cooperation
+======================================================================
+  Warmup OK  AWS-Japan
+  Warmup warn  GCP-APAC: QUIC proxy error: An error occurred (InternalError) when calling the PutObject operation (reached max retries: 2): We encountered an internal error, please try again.
+  Warmup OK  Azure-US
+T_ADVERSARY | 100 MB | rep 1/30
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T05_adversary/run.py", line 316, in <module>
+    f"B(two-CSP): recovery={'OK' if sB['threshold_correct'] else 'FAIL!'}  "
+                                    ~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'threshold_correct'
+
+  [FAIL] T05 completed in 43.3s
+
+======================================================================
+  T06: Single CSP failure: recovery from any one provider going offline
+======================================================================
+  Warmup OK  AWS-Japan
+  Warmup OK  Azure-US
+  Warmup OK  GCP-APAC
+T06 | 100 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=8.64s
+T06 | 100 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=8.181s
+T06 | 100 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=7.861s
+T06 | 100 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=8.226s
+T06 | 100 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=8.313s
+T06 | 100 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=7.885s
+T06 | 100 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=8.156s
+T06 | 100 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=8.144s
+T06 | 100 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=7.993s
+T06 | 100 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=8.077s
+T06 | 100 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=8.145s
+T06 | 100 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=7.99s
+T06 | 100 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=8.189s
+T06 | 100 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=8.168s
+T06 | 100 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=8.075s
+T06 | 100 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=8.168s
+T06 | 100 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=8.315s
+T06 | 100 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=7.929s
+T06 | 100 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=8.077s
+T06 | 100 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=8.032s
+T06 | 100 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=7.872s
+T06 | 100 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=8.276s
+T06 | 100 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=8.118s
+T06 | 100 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=7.874s
+T06 | 100 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=8.044s
+T06 | 100 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=8.093s
+T06 | 100 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=7.861s
+T06 | 100 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=8.13s
+T06 | 100 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=8.269s
+T06 | 100 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=7.897s
+T06 | 200 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=15.979s
+T06 | 200 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=16.321s
+T06 | 200 MB | rep 1 | CSP2 offline
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/run.py", line 62, in <module>
+    r = run_one(size_mb, rep, offline_csp)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/run.py", line 37, in run_one
+    recovered = download_file(file_id, available_csps=available)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/../../core/cloud_client.py", line 344, in download_file
+    payload = client.get(f"{file_id}/shard_{shard_idx}")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/../../core/quic_transport.py", line 294, in get
+    return self._run(self._proto.get(key))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T06_recovery/../../core/quic_transport.py", line 288, in _run
+    return fut.result(timeout=TIMEOUT + 5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+TimeoutError

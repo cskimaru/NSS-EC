@@ -1,0 +1,82 @@
+nohup: ignoring input
+
+NSS-EC Test Suite — T01 through T13
+Cryptographically Sovereign Multi-Cloud Storage
+──────────────────────────────────────────────────────────────────────
+Running 10 test(s)
+
+
+======================================================================
+  T03: Integrity: AES-256-GCM tamper detection (all 9 shards per trial)
+======================================================================
+  Warmup OK  AWS-Japan
+  Warmup OK  GCP-APAC
+  Warmup OK  Azure-US
+T03 | 100 MB | rep 1/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 2/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 3/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 4/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 5/10 — testing all 9 shards
+      shard 0: DETECTED
+      shard 1: DETECTED
+      shard 2: DETECTED
+      shard 3: DETECTED
+      shard 4: DETECTED
+      shard 5: DETECTED
+      shard 6: MISSED!
+      shard 7: MISSED!
+      shard 8: MISSED!
+T03 | 100 MB | rep 6/10 — testing all 9 shards
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/run.py", line 116, in <module>
+    records = run_one(size_mb, rep)
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/run.py", line 96, in run_one
+    restore_shard(file_id, shard_idx, original)
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/run.py", line 65, in restore_shard
+    with _make_endpoint(ep) as client:
+         ^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/cloud_client.py", line 64, in _make_endpoint
+    return SyncQUICEndpoint(ep["quic_host"], ep["quic_port"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T03_tamper/../../core/quic_transport.py", line 274, in __init__
+    fut.result(timeout=10)
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 458, in result
+    raise TimeoutError()
+TimeoutError
