@@ -1,0 +1,3916 @@
+{
+  "test_id": "T06_recovery",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-06T08:05:12.693458+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "SeaweedFS-3node",
+    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+  },
+  "measurements": [
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 7.92,
+      "hash_match": true,
+      "recovered_hash": "41fb736dfa6b337c021481f82941559f2d1744d7a35650705716509ef5e506c5",
+      "original_hash": "41fb736dfa6b337c021481f82941559f2d1744d7a35650705716509ef5e506c5"
+    },
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 7.98,
+      "hash_match": true,
+      "recovered_hash": "4c01fa49d24afa5753f73632fa542eca6b95bdffcfe4f4555d627994512c53a1",
+      "original_hash": "4c01fa49d24afa5753f73632fa542eca6b95bdffcfe4f4555d627994512c53a1"
+    },
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.825,
+      "hash_match": true,
+      "recovered_hash": "bdb87adbe2751243568ed5577a98384dbf3b6b72da345ea158a634449ed2ad47",
+      "original_hash": "bdb87adbe2751243568ed5577a98384dbf3b6b72da345ea158a634449ed2ad47"
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 8.122,
+      "hash_match": true,
+      "recovered_hash": "6d9aaf64c8dc911fedd8ea4e20257537e8618391a66b87574f4d5e8d2fcced4b",
+      "original_hash": "6d9aaf64c8dc911fedd8ea4e20257537e8618391a66b87574f4d5e8d2fcced4b"
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 7.891,
+      "hash_match": true,
+      "recovered_hash": "73fd8d097d5179d4814a2cefbe604843be794a549885ade4b82f5970a0df45dd",
+      "original_hash": "73fd8d097d5179d4814a2cefbe604843be794a549885ade4b82f5970a0df45dd"
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.842,
+      "hash_match": true,
+      "recovered_hash": "9fa0c480706af59bc55e29f691e57b5b62bf3daa7cb98df12c03759f1bf29a4a",
+      "original_hash": "9fa0c480706af59bc55e29f691e57b5b62bf3daa7cb98df12c03759f1bf29a4a"
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 7.958,
+      "hash_match": true,
+      "recovered_hash": "4972dedb0979ba2d4e027a8cf8e59480398e2206c1346c32affbadcd8a6cc05d",
+      "original_hash": "4972dedb0979ba2d4e027a8cf8e59480398e2206c1346c32affbadcd8a6cc05d"
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 7.902,
+      "hash_match": true,
+      "recovered_hash": "b857a73c3c337e4c3f26553975ce3ee50e388bfdd0651d3274ee3ca8da9abdd2",
+      "original_hash": "b857a73c3c337e4c3f26553975ce3ee50e388bfdd0651d3274ee3ca8da9abdd2"
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.672,
+      "hash_match": true,
+      "recovered_hash": "b0c8f2098c9acaf7e189f077a3acfe38f78a374c3539e4234d6fbb3b8cd0540c",
+      "original_hash": "b0c8f2098c9acaf7e189f077a3acfe38f78a374c3539e4234d6fbb3b8cd0540c"
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 8.024,
+      "hash_match": true,
+      "recovered_hash": "dd9e4bb693a370b48cc24c696dcde64c543b0b074719aeabe0b9725ed5661707",
+      "original_hash": "dd9e4bb693a370b48cc24c696dcde64c543b0b074719aeabe0b9725ed5661707"
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 8.022,
+      "hash_match": true,
+      "recovered_hash": "a316547b3eb4c9aa0f43f4a9f3799e05664712e80f51f1ba2f315dd163720194",
+      "original_hash": "a316547b3eb4c9aa0f43f4a9f3799e05664712e80f51f1ba2f315dd163720194"
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.861,
+      "hash_match": true,
+      "recovered_hash": "0eaea3eb78ae58acbe5f3af04bd259a242881dd56d2c1f8674b69691b147f8b7",
+      "original_hash": "0eaea3eb78ae58acbe5f3af04bd259a242881dd56d2c1f8674b69691b147f8b7"
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 8.069,
+      "hash_match": true,
+      "recovered_hash": "1409d507dfb38d3494907e14e21d8017679487634fbe6abeb46f25adf54aab0a",
+      "original_hash": "1409d507dfb38d3494907e14e21d8017679487634fbe6abeb46f25adf54aab0a"
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 7.963,
+      "hash_match": true,
+      "recovered_hash": "e92b2ad6c57df7a98deb9b0f3b37ecf075b8010703ca65d515e0de56269a2073",
+      "original_hash": "e92b2ad6c57df7a98deb9b0f3b37ecf075b8010703ca65d515e0de56269a2073"
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.704,
+      "hash_match": true,
+      "recovered_hash": "8f117780761481847bfb93272e1274e5bd61f35b070570b8f69fb257ba841ade",
+      "original_hash": "8f117780761481847bfb93272e1274e5bd61f35b070570b8f69fb257ba841ade"
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 8.046,
+      "hash_match": true,
+      "recovered_hash": "f10c6c960cd0127584d1dc37525c34b06286212d3b0d6194b4aafec5a2645b55",
+      "original_hash": "f10c6c960cd0127584d1dc37525c34b06286212d3b0d6194b4aafec5a2645b55"
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 8.085,
+      "hash_match": true,
+      "recovered_hash": "1fe3169fb50603ba0bf7a88f8a6da0e6141cba4a1f28ff73cd2a01f58dfe67df",
+      "original_hash": "1fe3169fb50603ba0bf7a88f8a6da0e6141cba4a1f28ff73cd2a01f58dfe67df"
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.745,
+      "hash_match": true,
+      "recovered_hash": "6c0cf6159cc253b9f341e6ba1f61991144bd6cb0c31e941cd3b21b9fe9bb7dfe",
+      "original_hash": "6c0cf6159cc253b9f341e6ba1f61991144bd6cb0c31e941cd3b21b9fe9bb7dfe"
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 7.991,
+      "hash_match": true,
+      "recovered_hash": "ab5c0f99d2b15045d3a2892bb7fc57453e956e64002ccc31c03b891eaa1fe1b1",
+      "original_hash": "ab5c0f99d2b15045d3a2892bb7fc57453e956e64002ccc31c03b891eaa1fe1b1"
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 8.114,
+      "hash_match": true,
+      "recovered_hash": "b7eaa1076e4d508637259cd6bc8be27c35683a384ebeebe9ed33769b716cf54e",
+      "original_hash": "b7eaa1076e4d508637259cd6bc8be27c35683a384ebeebe9ed33769b716cf54e"
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.844,
+      "hash_match": true,
+      "recovered_hash": "ad978b09dc0d6b062b8699e89c20c9e1495e75c8d0df81b80cb2aca4b8959149",
+      "original_hash": "ad978b09dc0d6b062b8699e89c20c9e1495e75c8d0df81b80cb2aca4b8959149"
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 7.892,
+      "hash_match": true,
+      "recovered_hash": "56b15c43fb71401c684beda697969b3de7b82f64fb1787ad8e81b53fa1ac92bc",
+      "original_hash": "56b15c43fb71401c684beda697969b3de7b82f64fb1787ad8e81b53fa1ac92bc"
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 7.9,
+      "hash_match": true,
+      "recovered_hash": "00d6ebfb908bbc58d1791f512b8c98eb8e81e2cf4a6fa952a83f7abadb565ca9",
+      "original_hash": "00d6ebfb908bbc58d1791f512b8c98eb8e81e2cf4a6fa952a83f7abadb565ca9"
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.685,
+      "hash_match": true,
+      "recovered_hash": "a62c1d22506673facaf05a4593db3b1261b83ec92f7bef3b95f2b683bc73b7ac",
+      "original_hash": "a62c1d22506673facaf05a4593db3b1261b83ec92f7bef3b95f2b683bc73b7ac"
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 7.78,
+      "hash_match": true,
+      "recovered_hash": "0c5ac317b4de8266cd560750eb0fb8826c7a11cbf90bc125ec3c7c2fae46eaed",
+      "original_hash": "0c5ac317b4de8266cd560750eb0fb8826c7a11cbf90bc125ec3c7c2fae46eaed"
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 7.9,
+      "hash_match": true,
+      "recovered_hash": "e43ae70f828713c76450b197a609a788f14c17c0167e28263beca961bf78777e",
+      "original_hash": "e43ae70f828713c76450b197a609a788f14c17c0167e28263beca961bf78777e"
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.904,
+      "hash_match": true,
+      "recovered_hash": "0b93ba061132b90a7b2b8d2df93ac83db4df0d2e8936195f344557968136b03b",
+      "original_hash": "0b93ba061132b90a7b2b8d2df93ac83db4df0d2e8936195f344557968136b03b"
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 7.986,
+      "hash_match": true,
+      "recovered_hash": "146b3f1d8488dea2a5c0f0f94a81b8c9d82fcd809497a460d08e7f7332f5e3d2",
+      "original_hash": "146b3f1d8488dea2a5c0f0f94a81b8c9d82fcd809497a460d08e7f7332f5e3d2"
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 7.978,
+      "hash_match": true,
+      "recovered_hash": "bc50f1269d5a8ba164a600945a67f21d304ea493ea5bd568f7c70ff9d7db61fa",
+      "original_hash": "bc50f1269d5a8ba164a600945a67f21d304ea493ea5bd568f7c70ff9d7db61fa"
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 7.654,
+      "hash_match": true,
+      "recovered_hash": "2c022072f8267bf05c28c3e0922bb3125a835f0d26651c3ccc7723fab19bd025",
+      "original_hash": "2c022072f8267bf05c28c3e0922bb3125a835f0d26651c3ccc7723fab19bd025"
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.466,
+      "hash_match": true,
+      "recovered_hash": "c02767f0f995b93a77a52d080b01f970e9fe3fa180408ee36efadeb2f80aa992",
+      "original_hash": "c02767f0f995b93a77a52d080b01f970e9fe3fa180408ee36efadeb2f80aa992"
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.745,
+      "hash_match": true,
+      "recovered_hash": "581ca05c14c737bf5d152ee7aacc6af705e5bc161b16ecb628ffb747ad6f5b79",
+      "original_hash": "581ca05c14c737bf5d152ee7aacc6af705e5bc161b16ecb628ffb747ad6f5b79"
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.225,
+      "hash_match": true,
+      "recovered_hash": "9ceb50f22f4f6ef20d55fe77d5d4b691e9dbcf2a0d033a23fc8b298024bd218c",
+      "original_hash": "9ceb50f22f4f6ef20d55fe77d5d4b691e9dbcf2a0d033a23fc8b298024bd218c"
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.553,
+      "hash_match": true,
+      "recovered_hash": "99bd631f5fd211b8eaa0591758a6dfe518e1796a8374d4bb89b0eb4c82cc24c9",
+      "original_hash": "99bd631f5fd211b8eaa0591758a6dfe518e1796a8374d4bb89b0eb4c82cc24c9"
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.859,
+      "hash_match": true,
+      "recovered_hash": "28e4246a8e41d77865726947dd7c5b8b338c3d1f2d10434574c3c5c0412c9806",
+      "original_hash": "28e4246a8e41d77865726947dd7c5b8b338c3d1f2d10434574c3c5c0412c9806"
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.256,
+      "hash_match": true,
+      "recovered_hash": "822dec6f22925ea191fe90d331baa2c9eac854e488f4905f0c60aa997c9ec281",
+      "original_hash": "822dec6f22925ea191fe90d331baa2c9eac854e488f4905f0c60aa997c9ec281"
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.684,
+      "hash_match": true,
+      "recovered_hash": "394d3ab021e005c1fce46b8b9e09998441209fba35b29b4dd3c6a3cda3c52438",
+      "original_hash": "394d3ab021e005c1fce46b8b9e09998441209fba35b29b4dd3c6a3cda3c52438"
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.578,
+      "hash_match": true,
+      "recovered_hash": "9aaa68d00587115e6b1fc5e84762a49623491e145c3a8e865d7b425f825c529f",
+      "original_hash": "9aaa68d00587115e6b1fc5e84762a49623491e145c3a8e865d7b425f825c529f"
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.304,
+      "hash_match": true,
+      "recovered_hash": "607a65c7e6dd130a7a91794746a5961897db1e117dc2698e7a43c28769763ee8",
+      "original_hash": "607a65c7e6dd130a7a91794746a5961897db1e117dc2698e7a43c28769763ee8"
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.669,
+      "hash_match": true,
+      "recovered_hash": "509ea8e93ae98320380d48470bd10c533d5780ba05d952c5d4aa6a17e8e2e0e0",
+      "original_hash": "509ea8e93ae98320380d48470bd10c533d5780ba05d952c5d4aa6a17e8e2e0e0"
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.661,
+      "hash_match": true,
+      "recovered_hash": "9a815e288fd9160c82a1b91a5986a454e3f26ccee78e3e8660ebcb443145f2d9",
+      "original_hash": "9a815e288fd9160c82a1b91a5986a454e3f26ccee78e3e8660ebcb443145f2d9"
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.18,
+      "hash_match": true,
+      "recovered_hash": "c49e57babd46a32231f2adde3ceac5b561cf239a6426ac1a093c6fd813e17228",
+      "original_hash": "c49e57babd46a32231f2adde3ceac5b561cf239a6426ac1a093c6fd813e17228"
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.607,
+      "hash_match": true,
+      "recovered_hash": "a15ccd778032e854301efa891790c6a9b85a18eb66a39e7523bd03be04aff2b8",
+      "original_hash": "a15ccd778032e854301efa891790c6a9b85a18eb66a39e7523bd03be04aff2b8"
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.711,
+      "hash_match": true,
+      "recovered_hash": "69fb024e0156aa9f330e70197990c74944eedb176225d3eafa3402a156608968",
+      "original_hash": "69fb024e0156aa9f330e70197990c74944eedb176225d3eafa3402a156608968"
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.255,
+      "hash_match": true,
+      "recovered_hash": "6db357975bfa448af698ec5cb967acc5f93df6b6753163397e81372fe3516862",
+      "original_hash": "6db357975bfa448af698ec5cb967acc5f93df6b6753163397e81372fe3516862"
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.741,
+      "hash_match": true,
+      "recovered_hash": "ed5ee414dd4034bdd4394beff5466ad7a41c4d698b8776b9b5f7fef65622b90f",
+      "original_hash": "ed5ee414dd4034bdd4394beff5466ad7a41c4d698b8776b9b5f7fef65622b90f"
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.811,
+      "hash_match": true,
+      "recovered_hash": "1d93128ef4d9995f79354b4b0ea8c95a72f4658fc3bbc569265f5d3fafa74e9b",
+      "original_hash": "1d93128ef4d9995f79354b4b0ea8c95a72f4658fc3bbc569265f5d3fafa74e9b"
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.195,
+      "hash_match": true,
+      "recovered_hash": "1460e3339c626dc9c724a83d767faa6736ebd6b62ef6a93cd0cbb536186488d3",
+      "original_hash": "1460e3339c626dc9c724a83d767faa6736ebd6b62ef6a93cd0cbb536186488d3"
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.828,
+      "hash_match": true,
+      "recovered_hash": "27a5b3a0dcb8afba682ad3e95a129a0c3473792f6fb621bbb6bfd4cf592df113",
+      "original_hash": "27a5b3a0dcb8afba682ad3e95a129a0c3473792f6fb621bbb6bfd4cf592df113"
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.679,
+      "hash_match": true,
+      "recovered_hash": "8c05b869bfcd35ed1d9c966d735b2f6ec4f598cb019d513e67d3fbebf4000543",
+      "original_hash": "8c05b869bfcd35ed1d9c966d735b2f6ec4f598cb019d513e67d3fbebf4000543"
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.254,
+      "hash_match": true,
+      "recovered_hash": "65848c8b63778482d6d8bfa4088b418f3f9af5c2ee3ea497cf05467546332ace",
+      "original_hash": "65848c8b63778482d6d8bfa4088b418f3f9af5c2ee3ea497cf05467546332ace"
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.749,
+      "hash_match": true,
+      "recovered_hash": "7134f3b48733fe1b801ded6997cc8c70894953fedd30a0ff321e9ec7147b6329",
+      "original_hash": "7134f3b48733fe1b801ded6997cc8c70894953fedd30a0ff321e9ec7147b6329"
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.747,
+      "hash_match": true,
+      "recovered_hash": "afd6442ce6dab7fe5d15a30e1f89dd8c1160de631b63ad55c5837b80f4e3701f",
+      "original_hash": "afd6442ce6dab7fe5d15a30e1f89dd8c1160de631b63ad55c5837b80f4e3701f"
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.235,
+      "hash_match": true,
+      "recovered_hash": "7d4bc50f79fad210e4b974b7d688c870d21956a5921c3f794ada92f942a32094",
+      "original_hash": "7d4bc50f79fad210e4b974b7d688c870d21956a5921c3f794ada92f942a32094"
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.656,
+      "hash_match": true,
+      "recovered_hash": "517384013bd26286182bdbcdaa326a1115b4a9bd856c335c6093bbd5119b493d",
+      "original_hash": "517384013bd26286182bdbcdaa326a1115b4a9bd856c335c6093bbd5119b493d"
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.696,
+      "hash_match": true,
+      "recovered_hash": "1f69d47c794328f461859aa82aa4b1ccaa27f127ad7dba19b2d6dbc9662bb87a",
+      "original_hash": "1f69d47c794328f461859aa82aa4b1ccaa27f127ad7dba19b2d6dbc9662bb87a"
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.135,
+      "hash_match": true,
+      "recovered_hash": "07fd3e5503032f7525ec15d5f443752a1e8d4de5bec102f582fc0d4c5b3d62f4",
+      "original_hash": "07fd3e5503032f7525ec15d5f443752a1e8d4de5bec102f582fc0d4c5b3d62f4"
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 15.746,
+      "hash_match": true,
+      "recovered_hash": "f651ca1bd50d78df0eaa41d2f4d9ab6227979faf684fcb25f8bb4d9a28a8a64b",
+      "original_hash": "f651ca1bd50d78df0eaa41d2f4d9ab6227979faf684fcb25f8bb4d9a28a8a64b"
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 15.685,
+      "hash_match": true,
+      "recovered_hash": "77ce3de01d3f8eb6a539bffbaf19f28feee59a3c14b31bda93e32add373866b4",
+      "original_hash": "77ce3de01d3f8eb6a539bffbaf19f28feee59a3c14b31bda93e32add373866b4"
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 15.182,
+      "hash_match": true,
+      "recovered_hash": "743f775d2deeebfb7a052b5e67f8a58b9f897a82013edbef17a4695153505a18",
+      "original_hash": "743f775d2deeebfb7a052b5e67f8a58b9f897a82013edbef17a4695153505a18"
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.281,
+      "hash_match": true,
+      "recovered_hash": "2a1cb5a32b1d07bb182c126f6d9a0903daced2df8dbe6651c9557e3b0aeb55bb",
+      "original_hash": "2a1cb5a32b1d07bb182c126f6d9a0903daced2df8dbe6651c9557e3b0aeb55bb"
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.527,
+      "hash_match": true,
+      "recovered_hash": "9d9cf21a486147c0b8605b9b8bd8a4a36c78688ee75387ed3b640f896d49ddb4",
+      "original_hash": "9d9cf21a486147c0b8605b9b8bd8a4a36c78688ee75387ed3b640f896d49ddb4"
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.506,
+      "hash_match": true,
+      "recovered_hash": "521df6817be428fc6bfb5397bfbbe049ebe8a6b13577bdc65d64a042a3c53842",
+      "original_hash": "521df6817be428fc6bfb5397bfbbe049ebe8a6b13577bdc65d64a042a3c53842"
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.21,
+      "hash_match": true,
+      "recovered_hash": "7028f5b4aa0cee0ef9c43444376c915e9f907e0c0d14ae4e4d0b3aca636341d1",
+      "original_hash": "7028f5b4aa0cee0ef9c43444376c915e9f907e0c0d14ae4e4d0b3aca636341d1"
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.047,
+      "hash_match": true,
+      "recovered_hash": "02a19bd554552eb0cfaadac524f9ca20a7d5b40417f3c974d66da78183e2edb1",
+      "original_hash": "02a19bd554552eb0cfaadac524f9ca20a7d5b40417f3c974d66da78183e2edb1"
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.547,
+      "hash_match": true,
+      "recovered_hash": "29b66e2fd8d63b3bd9916d29729ba5ec772f9ee398c602a311046052d61e81da",
+      "original_hash": "29b66e2fd8d63b3bd9916d29729ba5ec772f9ee398c602a311046052d61e81da"
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.33,
+      "hash_match": true,
+      "recovered_hash": "19b56e1cc99bd014af0104c0ce967caed71d9b26c7511a68e70bc20b913cea3f",
+      "original_hash": "19b56e1cc99bd014af0104c0ce967caed71d9b26c7511a68e70bc20b913cea3f"
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.169,
+      "hash_match": true,
+      "recovered_hash": "109c2036b7fd8532e306bc4ad7964f7723f663b516c6c5b8d77f88e68b056d01",
+      "original_hash": "109c2036b7fd8532e306bc4ad7964f7723f663b516c6c5b8d77f88e68b056d01"
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.687,
+      "hash_match": true,
+      "recovered_hash": "aa6dd9403a135874c3127b62b95e98d849eb60f996ea0081730771774ed23600",
+      "original_hash": "aa6dd9403a135874c3127b62b95e98d849eb60f996ea0081730771774ed23600"
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.222,
+      "hash_match": true,
+      "recovered_hash": "174df747260cc399fd5484e429cd419673d6ce4ac8e02afad97ef4ca5507d611",
+      "original_hash": "174df747260cc399fd5484e429cd419673d6ce4ac8e02afad97ef4ca5507d611"
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.253,
+      "hash_match": true,
+      "recovered_hash": "4a30404fca55ef73ed051d0805408c89283cf99621e85b4d5e470764f5023145",
+      "original_hash": "4a30404fca55ef73ed051d0805408c89283cf99621e85b4d5e470764f5023145"
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.723,
+      "hash_match": true,
+      "recovered_hash": "4ef7887191c3e61160d8d18e82436474ec28f20a0687319232c78ee8416fbf69",
+      "original_hash": "4ef7887191c3e61160d8d18e82436474ec28f20a0687319232c78ee8416fbf69"
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.213,
+      "hash_match": true,
+      "recovered_hash": "5cd8818febb28513d6ab30991c57300ac03bed0d3828e787d64a83d7748dad8f",
+      "original_hash": "5cd8818febb28513d6ab30991c57300ac03bed0d3828e787d64a83d7748dad8f"
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.095,
+      "hash_match": true,
+      "recovered_hash": "7b02bab488974192baad2453375bfc4a436a049eb18859eaadde10901f1070b2",
+      "original_hash": "7b02bab488974192baad2453375bfc4a436a049eb18859eaadde10901f1070b2"
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.607,
+      "hash_match": true,
+      "recovered_hash": "20dbf46c0b2906c76ed475e3659f885bf381ca897d92be61be2f11e2cb092b0d",
+      "original_hash": "20dbf46c0b2906c76ed475e3659f885bf381ca897d92be61be2f11e2cb092b0d"
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.207,
+      "hash_match": true,
+      "recovered_hash": "737c3d95088c52bc5ad0f0c012c054884522abd0392c00a71b424b78b5964b02",
+      "original_hash": "737c3d95088c52bc5ad0f0c012c054884522abd0392c00a71b424b78b5964b02"
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.216,
+      "hash_match": true,
+      "recovered_hash": "c58cb14b82102e1f9dec88cab6885e1f4e760c638b551784b46c78c5208093d3",
+      "original_hash": "c58cb14b82102e1f9dec88cab6885e1f4e760c638b551784b46c78c5208093d3"
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.542,
+      "hash_match": true,
+      "recovered_hash": "0981fb36c7831cf9020a411ad598827506dda0cca157e4b21daa67846df0b001",
+      "original_hash": "0981fb36c7831cf9020a411ad598827506dda0cca157e4b21daa67846df0b001"
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.372,
+      "hash_match": true,
+      "recovered_hash": "0445fb27e3ca7f56b358646a6e5f35907c884ee08a6ec860b5ca9c3506372a4a",
+      "original_hash": "0445fb27e3ca7f56b358646a6e5f35907c884ee08a6ec860b5ca9c3506372a4a"
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.268,
+      "hash_match": true,
+      "recovered_hash": "a9acf51beab3a514f4e5c4701bf35cf2cfc66a6fcfe09d60e4834c3f79ca5a09",
+      "original_hash": "a9acf51beab3a514f4e5c4701bf35cf2cfc66a6fcfe09d60e4834c3f79ca5a09"
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.592,
+      "hash_match": true,
+      "recovered_hash": "0d246108fdf5778e7465777b3fd0854aa984d0a641d5eb7ba1aae921ace9b026",
+      "original_hash": "0d246108fdf5778e7465777b3fd0854aa984d0a641d5eb7ba1aae921ace9b026"
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.116,
+      "hash_match": true,
+      "recovered_hash": "4c65d7ba746ed05c1709c41f21809631aefcdb9b42003294d05e4ef1e956d7f6",
+      "original_hash": "4c65d7ba746ed05c1709c41f21809631aefcdb9b42003294d05e4ef1e956d7f6"
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.3,
+      "hash_match": true,
+      "recovered_hash": "2df10850e27eccc8994ee2d58a2f4e39ab8731289641a53f3ef54835498dc8de",
+      "original_hash": "2df10850e27eccc8994ee2d58a2f4e39ab8731289641a53f3ef54835498dc8de"
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.52,
+      "hash_match": true,
+      "recovered_hash": "13e44ced5f55d497df3e380ed17d97def76caab4e9d26cea4bb9194eb7084893",
+      "original_hash": "13e44ced5f55d497df3e380ed17d97def76caab4e9d26cea4bb9194eb7084893"
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.115,
+      "hash_match": true,
+      "recovered_hash": "50ca6c67e1fd0c6e33456f1e69e9bcbf6fa0f20e243c342dea038ab1344d6876",
+      "original_hash": "50ca6c67e1fd0c6e33456f1e69e9bcbf6fa0f20e243c342dea038ab1344d6876"
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.161,
+      "hash_match": true,
+      "recovered_hash": "6af1ce53b7da4dc787154a485a6b7000c074b17e83f1ecc9093dc60a3f92a26b",
+      "original_hash": "6af1ce53b7da4dc787154a485a6b7000c074b17e83f1ecc9093dc60a3f92a26b"
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.582,
+      "hash_match": true,
+      "recovered_hash": "f6f88223f50f822f1474e6f267c48baed259da3008d571a8a59226b8d5203677",
+      "original_hash": "f6f88223f50f822f1474e6f267c48baed259da3008d571a8a59226b8d5203677"
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 23.229,
+      "hash_match": true,
+      "recovered_hash": "acb23bc01885571ab1cadfe938cd4c786aef8f818d5634a05348b3c10c1d33f3",
+      "original_hash": "acb23bc01885571ab1cadfe938cd4c786aef8f818d5634a05348b3c10c1d33f3"
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 23.089,
+      "hash_match": true,
+      "recovered_hash": "064970a7bbf46d1900f7c300e08b502c821a6de70222576d3441c24bfe8ccb29",
+      "original_hash": "064970a7bbf46d1900f7c300e08b502c821a6de70222576d3441c24bfe8ccb29"
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 22.569,
+      "hash_match": true,
+      "recovered_hash": "3ecdd6a697a1399437551f177e29b8e92c7b35430047c43fa76c5c759015d45c",
+      "original_hash": "3ecdd6a697a1399437551f177e29b8e92c7b35430047c43fa76c5c759015d45c"
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 30.919,
+      "hash_match": true,
+      "recovered_hash": "a7c14ad86d546bb6244896e750bad435f4013debf884ff601b462bb670dd51be",
+      "original_hash": "a7c14ad86d546bb6244896e750bad435f4013debf884ff601b462bb670dd51be"
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 31.045,
+      "hash_match": true,
+      "recovered_hash": "0c65c13b11f0d600c39629f20c2e46701467f33fdbbaf7766c0d87f31fa2da91",
+      "original_hash": "0c65c13b11f0d600c39629f20c2e46701467f33fdbbaf7766c0d87f31fa2da91"
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 29.985,
+      "hash_match": true,
+      "recovered_hash": "0a773044f4a8090944d48421f5ccd9df49254bb5c4bb832aecfe4f37c6609a11",
+      "original_hash": "0a773044f4a8090944d48421f5ccd9df49254bb5c4bb832aecfe4f37c6609a11"
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 30.983,
+      "hash_match": true,
+      "recovered_hash": "0ffa1d9f60745df16fe60d580bd7819aab81323a6397b70b1edee2a59411d4cf",
+      "original_hash": "0ffa1d9f60745df16fe60d580bd7819aab81323a6397b70b1edee2a59411d4cf"
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 30.888,
+      "hash_match": true,
+      "recovered_hash": "2034c34a46c7bbdce659994b064ccb3a8a640d676b611b80bb66c062391ce0ec",
+      "original_hash": "2034c34a46c7bbdce659994b064ccb3a8a640d676b611b80bb66c062391ce0ec"
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.496,
+      "hash_match": true,
+      "recovered_hash": "3861d7aaaa86333d66c05cbb4b89d7f1993c04b16172d044487bfd969de20745",
+      "original_hash": "3861d7aaaa86333d66c05cbb4b89d7f1993c04b16172d044487bfd969de20745"
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 30.931,
+      "hash_match": true,
+      "recovered_hash": "305fc19509a97b4e36a163217c0708a78f4d8d1429d29ec30ba74c8689f47ad9",
+      "original_hash": "305fc19509a97b4e36a163217c0708a78f4d8d1429d29ec30ba74c8689f47ad9"
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 30.931,
+      "hash_match": true,
+      "recovered_hash": "87101c6f2518519b477b740db7b1a0803c738b8a8b6591a8b30d1094f6acdcd9",
+      "original_hash": "87101c6f2518519b477b740db7b1a0803c738b8a8b6591a8b30d1094f6acdcd9"
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.672,
+      "hash_match": true,
+      "recovered_hash": "da566fd85ef6ec3aa5512a00b2143730827449577af95e1fb70750e6c27824a5",
+      "original_hash": "da566fd85ef6ec3aa5512a00b2143730827449577af95e1fb70750e6c27824a5"
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 31.014,
+      "hash_match": true,
+      "recovered_hash": "0729982d3e10b59f653a7aabda86e1e6c9d998607a06ad9206468df5a1ace5be",
+      "original_hash": "0729982d3e10b59f653a7aabda86e1e6c9d998607a06ad9206468df5a1ace5be"
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 30.924,
+      "hash_match": true,
+      "recovered_hash": "49b24968ba086fd7d4a1a76b50adaece317dfe51d97ce564b684c3e9e6a2d8f3",
+      "original_hash": "49b24968ba086fd7d4a1a76b50adaece317dfe51d97ce564b684c3e9e6a2d8f3"
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.123,
+      "hash_match": true,
+      "recovered_hash": "1a984692a68773b184a1f961d651dee1f9147bbd1f396753e585174f74c3565a",
+      "original_hash": "1a984692a68773b184a1f961d651dee1f9147bbd1f396753e585174f74c3565a"
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 31.042,
+      "hash_match": true,
+      "recovered_hash": "c3cedbe7330ef8024ee232fc5e2ed31d3251531f8cdf71b1c0f26260efded6d1",
+      "original_hash": "c3cedbe7330ef8024ee232fc5e2ed31d3251531f8cdf71b1c0f26260efded6d1"
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 30.974,
+      "hash_match": true,
+      "recovered_hash": "c2ea31579af30e5a54486018ea9c5d83d4bd74c5d4b3817333227e8c141c9939",
+      "original_hash": "c2ea31579af30e5a54486018ea9c5d83d4bd74c5d4b3817333227e8c141c9939"
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.112,
+      "hash_match": true,
+      "recovered_hash": "be594c715ebbe2231f2b907ac14c71076b63ae29b93db3ff6c8dd87ffbc4bfd6",
+      "original_hash": "be594c715ebbe2231f2b907ac14c71076b63ae29b93db3ff6c8dd87ffbc4bfd6"
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 30.995,
+      "hash_match": true,
+      "recovered_hash": "10c2303e865381edf3f0993d8fc87d4292a0ba5afdfbd433b25e771f4a511acb",
+      "original_hash": "10c2303e865381edf3f0993d8fc87d4292a0ba5afdfbd433b25e771f4a511acb"
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 31.024,
+      "hash_match": true,
+      "recovered_hash": "e2315dea83567c863751707409c2355e20eb44f34e7c3c506d7c5e3b9b865278",
+      "original_hash": "e2315dea83567c863751707409c2355e20eb44f34e7c3c506d7c5e3b9b865278"
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.135,
+      "hash_match": true,
+      "recovered_hash": "824a2d736cee55abedb392562296ad7fbdb1a7106a7650b530282412a3be57cd",
+      "original_hash": "824a2d736cee55abedb392562296ad7fbdb1a7106a7650b530282412a3be57cd"
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 31.05,
+      "hash_match": true,
+      "recovered_hash": "7592820d9da7f7bae0e44af345937f9d0359b44367132748af97ecd142ae6fe1",
+      "original_hash": "7592820d9da7f7bae0e44af345937f9d0359b44367132748af97ecd142ae6fe1"
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 30.881,
+      "hash_match": true,
+      "recovered_hash": "65103dca12aa8c833d602ac548353f3dc3d5c4190ff3aa78eca2e0bc84ace7f4",
+      "original_hash": "65103dca12aa8c833d602ac548353f3dc3d5c4190ff3aa78eca2e0bc84ace7f4"
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.078,
+      "hash_match": true,
+      "recovered_hash": "3e97adc7161bc87933b6e52dea74ba766acea9729a42149d1fd4c793ebf5b9cc",
+      "original_hash": "3e97adc7161bc87933b6e52dea74ba766acea9729a42149d1fd4c793ebf5b9cc"
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 31.01,
+      "hash_match": true,
+      "recovered_hash": "22e093299a5ab665451c56c603253dbffef857913345f4fc5d5f97b0e96e9b88",
+      "original_hash": "22e093299a5ab665451c56c603253dbffef857913345f4fc5d5f97b0e96e9b88"
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 30.97,
+      "hash_match": true,
+      "recovered_hash": "3a1934d67af51fd94fb08cb5c9c5339ccf7d7f0b5accec13cdce0ac7b4db5579",
+      "original_hash": "3a1934d67af51fd94fb08cb5c9c5339ccf7d7f0b5accec13cdce0ac7b4db5579"
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.274,
+      "hash_match": true,
+      "recovered_hash": "50bde03238145e35d9db7ab1a133cc23e1377eee8bbcd2647cf12d32891f3680",
+      "original_hash": "50bde03238145e35d9db7ab1a133cc23e1377eee8bbcd2647cf12d32891f3680"
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 30.934,
+      "hash_match": true,
+      "recovered_hash": "0d209407aadbf7486c0d13f62391bc52d85904124356cba3732e58c0ac01d767",
+      "original_hash": "0d209407aadbf7486c0d13f62391bc52d85904124356cba3732e58c0ac01d767"
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 30.859,
+      "hash_match": true,
+      "recovered_hash": "e4695aae66bf3da2c0f28e67e5402052ba773c8ce53fa80e33c578964b24c13b",
+      "original_hash": "e4695aae66bf3da2c0f28e67e5402052ba773c8ce53fa80e33c578964b24c13b"
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.065,
+      "hash_match": true,
+      "recovered_hash": "94ec379c26070789e72925b93097ba8a2506ca8cce98bf29608ddc1cd8318605",
+      "original_hash": "94ec379c26070789e72925b93097ba8a2506ca8cce98bf29608ddc1cd8318605"
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 31.084,
+      "hash_match": true,
+      "recovered_hash": "85940170cd27deb78d633a680d3d28dcea40c733ad2f298e0f5309ee56044973",
+      "original_hash": "85940170cd27deb78d633a680d3d28dcea40c733ad2f298e0f5309ee56044973"
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 31.063,
+      "hash_match": true,
+      "recovered_hash": "286060030af0ace5c67b249429d2749ecfaa0b6863810f7ed8b00638e754f372",
+      "original_hash": "286060030af0ace5c67b249429d2749ecfaa0b6863810f7ed8b00638e754f372"
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 30.056,
+      "hash_match": true,
+      "recovered_hash": "6431d662526ef520151b3f7eb0cf3f3307191a88db62ab696b950effca38fad9",
+      "original_hash": "6431d662526ef520151b3f7eb0cf3f3307191a88db62ab696b950effca38fad9"
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.588,
+      "hash_match": true,
+      "recovered_hash": "6fc6da3f3553e3f32b2f60e94f12da9308c2232d220f4ba83d8bac0a2ff4df6a",
+      "original_hash": "6fc6da3f3553e3f32b2f60e94f12da9308c2232d220f4ba83d8bac0a2ff4df6a"
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.609,
+      "hash_match": true,
+      "recovered_hash": "7bf240e42a3b9f14158dd54c6152fa3dcca101e463d07fba0512bc1554b51203",
+      "original_hash": "7bf240e42a3b9f14158dd54c6152fa3dcca101e463d07fba0512bc1554b51203"
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.959,
+      "hash_match": true,
+      "recovered_hash": "8436bc76a38fda1f9708a3563316eae730a593a6c4858493a583bfcceec48591",
+      "original_hash": "8436bc76a38fda1f9708a3563316eae730a593a6c4858493a583bfcceec48591"
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.769,
+      "hash_match": true,
+      "recovered_hash": "c923b3b67072d30400a7e55a9f1b740288c8ffe24051497014e6d13e7bf16ca3",
+      "original_hash": "c923b3b67072d30400a7e55a9f1b740288c8ffe24051497014e6d13e7bf16ca3"
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.753,
+      "hash_match": true,
+      "recovered_hash": "1fe41ad0fc3387e4ee1c0d77bb079509f304e9342be0b768982273b5dab91b51",
+      "original_hash": "1fe41ad0fc3387e4ee1c0d77bb079509f304e9342be0b768982273b5dab91b51"
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.535,
+      "hash_match": true,
+      "recovered_hash": "0587cef65387d51e1794d9503ace0323258b359a3c213a49c1751d3c17a592f9",
+      "original_hash": "0587cef65387d51e1794d9503ace0323258b359a3c213a49c1751d3c17a592f9"
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.82,
+      "hash_match": true,
+      "recovered_hash": "628f719e0bfe4f0759c1ea5258c5659016d542cae8a5730cf6b9c8ad28e6e952",
+      "original_hash": "628f719e0bfe4f0759c1ea5258c5659016d542cae8a5730cf6b9c8ad28e6e952"
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.667,
+      "hash_match": true,
+      "recovered_hash": "746472cc0dc043d40659498ebd5312b9fa7fb898aa287a953aee4e6a3fe7afe7",
+      "original_hash": "746472cc0dc043d40659498ebd5312b9fa7fb898aa287a953aee4e6a3fe7afe7"
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.794,
+      "hash_match": true,
+      "recovered_hash": "9b86d7fdae2836f5c883e614fa6e27b65a3171102696553109c9d7e0f9e05d54",
+      "original_hash": "9b86d7fdae2836f5c883e614fa6e27b65a3171102696553109c9d7e0f9e05d54"
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.661,
+      "hash_match": true,
+      "recovered_hash": "b491cd24fdfe55bc6990078a109a725a118aa95c03032e691fd07dffd4aebd4b",
+      "original_hash": "b491cd24fdfe55bc6990078a109a725a118aa95c03032e691fd07dffd4aebd4b"
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.775,
+      "hash_match": true,
+      "recovered_hash": "891a19549aaeba3762d77a6fac3a680f4af241f7f02d951c4d76ed0fa4735cfe",
+      "original_hash": "891a19549aaeba3762d77a6fac3a680f4af241f7f02d951c4d76ed0fa4735cfe"
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.697,
+      "hash_match": true,
+      "recovered_hash": "b7a85573ec7a1037d02f985ca1f6d9855bdd505f6245152c41bafd579915ed23",
+      "original_hash": "b7a85573ec7a1037d02f985ca1f6d9855bdd505f6245152c41bafd579915ed23"
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.63,
+      "hash_match": true,
+      "recovered_hash": "4f50fc76fb8e15893ec78d009c777bedcd1b59b2e7c82f42ed5237016a76c33f",
+      "original_hash": "4f50fc76fb8e15893ec78d009c777bedcd1b59b2e7c82f42ed5237016a76c33f"
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.513,
+      "hash_match": true,
+      "recovered_hash": "a3a026fe048c613079c782015ca949e68debaeec0282cef3283c88511a2faed9",
+      "original_hash": "a3a026fe048c613079c782015ca949e68debaeec0282cef3283c88511a2faed9"
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.754,
+      "hash_match": true,
+      "recovered_hash": "4feffa73785ed0d4fe03d399db602a66ba78517bc9319e79562c1f5f41e6acff",
+      "original_hash": "4feffa73785ed0d4fe03d399db602a66ba78517bc9319e79562c1f5f41e6acff"
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.768,
+      "hash_match": true,
+      "recovered_hash": "ae8a0c6decd5bbd99fed94f814f8b7e311a3456c50ff291b274787d794b9d2b9",
+      "original_hash": "ae8a0c6decd5bbd99fed94f814f8b7e311a3456c50ff291b274787d794b9d2b9"
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.712,
+      "hash_match": true,
+      "recovered_hash": "189b97cfd21bdbff703e14c95c86687fdde26fce88fc32d270c848e08c367aa7",
+      "original_hash": "189b97cfd21bdbff703e14c95c86687fdde26fce88fc32d270c848e08c367aa7"
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.58,
+      "hash_match": true,
+      "recovered_hash": "c4259c64c3eeba906e196a758262ded3de99cd045b3fdb230686942f4af78e3f",
+      "original_hash": "c4259c64c3eeba906e196a758262ded3de99cd045b3fdb230686942f4af78e3f"
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.772,
+      "hash_match": true,
+      "recovered_hash": "bc19d85d93621734b904b73100140618222cd795c969acc339563ce131210073",
+      "original_hash": "bc19d85d93621734b904b73100140618222cd795c969acc339563ce131210073"
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.685,
+      "hash_match": true,
+      "recovered_hash": "8e57a9814625845133594fb232980c4ff6d66fc010ffa239c16e1ed1b35a68fa",
+      "original_hash": "8e57a9814625845133594fb232980c4ff6d66fc010ffa239c16e1ed1b35a68fa"
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.652,
+      "hash_match": true,
+      "recovered_hash": "f04373921e7ce84749a80c3f1fea4102c671ec474653ddbb9e6d1d9affcac176",
+      "original_hash": "f04373921e7ce84749a80c3f1fea4102c671ec474653ddbb9e6d1d9affcac176"
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.546,
+      "hash_match": true,
+      "recovered_hash": "1acaaae8f43c276c3e8f7ba9f4733de66cf31df05403b1831cccb1e1bb73b419",
+      "original_hash": "1acaaae8f43c276c3e8f7ba9f4733de66cf31df05403b1831cccb1e1bb73b419"
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.89,
+      "hash_match": true,
+      "recovered_hash": "d0faa107a8f0478420e4b0c7139cda80031f1a9505d68a81f31baab38252b29a",
+      "original_hash": "d0faa107a8f0478420e4b0c7139cda80031f1a9505d68a81f31baab38252b29a"
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.66,
+      "hash_match": true,
+      "recovered_hash": "ee80df4f9c169b5cb7887dda64ab25765886c0f98cd29b765e73484c49b06cf9",
+      "original_hash": "ee80df4f9c169b5cb7887dda64ab25765886c0f98cd29b765e73484c49b06cf9"
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.566,
+      "hash_match": true,
+      "recovered_hash": "45f1f217d8b2b723036689886fa65d9393548f81824f2d7e97e2e9c156f938c6",
+      "original_hash": "45f1f217d8b2b723036689886fa65d9393548f81824f2d7e97e2e9c156f938c6"
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.826,
+      "hash_match": true,
+      "recovered_hash": "96165445efaeacfe52bfb1832a7f848d55573f68fe92e74ab4e99b96bdf59342",
+      "original_hash": "96165445efaeacfe52bfb1832a7f848d55573f68fe92e74ab4e99b96bdf59342"
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.743,
+      "hash_match": true,
+      "recovered_hash": "d15eee3a154f2477c8c06ae6fd60941d2a6a4c63a6c1485e7b490b87841d6d7a",
+      "original_hash": "d15eee3a154f2477c8c06ae6fd60941d2a6a4c63a6c1485e7b490b87841d6d7a"
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 38.628,
+      "hash_match": true,
+      "recovered_hash": "a964acdda7d87e8c60a0026d75eb8dff7cd2b698cd9e0b22c795a027080a5c3c",
+      "original_hash": "a964acdda7d87e8c60a0026d75eb8dff7cd2b698cd9e0b22c795a027080a5c3c"
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 38.876,
+      "hash_match": true,
+      "recovered_hash": "c13db7275c1414c530dce6e002182a288e779121b16f61c98356d369b7c95cf2",
+      "original_hash": "c13db7275c1414c530dce6e002182a288e779121b16f61c98356d369b7c95cf2"
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 37.586,
+      "hash_match": true,
+      "recovered_hash": "ea010103c9792420ef68b07342b5150fd8bb1ce445de4dc8ee0e4e526c7f4d99",
+      "original_hash": "ea010103c9792420ef68b07342b5150fd8bb1ce445de4dc8ee0e4e526c7f4d99"
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 45.998,
+      "hash_match": true,
+      "recovered_hash": "3c50ab2fe8f8e68a81d018be3a5fdf3703c8428ef5301fb379f96c2a9fc038de",
+      "original_hash": "3c50ab2fe8f8e68a81d018be3a5fdf3703c8428ef5301fb379f96c2a9fc038de"
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.076,
+      "hash_match": true,
+      "recovered_hash": "aba5510205aea50012135d9cc6056cf4a4f470a5c6bac7e58255491576ad2b57",
+      "original_hash": "aba5510205aea50012135d9cc6056cf4a4f470a5c6bac7e58255491576ad2b57"
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.893,
+      "hash_match": true,
+      "recovered_hash": "e3952dbcaa644d66d59b172a03fc56be99813923f93f789ad05a2f35ed6fdf0d",
+      "original_hash": "e3952dbcaa644d66d59b172a03fc56be99813923f93f789ad05a2f35ed6fdf0d"
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.064,
+      "hash_match": true,
+      "recovered_hash": "2e86d1a53bb655e46e8f9cfb7940b6b5ad061ec625b0606b9601e7e0f7dd02f7",
+      "original_hash": "2e86d1a53bb655e46e8f9cfb7940b6b5ad061ec625b0606b9601e7e0f7dd02f7"
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.047,
+      "hash_match": true,
+      "recovered_hash": "90131e0f18b1bd90c764d1bf22572295bbd9cf71bd947643e5c402ea2f8ef6e5",
+      "original_hash": "90131e0f18b1bd90c764d1bf22572295bbd9cf71bd947643e5c402ea2f8ef6e5"
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.839,
+      "hash_match": true,
+      "recovered_hash": "4bbdf75bd3d03bc971bcb684f3e03189b5b7870c29637c2b592d521aebb8e61f",
+      "original_hash": "4bbdf75bd3d03bc971bcb684f3e03189b5b7870c29637c2b592d521aebb8e61f"
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.029,
+      "hash_match": true,
+      "recovered_hash": "d78aede1949e67d96ab82bde4d896e7943807b76c4b4d629c4fd67e75834a8b4",
+      "original_hash": "d78aede1949e67d96ab82bde4d896e7943807b76c4b4d629c4fd67e75834a8b4"
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 45.948,
+      "hash_match": true,
+      "recovered_hash": "c327023c80edd1054bd30ffe080250fcaaac35081ff3e298abdf05a54434b8b4",
+      "original_hash": "c327023c80edd1054bd30ffe080250fcaaac35081ff3e298abdf05a54434b8b4"
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.595,
+      "hash_match": true,
+      "recovered_hash": "90ae970ac372108fd9e7b6ae1d513470f84360faab6ed54ea04dfcd374a3e629",
+      "original_hash": "90ae970ac372108fd9e7b6ae1d513470f84360faab6ed54ea04dfcd374a3e629"
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.075,
+      "hash_match": true,
+      "recovered_hash": "ab6991a5133285ace89ce99a7a885551b8ef4956932c0b2378392f7f754aff21",
+      "original_hash": "ab6991a5133285ace89ce99a7a885551b8ef4956932c0b2378392f7f754aff21"
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.258,
+      "hash_match": true,
+      "recovered_hash": "c6ed6dbf2fc662164b5872244f3450b16c332552eee7a71d27ba2302ceadd549",
+      "original_hash": "c6ed6dbf2fc662164b5872244f3450b16c332552eee7a71d27ba2302ceadd549"
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.916,
+      "hash_match": true,
+      "recovered_hash": "b776695b8b19c5cb43cd73f9ae650a9fcb00f5fc2e3e2b23900f9739afeba856",
+      "original_hash": "b776695b8b19c5cb43cd73f9ae650a9fcb00f5fc2e3e2b23900f9739afeba856"
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.137,
+      "hash_match": true,
+      "recovered_hash": "d340f3ad5923988f27cc60ba0169de2e82bbf26194da1121307448ed33bb38c1",
+      "original_hash": "d340f3ad5923988f27cc60ba0169de2e82bbf26194da1121307448ed33bb38c1"
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.365,
+      "hash_match": true,
+      "recovered_hash": "3f7badba744a48b36a72c5dd4ce76e9b904eb8107e06bbcb545d919a8858704e",
+      "original_hash": "3f7badba744a48b36a72c5dd4ce76e9b904eb8107e06bbcb545d919a8858704e"
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.849,
+      "hash_match": true,
+      "recovered_hash": "09d3a7028f5a6bcbc27e511ab43339cd9e8b3bc0cebe9d05adb8eb51594bbeb2",
+      "original_hash": "09d3a7028f5a6bcbc27e511ab43339cd9e8b3bc0cebe9d05adb8eb51594bbeb2"
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.021,
+      "hash_match": true,
+      "recovered_hash": "e1f9db0133d37ba1d6815575efb5bfc25ff8cbd6f4d857b2f77c836c6f0591ca",
+      "original_hash": "e1f9db0133d37ba1d6815575efb5bfc25ff8cbd6f4d857b2f77c836c6f0591ca"
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.07,
+      "hash_match": true,
+      "recovered_hash": "8e1dc7c7049b8e5c228d21c50c80fafc8e20a5b7059e435ac4cfbb25b45010c5",
+      "original_hash": "8e1dc7c7049b8e5c228d21c50c80fafc8e20a5b7059e435ac4cfbb25b45010c5"
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.833,
+      "hash_match": true,
+      "recovered_hash": "86fc9c31bc31893db49c52f7960f81c705c9c75bccd058849ae8f7d1a6d9df41",
+      "original_hash": "86fc9c31bc31893db49c52f7960f81c705c9c75bccd058849ae8f7d1a6d9df41"
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.005,
+      "hash_match": true,
+      "recovered_hash": "f552df7739819d2824dfdc5ff936da364f07f4a0884f219d4910910b9742a7d4",
+      "original_hash": "f552df7739819d2824dfdc5ff936da364f07f4a0884f219d4910910b9742a7d4"
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.277,
+      "hash_match": true,
+      "recovered_hash": "eb35c315ef1f8a303d4e8edb00aa4bc57197d5ff07d1904661ffdad75f3c7afe",
+      "original_hash": "eb35c315ef1f8a303d4e8edb00aa4bc57197d5ff07d1904661ffdad75f3c7afe"
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 45.084,
+      "hash_match": true,
+      "recovered_hash": "ea90a511cfabbbfc5387e03e849c0ca152bcf09100ecd7546755774904148e4f",
+      "original_hash": "ea90a511cfabbbfc5387e03e849c0ca152bcf09100ecd7546755774904148e4f"
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.019,
+      "hash_match": true,
+      "recovered_hash": "43d9bd6465582d7625239a6b3ef8c8ffa22fa213a1a7db451c869499c8ce15b9",
+      "original_hash": "43d9bd6465582d7625239a6b3ef8c8ffa22fa213a1a7db451c869499c8ce15b9"
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.331,
+      "hash_match": true,
+      "recovered_hash": "355b136a6038d8b0b9e2567846705f76cdb40163c53c21de5507f5177f428e95",
+      "original_hash": "355b136a6038d8b0b9e2567846705f76cdb40163c53c21de5507f5177f428e95"
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.898,
+      "hash_match": true,
+      "recovered_hash": "d81fe56f564297a2a6c61d6dc80ab2ef47cf30f400ce83482fff752d1d374b0f",
+      "original_hash": "d81fe56f564297a2a6c61d6dc80ab2ef47cf30f400ce83482fff752d1d374b0f"
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.05,
+      "hash_match": true,
+      "recovered_hash": "dd30a0ad4383d694716fb31dbe70a534443d8ba6a23732c9362c7a08adca02e2",
+      "original_hash": "dd30a0ad4383d694716fb31dbe70a534443d8ba6a23732c9362c7a08adca02e2"
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 46.199,
+      "hash_match": true,
+      "recovered_hash": "832bf82bc0db517e51991e087261f585487d09621c209f43ddd9f8a6fb96ae5f",
+      "original_hash": "832bf82bc0db517e51991e087261f585487d09621c209f43ddd9f8a6fb96ae5f"
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.732,
+      "hash_match": true,
+      "recovered_hash": "2144459e2f90001162398e286ba02278af64a185a332a326008f341746867562",
+      "original_hash": "2144459e2f90001162398e286ba02278af64a185a332a326008f341746867562"
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 46.158,
+      "hash_match": true,
+      "recovered_hash": "1a339669348cc8aa7e22ba560d544c86ec0123d3af2da2658c2ab4e18ff68841",
+      "original_hash": "1a339669348cc8aa7e22ba560d544c86ec0123d3af2da2658c2ab4e18ff68841"
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 45.875,
+      "hash_match": true,
+      "recovered_hash": "bfd648bf74f7400fe71dc1532470dde1d55d3262ee9a745ac78ba8c9c7e3e0f0",
+      "original_hash": "bfd648bf74f7400fe71dc1532470dde1d55d3262ee9a745ac78ba8c9c7e3e0f0"
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 44.748,
+      "hash_match": true,
+      "recovered_hash": "4302b6a20225bcc661751bed1e0682a53382f68dd25a47ebd5de68cda49a536e",
+      "original_hash": "4302b6a20225bcc661751bed1e0682a53382f68dd25a47ebd5de68cda49a536e"
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 54.122,
+      "hash_match": true,
+      "recovered_hash": "c30dccb9f28d758dfa06806415497739b40599e1698240c6a01bbd503077abd9",
+      "original_hash": "c30dccb9f28d758dfa06806415497739b40599e1698240c6a01bbd503077abd9"
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 54.158,
+      "hash_match": true,
+      "recovered_hash": "c859ee2d7cd4eab5070af8a794c6bee91c96339139d2f73455fc2c6351586ad8",
+      "original_hash": "c859ee2d7cd4eab5070af8a794c6bee91c96339139d2f73455fc2c6351586ad8"
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 52.503,
+      "hash_match": true,
+      "recovered_hash": "17223f76ee8b3abc75dee2d1fc79978b68c819882461f9c6eac2ef676ab4dd55",
+      "original_hash": "17223f76ee8b3abc75dee2d1fc79978b68c819882461f9c6eac2ef676ab4dd55"
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 54.238,
+      "hash_match": true,
+      "recovered_hash": "176b688c6123b9532de5c6470bb3e5289aae11124cafb1606efd8ea513dc3bae",
+      "original_hash": "176b688c6123b9532de5c6470bb3e5289aae11124cafb1606efd8ea513dc3bae"
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 54.011,
+      "hash_match": true,
+      "recovered_hash": "21a84cef504d5c8ec5041df48c1fc31f2b186ca60ec9b12dbdf4e90d1e0713a2",
+      "original_hash": "21a84cef504d5c8ec5041df48c1fc31f2b186ca60ec9b12dbdf4e90d1e0713a2"
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 52.519,
+      "hash_match": true,
+      "recovered_hash": "f6d63fe4a06de75d0f32c0b35b5fb10926b71816b8c5cda40197a0d7ea21276c",
+      "original_hash": "f6d63fe4a06de75d0f32c0b35b5fb10926b71816b8c5cda40197a0d7ea21276c"
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 55.49,
+      "hash_match": true,
+      "recovered_hash": "334a234339c34a735c03a69ed705c34cad2baba7dfed43de36c2740acbd4aed2",
+      "original_hash": "334a234339c34a735c03a69ed705c34cad2baba7dfed43de36c2740acbd4aed2"
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 55.443,
+      "hash_match": true,
+      "recovered_hash": "22ea818842efe22927910924411d26818a7e8372a6260156fb60e412c3b0474e",
+      "original_hash": "22ea818842efe22927910924411d26818a7e8372a6260156fb60e412c3b0474e"
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 52.888,
+      "hash_match": true,
+      "recovered_hash": "0ece303c408b80b37493492994597c3a0df65b0d9a5d28bda8d76a39864df111",
+      "original_hash": "0ece303c408b80b37493492994597c3a0df65b0d9a5d28bda8d76a39864df111"
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 53.942,
+      "hash_match": true,
+      "recovered_hash": "c61ecb1b3b2541b8532e60373b8dcb06eabd401baa521c3672c6dadac762ad1b",
+      "original_hash": "c61ecb1b3b2541b8532e60373b8dcb06eabd401baa521c3672c6dadac762ad1b"
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 54.951,
+      "hash_match": true,
+      "recovered_hash": "26ec90052e1c66eac58094cc1260c94e76cae5b46efd1614f5861373062ea9b8",
+      "original_hash": "26ec90052e1c66eac58094cc1260c94e76cae5b46efd1614f5861373062ea9b8"
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 52.495,
+      "hash_match": true,
+      "recovered_hash": "491b87a2d21cca4ad9e9f0f1589ae83fcb463859a5f48545125f1fad5e3dec7c",
+      "original_hash": "491b87a2d21cca4ad9e9f0f1589ae83fcb463859a5f48545125f1fad5e3dec7c"
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 55.155,
+      "hash_match": true,
+      "recovered_hash": "58d41fe195bb45ba70f68e63a60e41bf79831fe46949456b85207b2e892e5757",
+      "original_hash": "58d41fe195bb45ba70f68e63a60e41bf79831fe46949456b85207b2e892e5757"
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 54.16,
+      "hash_match": true,
+      "recovered_hash": "e1de311428177ca818b66b6180e1bc49efa0a55bb3f2d70cf658e39739cc090d",
+      "original_hash": "e1de311428177ca818b66b6180e1bc49efa0a55bb3f2d70cf658e39739cc090d"
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 53.648,
+      "hash_match": true,
+      "recovered_hash": "179289f9dbc43b2c7f5c488426180653ae0ccb43dd3adfc06ed57b0345f4c5cf",
+      "original_hash": "179289f9dbc43b2c7f5c488426180653ae0ccb43dd3adfc06ed57b0345f4c5cf"
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 55.572,
+      "hash_match": true,
+      "recovered_hash": "670d9fcf73f7e650d9ad13fec45dca55c42fb23eb9cc1ee2d0f8116d5902c084",
+      "original_hash": "670d9fcf73f7e650d9ad13fec45dca55c42fb23eb9cc1ee2d0f8116d5902c084"
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 54.383,
+      "hash_match": true,
+      "recovered_hash": "1fbdb8ede7ebd0630e8f17891998d66234d98cbff919719d9efe9c59daa054c5",
+      "original_hash": "1fbdb8ede7ebd0630e8f17891998d66234d98cbff919719d9efe9c59daa054c5"
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 55.536,
+      "hash_match": true,
+      "recovered_hash": "3c15df8c27f588cf5c201a737a7ff58812d29386119064c1ce12f39752bd5e03",
+      "original_hash": "3c15df8c27f588cf5c201a737a7ff58812d29386119064c1ce12f39752bd5e03"
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 55.359,
+      "hash_match": true,
+      "recovered_hash": "342965a6140dec9e50764b4a153a4d17872d957a432d28a85531b1016c13f1b3",
+      "original_hash": "342965a6140dec9e50764b4a153a4d17872d957a432d28a85531b1016c13f1b3"
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 61.41,
+      "hash_match": true,
+      "recovered_hash": "b1d77200300926fc5ac6753e0acd4cb51571337f28951e505d3ecb3c22855ae8",
+      "original_hash": "b1d77200300926fc5ac6753e0acd4cb51571337f28951e505d3ecb3c22855ae8"
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 53.354,
+      "hash_match": true,
+      "recovered_hash": "181ebc8abbe631925f58ed9dbf9ce654285e665844967031f2409ff2ba5ed63a",
+      "original_hash": "181ebc8abbe631925f58ed9dbf9ce654285e665844967031f2409ff2ba5ed63a"
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 54.904,
+      "hash_match": true,
+      "recovered_hash": "7c365cd14068a04669b070d93c607c5ae118c4fe2c52bf07a5225a91eac415b1",
+      "original_hash": "7c365cd14068a04669b070d93c607c5ae118c4fe2c52bf07a5225a91eac415b1"
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 57.175,
+      "hash_match": true,
+      "recovered_hash": "1a1aafa66e1a918817a89a9e028fe1e922654bb06f9f1c531c10222bac9253d2",
+      "original_hash": "1a1aafa66e1a918817a89a9e028fe1e922654bb06f9f1c531c10222bac9253d2"
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 53.679,
+      "hash_match": true,
+      "recovered_hash": "ff3ae2c117f30c339d0d6837a9459845ced9edf5248ff019772b70c7dfd238a2",
+      "original_hash": "ff3ae2c117f30c339d0d6837a9459845ced9edf5248ff019772b70c7dfd238a2"
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 54.936,
+      "hash_match": true,
+      "recovered_hash": "ae2ca03574c6c9d10bacd4e7ec1139df9e86f8a7f3e457bfa1ce1ed392b18393",
+      "original_hash": "ae2ca03574c6c9d10bacd4e7ec1139df9e86f8a7f3e457bfa1ce1ed392b18393"
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 54.806,
+      "hash_match": true,
+      "recovered_hash": "ad9f5b733e597b9e4bc414d81391858c90f3b18939cd09300cf6c2c709874455",
+      "original_hash": "ad9f5b733e597b9e4bc414d81391858c90f3b18939cd09300cf6c2c709874455"
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 54.869,
+      "hash_match": true,
+      "recovered_hash": "06fc2419fbf29d95ebaa843b75933d8c9f2d40d2ab12ff1beb58ea74f5689832",
+      "original_hash": "06fc2419fbf29d95ebaa843b75933d8c9f2d40d2ab12ff1beb58ea74f5689832"
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 56.547,
+      "hash_match": true,
+      "recovered_hash": "9474163fa0af16044353ac28c1adbb91a2fbb69377537a91556dbe54f1a32cab",
+      "original_hash": "9474163fa0af16044353ac28c1adbb91a2fbb69377537a91556dbe54f1a32cab"
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 55.226,
+      "hash_match": true,
+      "recovered_hash": "3f5706f80be3d3850d85d3152b845d291d9b76002267190b2ae8cce01de977fd",
+      "original_hash": "3f5706f80be3d3850d85d3152b845d291d9b76002267190b2ae8cce01de977fd"
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 56.196,
+      "hash_match": true,
+      "recovered_hash": "859243dd3d218ce5993fd8d227c05b45b160c45b356520d71c3f2d8e7d9deac7",
+      "original_hash": "859243dd3d218ce5993fd8d227c05b45b160c45b356520d71c3f2d8e7d9deac7"
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 62.982,
+      "hash_match": true,
+      "recovered_hash": "2496cd3b35a7d7f38be206f5c81fb31e6f6308f6c2c75d3fd09b39421602b842",
+      "original_hash": "2496cd3b35a7d7f38be206f5c81fb31e6f6308f6c2c75d3fd09b39421602b842"
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 68.31,
+      "hash_match": true,
+      "recovered_hash": "4e6d04b591cb897c5a7c451b2f990312fdd47ed014b5e19d1d36a3ba3d79431a",
+      "original_hash": "4e6d04b591cb897c5a7c451b2f990312fdd47ed014b5e19d1d36a3ba3d79431a"
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 64.541,
+      "hash_match": true,
+      "recovered_hash": "a59271d7274e8b8a049fe4cda76107c805f71889238fdcb1a812a134abcd27fe",
+      "original_hash": "a59271d7274e8b8a049fe4cda76107c805f71889238fdcb1a812a134abcd27fe"
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 73.051,
+      "hash_match": true,
+      "recovered_hash": "576067eb941a3544b00957b43b816ba911b9341f072f5c6d042588b09131cb12",
+      "original_hash": "576067eb941a3544b00957b43b816ba911b9341f072f5c6d042588b09131cb12"
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 68.038,
+      "hash_match": true,
+      "recovered_hash": "60841b2ea274e42e43e6e45a0730427c4d3579176b6f8fcb15750e1e66f2348d",
+      "original_hash": "60841b2ea274e42e43e6e45a0730427c4d3579176b6f8fcb15750e1e66f2348d"
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 69.079,
+      "hash_match": true,
+      "recovered_hash": "42070137bb6b7745a55cc8301f78884915e58ebce40eeb87f663619d9a5d98f7",
+      "original_hash": "42070137bb6b7745a55cc8301f78884915e58ebce40eeb87f663619d9a5d98f7"
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 72.688,
+      "hash_match": true,
+      "recovered_hash": "dd92a3ec81a4d4193b7874878927776f7812db64c854f2efb6e834ff5b4024fc",
+      "original_hash": "dd92a3ec81a4d4193b7874878927776f7812db64c854f2efb6e834ff5b4024fc"
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 73.817,
+      "hash_match": true,
+      "recovered_hash": "00e8e95208f1a4aca610dc596fc706c434336aa1cdd4d448d33e6e59fa23eba7",
+      "original_hash": "00e8e95208f1a4aca610dc596fc706c434336aa1cdd4d448d33e6e59fa23eba7"
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 65.281,
+      "hash_match": true,
+      "recovered_hash": "1eec1b9ef87afeb87a503caf5bf82f1049755717864d4c0c1b99bdc5bcae71e2",
+      "original_hash": "1eec1b9ef87afeb87a503caf5bf82f1049755717864d4c0c1b99bdc5bcae71e2"
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 70.193,
+      "hash_match": true,
+      "recovered_hash": "24a40255bfac445bdff2297792e66f7e622ec347762adf5d1eb8b0e357216ec0",
+      "original_hash": "24a40255bfac445bdff2297792e66f7e622ec347762adf5d1eb8b0e357216ec0"
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 66.13,
+      "hash_match": true,
+      "recovered_hash": "55eb319e2d04e563dca415a6aa088698d280d33eeac4b02e32e10663d2a1df00",
+      "original_hash": "55eb319e2d04e563dca415a6aa088698d280d33eeac4b02e32e10663d2a1df00"
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 60.97,
+      "hash_match": true,
+      "recovered_hash": "fa20ff244f07f02248018ebd31902f9a5987a7061b0fd175aec5d3eeadd79785",
+      "original_hash": "fa20ff244f07f02248018ebd31902f9a5987a7061b0fd175aec5d3eeadd79785"
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 65.028,
+      "hash_match": true,
+      "recovered_hash": "233ef38b3595386881539340f62dbad77b3e6fda2e8638b6de91123b272a8354",
+      "original_hash": "233ef38b3595386881539340f62dbad77b3e6fda2e8638b6de91123b272a8354"
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 62.529,
+      "hash_match": true,
+      "recovered_hash": "240844e858beb8f8a013267a1fed08974a680f171fc8104064c09bd462c4676e",
+      "original_hash": "240844e858beb8f8a013267a1fed08974a680f171fc8104064c09bd462c4676e"
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.357,
+      "hash_match": true,
+      "recovered_hash": "0627b6505a77e139733e16a03439266809b248979a73ee90b159d2d5c78ffaf7",
+      "original_hash": "0627b6505a77e139733e16a03439266809b248979a73ee90b159d2d5c78ffaf7"
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 62.903,
+      "hash_match": true,
+      "recovered_hash": "6fbbd3c3da1c2e0c1f8ff43fb938fc0ba22dba56960f73106518915e55dff1e0",
+      "original_hash": "6fbbd3c3da1c2e0c1f8ff43fb938fc0ba22dba56960f73106518915e55dff1e0"
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 67.829,
+      "hash_match": true,
+      "recovered_hash": "7d1f11b74fa4c2ec3747459f9c2d5f447fa9e7818f33fb31a731a338afb7354b",
+      "original_hash": "7d1f11b74fa4c2ec3747459f9c2d5f447fa9e7818f33fb31a731a338afb7354b"
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 68.738,
+      "hash_match": true,
+      "recovered_hash": "8fab600750dcd56709c60fc8195456a1c6cb32d7175b2fece20c5450e47a1ffc",
+      "original_hash": "8fab600750dcd56709c60fc8195456a1c6cb32d7175b2fece20c5450e47a1ffc"
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 64.129,
+      "hash_match": true,
+      "recovered_hash": "5aea815e7c9e45a06dce9820895fbf8e23e110a275b2500779645a69c4a9f72c",
+      "original_hash": "5aea815e7c9e45a06dce9820895fbf8e23e110a275b2500779645a69c4a9f72c"
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 63.239,
+      "hash_match": true,
+      "recovered_hash": "0b91d17518cc2482b31402d23164e5d497dd7ed35a0f1164cd6af385238ca2b1",
+      "original_hash": "0b91d17518cc2482b31402d23164e5d497dd7ed35a0f1164cd6af385238ca2b1"
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 62.903,
+      "hash_match": true,
+      "recovered_hash": "e4e834ba4f1338aef7ce726c20056453cf3820e830308c7a9c2d3e7ae31e9c7b",
+      "original_hash": "e4e834ba4f1338aef7ce726c20056453cf3820e830308c7a9c2d3e7ae31e9c7b"
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 63.965,
+      "hash_match": true,
+      "recovered_hash": "2e007f275c9adb1fec4b08a9347439ab99ef697e8748e6d401221a7ed879faab",
+      "original_hash": "2e007f275c9adb1fec4b08a9347439ab99ef697e8748e6d401221a7ed879faab"
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 61.631,
+      "hash_match": true,
+      "recovered_hash": "1d82d3a86ae769ce50d4eda78972e392e046c6a1db389a067a6f588143ca1a82",
+      "original_hash": "1d82d3a86ae769ce50d4eda78972e392e046c6a1db389a067a6f588143ca1a82"
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 60.109,
+      "hash_match": true,
+      "recovered_hash": "4ffcadc0370325ada9535b0909162332c236e396441a2d22c03177636a68ac94",
+      "original_hash": "4ffcadc0370325ada9535b0909162332c236e396441a2d22c03177636a68ac94"
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 61.296,
+      "hash_match": true,
+      "recovered_hash": "3540854c1dcd77dca5e6a06698e77d805b70c2119f8d501dd6ca337fc0dab49c",
+      "original_hash": "3540854c1dcd77dca5e6a06698e77d805b70c2119f8d501dd6ca337fc0dab49c"
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 61.825,
+      "hash_match": true,
+      "recovered_hash": "cfd48bca83c985099b9021206f8f9e84b34fb66bc452f5e6d65d7320eb0cf875",
+      "original_hash": "cfd48bca83c985099b9021206f8f9e84b34fb66bc452f5e6d65d7320eb0cf875"
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 60.769,
+      "hash_match": true,
+      "recovered_hash": "0ad3674369bf4d3668a920a7462b3ac1a51cd55a44db0249a1a4bacd6b347f6c",
+      "original_hash": "0ad3674369bf4d3668a920a7462b3ac1a51cd55a44db0249a1a4bacd6b347f6c"
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 61.948,
+      "hash_match": true,
+      "recovered_hash": "d3d694f56ba50bf56a72b0bc9ede1e5717bda7ff79767f694f53b6b12bd4de88",
+      "original_hash": "d3d694f56ba50bf56a72b0bc9ede1e5717bda7ff79767f694f53b6b12bd4de88"
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 61.735,
+      "hash_match": true,
+      "recovered_hash": "e900be1a5eb7e7584d9ba88943c1508b730e6d1cae0d3632a6465a3797e971cf",
+      "original_hash": "e900be1a5eb7e7584d9ba88943c1508b730e6d1cae0d3632a6465a3797e971cf"
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 60.163,
+      "hash_match": true,
+      "recovered_hash": "fc1c02f0902c833174c76a75491c59f4acb141dfdee5e0fc08e30dbff838ec2f",
+      "original_hash": "fc1c02f0902c833174c76a75491c59f4acb141dfdee5e0fc08e30dbff838ec2f"
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 68.896,
+      "hash_match": true,
+      "recovered_hash": "f710b9d9b660ccaae415304053fe5b845cab6fa1a7cdf8a44afecbf08e2e5629",
+      "original_hash": "f710b9d9b660ccaae415304053fe5b845cab6fa1a7cdf8a44afecbf08e2e5629"
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 68.997,
+      "hash_match": true,
+      "recovered_hash": "35e11d273645d74e3e2c5be4eb60df54fc84131a2d68268b59d1d817176ad0c6",
+      "original_hash": "35e11d273645d74e3e2c5be4eb60df54fc84131a2d68268b59d1d817176ad0c6"
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.356,
+      "hash_match": true,
+      "recovered_hash": "8dfadc1eacfcea72550b7bb845eaee6de4062db86516523571270e0f6042aa45",
+      "original_hash": "8dfadc1eacfcea72550b7bb845eaee6de4062db86516523571270e0f6042aa45"
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 69.39,
+      "hash_match": true,
+      "recovered_hash": "09c966a39ed05a8bfcdcea4b62d6603cab5b34bbd760a0b5208db70c778ee7cb",
+      "original_hash": "09c966a39ed05a8bfcdcea4b62d6603cab5b34bbd760a0b5208db70c778ee7cb"
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 68.943,
+      "hash_match": true,
+      "recovered_hash": "6c503f0680c52f52562f9f0b7e6c62b849db130cfb502817c0c01f6b982cdfc8",
+      "original_hash": "6c503f0680c52f52562f9f0b7e6c62b849db130cfb502817c0c01f6b982cdfc8"
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.252,
+      "hash_match": true,
+      "recovered_hash": "abd061adb8bca03e82c0bfbbd46b500a06ef88c14366f71392880c839c4af22a",
+      "original_hash": "abd061adb8bca03e82c0bfbbd46b500a06ef88c14366f71392880c839c4af22a"
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 69.174,
+      "hash_match": true,
+      "recovered_hash": "6158f6d24299ee8f2830815bbff70cd20a92f61b200d0bb35d6fdc953a921f23",
+      "original_hash": "6158f6d24299ee8f2830815bbff70cd20a92f61b200d0bb35d6fdc953a921f23"
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 69.472,
+      "hash_match": true,
+      "recovered_hash": "d8cc93dc78d07508354e12bf35ee5f388e75b90f592dbc0cce607650092385c3",
+      "original_hash": "d8cc93dc78d07508354e12bf35ee5f388e75b90f592dbc0cce607650092385c3"
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 70.319,
+      "hash_match": true,
+      "recovered_hash": "afe2945ef4172cec125e39ce3d48c5355b5aecb870649ef1f9f2296e628d76e5",
+      "original_hash": "afe2945ef4172cec125e39ce3d48c5355b5aecb870649ef1f9f2296e628d76e5"
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 68.939,
+      "hash_match": true,
+      "recovered_hash": "2fae7a1cd64ddb2711b3aaea4000fd0d900971e951d14cd05fd676a06cfcb252",
+      "original_hash": "2fae7a1cd64ddb2711b3aaea4000fd0d900971e951d14cd05fd676a06cfcb252"
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 68.817,
+      "hash_match": true,
+      "recovered_hash": "b338fe94c19c7b028c4e8fbe7de5fcae0d8b6ee6f8848b9c012da114dda8072c",
+      "original_hash": "b338fe94c19c7b028c4e8fbe7de5fcae0d8b6ee6f8848b9c012da114dda8072c"
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.345,
+      "hash_match": true,
+      "recovered_hash": "15e36f19d3397f1e1b5487f74e386e5c65dd11b3fef81e273a3bbcb351226123",
+      "original_hash": "15e36f19d3397f1e1b5487f74e386e5c65dd11b3fef81e273a3bbcb351226123"
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 69.144,
+      "hash_match": true,
+      "recovered_hash": "06da0a72ed83e42bf402b15f48801a4a39532c44eceff114169698e6cbeb99aa",
+      "original_hash": "06da0a72ed83e42bf402b15f48801a4a39532c44eceff114169698e6cbeb99aa"
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 69.836,
+      "hash_match": true,
+      "recovered_hash": "5f869fef87e85b18e9a9ce89b523bcb4e8c74faa92d1f047e77e87e5e7609e3f",
+      "original_hash": "5f869fef87e85b18e9a9ce89b523bcb4e8c74faa92d1f047e77e87e5e7609e3f"
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.11,
+      "hash_match": true,
+      "recovered_hash": "f2c36577dbc04300794ed8876ac7083fea2495d7067b39764220b766282bcc8f",
+      "original_hash": "f2c36577dbc04300794ed8876ac7083fea2495d7067b39764220b766282bcc8f"
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 69.172,
+      "hash_match": true,
+      "recovered_hash": "bab71294c161e581b1b7e1a86ffafbe28ca332807f95336840dcf11105f70e20",
+      "original_hash": "bab71294c161e581b1b7e1a86ffafbe28ca332807f95336840dcf11105f70e20"
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 69.233,
+      "hash_match": true,
+      "recovered_hash": "7f39851f144b9a4317ff66ae94183fef1703214e731690a6d97a3c3bbbe0ce64",
+      "original_hash": "7f39851f144b9a4317ff66ae94183fef1703214e731690a6d97a3c3bbbe0ce64"
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.598,
+      "hash_match": true,
+      "recovered_hash": "6032a325f303771b11c7c3f7264c018c9953ba3164609acab887b40a39fd6c93",
+      "original_hash": "6032a325f303771b11c7c3f7264c018c9953ba3164609acab887b40a39fd6c93"
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 69.838,
+      "hash_match": true,
+      "recovered_hash": "de43180a2eacd594a6d0f90c4c65114b929e4e38822eefb04ea36c340520991f",
+      "original_hash": "de43180a2eacd594a6d0f90c4c65114b929e4e38822eefb04ea36c340520991f"
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 69.135,
+      "hash_match": true,
+      "recovered_hash": "d4adb1efe2943bb51f28c9aafa24d38bf11e137ff317fd590a5bf50c0c6456bb",
+      "original_hash": "d4adb1efe2943bb51f28c9aafa24d38bf11e137ff317fd590a5bf50c0c6456bb"
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.371,
+      "hash_match": true,
+      "recovered_hash": "7aa6146f4e0fda0d19650ecf522cf64eb063b1c8dcccc0a2f307a556feb13a1f",
+      "original_hash": "7aa6146f4e0fda0d19650ecf522cf64eb063b1c8dcccc0a2f307a556feb13a1f"
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 69.504,
+      "hash_match": true,
+      "recovered_hash": "36f35592f97f6e37690afc4992ba0d55e7312658a4ffbb50416bc48867aaca94",
+      "original_hash": "36f35592f97f6e37690afc4992ba0d55e7312658a4ffbb50416bc48867aaca94"
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 69.307,
+      "hash_match": true,
+      "recovered_hash": "ba190cba14d5468bffa68fbcfffaccb916936d624ff3ec867cdba8ddd72852ff",
+      "original_hash": "ba190cba14d5468bffa68fbcfffaccb916936d624ff3ec867cdba8ddd72852ff"
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.187,
+      "hash_match": true,
+      "recovered_hash": "c0c7253d97a1d52f13c07d8f179859a0640fb4c7a8aea5d62a4edf4a17cb6e26",
+      "original_hash": "c0c7253d97a1d52f13c07d8f179859a0640fb4c7a8aea5d62a4edf4a17cb6e26"
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 69.205,
+      "hash_match": true,
+      "recovered_hash": "87203430ccb73f914802be1e9faff5c2d79217e6b0778ea824e93f86d72dd620",
+      "original_hash": "87203430ccb73f914802be1e9faff5c2d79217e6b0778ea824e93f86d72dd620"
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 68.899,
+      "hash_match": true,
+      "recovered_hash": "415d866599446cbd3f45411708f56366b94a225935aead10b2eabbe0d6150a20",
+      "original_hash": "415d866599446cbd3f45411708f56366b94a225935aead10b2eabbe0d6150a20"
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.635,
+      "hash_match": true,
+      "recovered_hash": "1e0b03d63f8893c81cbf7e41a957336f72db907246d7e06ec45722fea0e4880d",
+      "original_hash": "1e0b03d63f8893c81cbf7e41a957336f72db907246d7e06ec45722fea0e4880d"
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 68.947,
+      "hash_match": true,
+      "recovered_hash": "94237c859dcddb2bc2f2e54c1e516a8c52fec6816f237ea915606d2892708b09",
+      "original_hash": "94237c859dcddb2bc2f2e54c1e516a8c52fec6816f237ea915606d2892708b09"
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 69.493,
+      "hash_match": true,
+      "recovered_hash": "fc50ff7ae906b77ab78c90a5115e70d47f7a0e0b67fdf22d28bdf65ce5fd3f55",
+      "original_hash": "fc50ff7ae906b77ab78c90a5115e70d47f7a0e0b67fdf22d28bdf65ce5fd3f55"
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 67.653,
+      "hash_match": true,
+      "recovered_hash": "ef9b84240ca9a2787ef6b2c7688e0427f265ad1bc532739107fb82068a74398e",
+      "original_hash": "ef9b84240ca9a2787ef6b2c7688e0427f265ad1bc532739107fb82068a74398e"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 77.374,
+      "hash_match": true,
+      "recovered_hash": "e90c4781e9faceeda8b68211bd6efa351013cdf0d53458432085afebdac706e6",
+      "original_hash": "e90c4781e9faceeda8b68211bd6efa351013cdf0d53458432085afebdac706e6"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 77.035,
+      "hash_match": true,
+      "recovered_hash": "ce0c603bac3e2d700b1ef64013fc698ff201f65a9c66980e5db194786799e1bc",
+      "original_hash": "ce0c603bac3e2d700b1ef64013fc698ff201f65a9c66980e5db194786799e1bc"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 75.019,
+      "hash_match": true,
+      "recovered_hash": "2aa45898ae9a77f42067b8efc38615615e5d4a9dc72ac97618f0b0e124baffdc",
+      "original_hash": "2aa45898ae9a77f42067b8efc38615615e5d4a9dc72ac97618f0b0e124baffdc"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 77.284,
+      "hash_match": true,
+      "recovered_hash": "ae8954919989a0872761f671ba0e152bfa221272b22ec59a34c9b9963a859a34",
+      "original_hash": "ae8954919989a0872761f671ba0e152bfa221272b22ec59a34c9b9963a859a34"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 77.347,
+      "hash_match": true,
+      "recovered_hash": "3ad843a6eeb551105873723ff4ab4cdf4d9185a8c986d192f2f367b2cf9fe19f",
+      "original_hash": "3ad843a6eeb551105873723ff4ab4cdf4d9185a8c986d192f2f367b2cf9fe19f"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 75.025,
+      "hash_match": true,
+      "recovered_hash": "efab3e8bdce8454cc6aeb679f2f97e1abfb52df882490d3646b00b179ee41adc",
+      "original_hash": "efab3e8bdce8454cc6aeb679f2f97e1abfb52df882490d3646b00b179ee41adc"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 77.655,
+      "hash_match": true,
+      "recovered_hash": "8f32d1e274d640373e6377dc10ed4a3f98e91c3370fcea197025b445e1bea934",
+      "original_hash": "8f32d1e274d640373e6377dc10ed4a3f98e91c3370fcea197025b445e1bea934"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 78.174,
+      "hash_match": true,
+      "recovered_hash": "56b594b6537bef50c0c0dfaa0c893c3a10412779bccfb4b6cf70eccbde2f4623",
+      "original_hash": "56b594b6537bef50c0c0dfaa0c893c3a10412779bccfb4b6cf70eccbde2f4623"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 75.085,
+      "hash_match": true,
+      "recovered_hash": "08c3d2f4e80b8ddf8f1b72988db4db8253e169719bafb47f3af560e4fe5a8be4",
+      "original_hash": "08c3d2f4e80b8ddf8f1b72988db4db8253e169719bafb47f3af560e4fe5a8be4"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 78.678,
+      "hash_match": true,
+      "recovered_hash": "9508eba206d7a1f8ae192475220d130bcc1b10cef621b135f38bc01f07aac934",
+      "original_hash": "9508eba206d7a1f8ae192475220d130bcc1b10cef621b135f38bc01f07aac934"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 79.147,
+      "hash_match": true,
+      "recovered_hash": "1e308b7d988e560712b4c80d6b6aad9afc8bb6701774013e713532bf73dab46b",
+      "original_hash": "1e308b7d988e560712b4c80d6b6aad9afc8bb6701774013e713532bf73dab46b"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 76.717,
+      "hash_match": true,
+      "recovered_hash": "3d6b083c6f7083706c81ac0f0b81c5d412cfb38952a95e11802c8f921f4822a8",
+      "original_hash": "3d6b083c6f7083706c81ac0f0b81c5d412cfb38952a95e11802c8f921f4822a8"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 78.148,
+      "hash_match": true,
+      "recovered_hash": "f7fed7fa1ded5a7b453847d3f6d56c4b65a1554fd1c35b884acc968808485c60",
+      "original_hash": "f7fed7fa1ded5a7b453847d3f6d56c4b65a1554fd1c35b884acc968808485c60"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 77.904,
+      "hash_match": true,
+      "recovered_hash": "41f273f6ef81f77c6837a64203c46ca9c5ad3e3ffc71928ebbb6649e0542ff5b",
+      "original_hash": "41f273f6ef81f77c6837a64203c46ca9c5ad3e3ffc71928ebbb6649e0542ff5b"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 75.922,
+      "hash_match": true,
+      "recovered_hash": "03732e4ee1617e0c620cb0421e319cffa690b9590746b6082f1cf0aa89acb9c2",
+      "original_hash": "03732e4ee1617e0c620cb0421e319cffa690b9590746b6082f1cf0aa89acb9c2"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 79.724,
+      "hash_match": true,
+      "recovered_hash": "8bf9d45b87b865bd5d8bf44968a8298bdfff80f4e7e32bf508b4e65f0b289802",
+      "original_hash": "8bf9d45b87b865bd5d8bf44968a8298bdfff80f4e7e32bf508b4e65f0b289802"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 78.087,
+      "hash_match": true,
+      "recovered_hash": "c3b9f92996c5894de744f90c284edaa00d2e10e3a76b2572193343549794624b",
+      "original_hash": "c3b9f92996c5894de744f90c284edaa00d2e10e3a76b2572193343549794624b"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 76.179,
+      "hash_match": true,
+      "recovered_hash": "8f008c11b61d397db3c9f2cd7e0327f3168cd41469202066830e53729500596e",
+      "original_hash": "8f008c11b61d397db3c9f2cd7e0327f3168cd41469202066830e53729500596e"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 79.224,
+      "hash_match": true,
+      "recovered_hash": "cfccbc6de3159593e7b96097f73683cedb6a8e9a9913d065fa73050f170da8f2",
+      "original_hash": "cfccbc6de3159593e7b96097f73683cedb6a8e9a9913d065fa73050f170da8f2"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 77.598,
+      "hash_match": true,
+      "recovered_hash": "47d9bdc625585975239a41c296449311a37c2dedcee13f8e2f2e22e68fca7cc4",
+      "original_hash": "47d9bdc625585975239a41c296449311a37c2dedcee13f8e2f2e22e68fca7cc4"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 75.77,
+      "hash_match": true,
+      "recovered_hash": "636614cb48eb83333cae0fe8f82a29eaa5ef8221be21d7465bc64b750280979c",
+      "original_hash": "636614cb48eb83333cae0fe8f82a29eaa5ef8221be21d7465bc64b750280979c"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 78.376,
+      "hash_match": true,
+      "recovered_hash": "7c037b750ddb7354fd6cf12932728e029f695e6b1e1686a8ce59246b15454edc",
+      "original_hash": "7c037b750ddb7354fd6cf12932728e029f695e6b1e1686a8ce59246b15454edc"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 77.281,
+      "hash_match": true,
+      "recovered_hash": "a915aa821df0a4991c7dac1f241ea2c3729cb2ed9f88cac2825db0178e1d2f1c",
+      "original_hash": "a915aa821df0a4991c7dac1f241ea2c3729cb2ed9f88cac2825db0178e1d2f1c"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 74.885,
+      "hash_match": true,
+      "recovered_hash": "42089471a0b63671f20f66c1f5ff242ac2748ce42f4698ea60b1aa0c35c24bdb",
+      "original_hash": "42089471a0b63671f20f66c1f5ff242ac2748ce42f4698ea60b1aa0c35c24bdb"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 77.327,
+      "hash_match": true,
+      "recovered_hash": "a0b8e9a1eddd94070d32f4bbee317384cc1864b4d32626fa3f40926a58fe1112",
+      "original_hash": "a0b8e9a1eddd94070d32f4bbee317384cc1864b4d32626fa3f40926a58fe1112"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 77.115,
+      "hash_match": true,
+      "recovered_hash": "6768bc9357f0ccafe1a1b876e22513fbd2acd28d57c657a2d2a87ef6fef9a090",
+      "original_hash": "6768bc9357f0ccafe1a1b876e22513fbd2acd28d57c657a2d2a87ef6fef9a090"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 75.171,
+      "hash_match": true,
+      "recovered_hash": "36eddc03b40548f89f04b57ce01db6514af6cee9c4eef0ca9912cd30a4859c8e",
+      "original_hash": "36eddc03b40548f89f04b57ce01db6514af6cee9c4eef0ca9912cd30a4859c8e"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "offline_csp": 0,
+      "available_csps": [
+        1,
+        2
+      ],
+      "recovery_s": 77.014,
+      "hash_match": true,
+      "recovered_hash": "71f00b66d344522aecf7b679d483138cb1dda24e76052f8bf0b9373e4e2d9682",
+      "original_hash": "71f00b66d344522aecf7b679d483138cb1dda24e76052f8bf0b9373e4e2d9682"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "offline_csp": 1,
+      "available_csps": [
+        0,
+        2
+      ],
+      "recovery_s": 77.869,
+      "hash_match": true,
+      "recovered_hash": "358db77a145f81571514df2e484f1bf16089bc0b53828b5bc29136ae2387ff95",
+      "original_hash": "358db77a145f81571514df2e484f1bf16089bc0b53828b5bc29136ae2387ff95"
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "offline_csp": 2,
+      "available_csps": [
+        0,
+        1
+      ],
+      "recovery_s": 75.16,
+      "hash_match": true,
+      "recovered_hash": "af009f8a0701cb3de354afba473e84a87e95ae9efaba1c0cefaa4dd1514b98fc",
+      "original_hash": "af009f8a0701cb3de354afba473e84a87e95ae9efaba1c0cefaa4dd1514b98fc"
+    }
+  ],
+  "total": 300,
+  "success_rate_pct": 100.0
+}

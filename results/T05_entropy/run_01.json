@@ -1,0 +1,3466 @@
+{
+  "test_id": "T05_entropy",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-05T23:37:00.973443+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "SeaweedFS-3node",
+    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+  },
+  "measurements": [
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 11,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 12,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 13,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 14,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 15,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 16,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 17,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 18,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 19,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 20,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 21,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 22,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 23,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 24,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 25,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 26,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 27,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 28,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 29,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 30,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 11,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 12,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 13,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 14,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 15,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 16,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 17,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 18,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 19,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 20,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 21,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 22,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 23,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 24,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 25,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 26,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 27,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 28,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 29,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 30,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 11,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 12,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 13,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 14,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 15,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 16,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 17,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 18,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 19,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 20,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 21,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 22,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 23,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 24,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 25,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 26,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 27,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 28,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 29,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 30,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 11,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 12,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 13,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 14,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 15,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 16,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 17,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 18,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 19,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 20,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 21,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 22,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 23,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 24,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 25,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 26,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 27,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 28,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 29,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 30,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 11,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 12,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 13,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 14,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 15,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 16,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 17,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 18,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 19,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 20,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 21,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 22,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 23,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 24,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 25,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 26,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 27,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 28,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 29,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 30,
+      "shard_entropies": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "mean_entropy": 8.0,
+      "min_entropy": 8.0,
+      "single_csp_recovery_success": [
+        false,
+        false,
+        false
+      ],
+      "sovereignty_proved": true
+    }
+  ],
+  "total": 150,
+  "sovereignty_rate_pct": 100.0
+}

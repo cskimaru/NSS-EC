@@ -883,3 +883,4138 @@ T03 | 1000 MB | rep 10/10
 
 T03 complete — 100 measurements saved.
 === Running T04_erasure_coding ===
+T04 | 100 MB | rep 1/10
+      encode=171.59 MB/s (582.8ms)  decode mean=241.408ms min=100.03ms max=370.218ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 2/10
+      encode=173.73 MB/s (575.6ms)  decode mean=240.159ms min=101.181ms max=379.971ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 3/10
+      encode=179.79 MB/s (556.2ms)  decode mean=239.407ms min=100.685ms max=310.72ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 4/10
+      encode=176.71 MB/s (565.9ms)  decode mean=239.397ms min=102.134ms max=313.848ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 5/10
+      encode=178.73 MB/s (559.5ms)  decode mean=239.062ms min=102.489ms max=310.358ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 6/10
+      encode=178.19 MB/s (561.2ms)  decode mean=240.78ms min=102.21ms max=319.286ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 7/10
+      encode=174.55 MB/s (572.9ms)  decode mean=244.54ms min=98.768ms max=498.8ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 8/10
+      encode=177.75 MB/s (562.6ms)  decode mean=240.929ms min=99.49ms max=317.552ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 9/10
+      encode=177.02 MB/s (564.9ms)  decode mean=242.494ms min=102.757ms max=344.217ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 100 MB | rep 10/10
+      encode=174.73 MB/s (572.3ms)  decode mean=239.779ms min=102.247ms max=310.172ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 1/10
+      encode=172.7 MB/s (1158.1ms)  decode mean=474.089ms min=201.181ms max=619.298ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 2/10
+      encode=174.57 MB/s (1145.7ms)  decode mean=474.144ms min=199.984ms max=610.709ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 3/10
+      encode=174.03 MB/s (1149.2ms)  decode mean=473.08ms min=200.947ms max=634.24ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 4/10
+      encode=171.98 MB/s (1162.9ms)  decode mean=473.236ms min=201.682ms max=614.338ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 5/10
+      encode=174.31 MB/s (1147.4ms)  decode mean=473.239ms min=200.375ms max=622.58ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 6/10
+      encode=174.76 MB/s (1144.4ms)  decode mean=471.23ms min=200.363ms max=610.043ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 7/10
+      encode=174.98 MB/s (1143.0ms)  decode mean=473.387ms min=202.365ms max=612.374ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 8/10
+      encode=174.05 MB/s (1149.1ms)  decode mean=475.674ms min=200.199ms max=632.875ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 9/10
+      encode=170.2 MB/s (1175.1ms)  decode mean=473.907ms min=204.168ms max=621.151ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 200 MB | rep 10/10
+      encode=173.87 MB/s (1150.3ms)  decode mean=472.248ms min=200.219ms max=611.622ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 1/10
+      encode=192.6 MB/s (1557.6ms)  decode mean=554.855ms min=147.453ms max=782.897ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 2/10
+      encode=188.28 MB/s (1593.4ms)  decode mean=553.78ms min=146.839ms max=767.922ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 3/10
+      encode=190.72 MB/s (1573.0ms)  decode mean=555.965ms min=146.738ms max=785.666ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 4/10
+      encode=192.28 MB/s (1560.2ms)  decode mean=553.333ms min=145.998ms max=763.772ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 5/10
+      encode=191.23 MB/s (1568.8ms)  decode mean=552.411ms min=148.315ms max=767.324ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 6/10
+      encode=191.63 MB/s (1565.5ms)  decode mean=555.688ms min=146.958ms max=785.448ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 7/10
+      encode=190.51 MB/s (1574.7ms)  decode mean=553.977ms min=147.071ms max=782.894ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 8/10
+      encode=191.57 MB/s (1566.0ms)  decode mean=553.997ms min=148.757ms max=765.532ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 9/10
+      encode=190.8 MB/s (1572.3ms)  decode mean=554.312ms min=142.474ms max=779.037ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 300 MB | rep 10/10
+      encode=192.68 MB/s (1557.0ms)  decode mean=552.708ms min=144.375ms max=773.485ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 1/10
+      encode=174.18 MB/s (2296.5ms)  decode mean=946.234ms min=392.67ms max=1228.755ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 2/10
+      encode=174.54 MB/s (2291.8ms)  decode mean=951.105ms min=396.741ms max=1238.856ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 3/10
+      encode=174.94 MB/s (2286.5ms)  decode mean=948.276ms min=402.794ms max=1232.646ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 4/10
+      encode=173.75 MB/s (2302.1ms)  decode mean=948.878ms min=414.378ms max=1250.725ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 5/10
+      encode=174.64 MB/s (2290.4ms)  decode mean=949.792ms min=431.393ms max=1236.795ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 6/10
+      encode=175.99 MB/s (2272.8ms)  decode mean=949.848ms min=398.085ms max=1243.837ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 7/10
+      encode=172.7 MB/s (2316.2ms)  decode mean=947.229ms min=403.868ms max=1239.442ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 8/10
+      encode=174.57 MB/s (2291.4ms)  decode mean=951.994ms min=398.643ms max=1251.094ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 9/10
+      encode=174.85 MB/s (2287.7ms)  decode mean=954.229ms min=399.469ms max=1249.464ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 400 MB | rep 10/10
+      encode=174.39 MB/s (2293.7ms)  decode mean=950.238ms min=389.642ms max=1247.134ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 1/10
+      encode=176.01 MB/s (2840.8ms)  decode mean=1192.797ms min=508.586ms max=1558.97ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 2/10
+      encode=175.24 MB/s (2853.3ms)  decode mean=1201.862ms min=512.969ms max=1576.277ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 3/10
+      encode=174.25 MB/s (2869.5ms)  decode mean=1200.923ms min=527.054ms max=1573.712ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 4/10
+      encode=174.73 MB/s (2861.5ms)  decode mean=1193.508ms min=520.228ms max=1554.09ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 5/10
+      encode=174.82 MB/s (2860.1ms)  decode mean=1202.508ms min=517.57ms max=1562.277ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 6/10
+      encode=174.03 MB/s (2873.1ms)  decode mean=1204.401ms min=522.352ms max=1559.608ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 7/10
+      encode=174.86 MB/s (2859.5ms)  decode mean=1196.53ms min=520.167ms max=1561.488ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 8/10
+      encode=173.87 MB/s (2875.7ms)  decode mean=1194.232ms min=512.522ms max=1548.325ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 9/10
+      encode=174.92 MB/s (2858.5ms)  decode mean=1197.899ms min=514.807ms max=1555.866ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 500 MB | rep 10/10
+      encode=174.01 MB/s (2873.4ms)  decode mean=1199.844ms min=527.004ms max=1559.393ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 1/10
+      encode=193.03 MB/s (3108.3ms)  decode mean=1117.344ms min=288.903ms max=1550.557ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 2/10
+      encode=191.93 MB/s (3126.2ms)  decode mean=1115.271ms min=287.265ms max=1554.592ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 3/10
+      encode=191.44 MB/s (3134.1ms)  decode mean=1114.845ms min=287.767ms max=1536.152ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 4/10
+      encode=190.89 MB/s (3143.1ms)  decode mean=1116.281ms min=289.751ms max=1544.185ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 5/10
+      encode=192.76 MB/s (3112.6ms)  decode mean=1115.959ms min=289.282ms max=1553.047ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 6/10
+      encode=192.62 MB/s (3115.0ms)  decode mean=1116.473ms min=289.185ms max=1547.721ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 7/10
+      encode=193.26 MB/s (3104.6ms)  decode mean=1113.146ms min=288.812ms max=1534.171ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 8/10
+      encode=192.4 MB/s (3118.5ms)  decode mean=1114.648ms min=290.634ms max=1543.262ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 9/10
+      encode=190.55 MB/s (3148.8ms)  decode mean=1115.459ms min=292.104ms max=1537.607ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 600 MB | rep 10/10
+      encode=191.67 MB/s (3130.3ms)  decode mean=1118.892ms min=289.268ms max=1544.242ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 1/10
+      encode=173.42 MB/s (4036.5ms)  decode mean=1661.279ms min=715.632ms max=2165.745ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 2/10
+      encode=175.32 MB/s (3992.8ms)  decode mean=1658.625ms min=733.077ms max=2179.909ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 3/10
+      encode=175.45 MB/s (3989.8ms)  decode mean=1667.812ms min=714.271ms max=2179.458ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 4/10
+      encode=176.55 MB/s (3964.9ms)  decode mean=1667.628ms min=704.778ms max=2163.301ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 5/10
+      encode=175.84 MB/s (3980.9ms)  decode mean=1663.799ms min=703.27ms max=2162.741ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 6/10
+      encode=174.92 MB/s (4001.8ms)  decode mean=1675.182ms min=711.29ms max=2179.551ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 7/10
+      encode=176.15 MB/s (3973.9ms)  decode mean=1668.064ms min=733.697ms max=2171.376ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 8/10
+      encode=175.08 MB/s (3998.2ms)  decode mean=1662.541ms min=694.643ms max=2172.707ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 9/10
+      encode=174.96 MB/s (4001.0ms)  decode mean=1671.511ms min=710.147ms max=2163.402ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 700 MB | rep 10/10
+      encode=175.42 MB/s (3990.4ms)  decode mean=1672.475ms min=705.95ms max=2199.797ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 1/10
+      encode=176.24 MB/s (4539.3ms)  decode mean=1906.419ms min=824.452ms max=2466.973ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 2/10
+      encode=175.27 MB/s (4564.3ms)  decode mean=1904.482ms min=817.527ms max=2494.38ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 3/10
+      encode=175.47 MB/s (4559.2ms)  decode mean=1907.396ms min=799.906ms max=2505.281ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 4/10
+      encode=175.87 MB/s (4548.8ms)  decode mean=1911.303ms min=827.764ms max=2491.113ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 5/10
+      encode=175.17 MB/s (4567.0ms)  decode mean=1901.203ms min=832.293ms max=2461.081ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 6/10
+      encode=175.0 MB/s (4571.4ms)  decode mean=1905.683ms min=796.542ms max=2475.633ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 7/10
+      encode=176.16 MB/s (4541.4ms)  decode mean=1903.694ms min=807.573ms max=2478.427ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 8/10
+      encode=175.43 MB/s (4560.3ms)  decode mean=1902.062ms min=797.768ms max=2496.186ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 9/10
+      encode=174.99 MB/s (4571.6ms)  decode mean=1912.866ms min=792.748ms max=2506.993ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 800 MB | rep 10/10
+      encode=175.84 MB/s (4549.6ms)  decode mean=1895.352ms min=799.5ms max=2482.21ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 1/10
+      encode=193.34 MB/s (4655.0ms)  decode mean=1640.36ms min=408.851ms max=2287.95ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 2/10
+      encode=192.87 MB/s (4666.4ms)  decode mean=1643.993ms min=413.238ms max=2308.391ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 3/10
+      encode=190.88 MB/s (4715.0ms)  decode mean=1642.885ms min=414.626ms max=2272.226ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 4/10
+      encode=193.67 MB/s (4647.2ms)  decode mean=1645.612ms min=414.37ms max=2301.655ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 5/10
+      encode=192.4 MB/s (4677.8ms)  decode mean=1646.418ms min=408.305ms max=2298.65ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 6/10
+      encode=192.96 MB/s (4664.1ms)  decode mean=1650.568ms min=436.64ms max=2312.575ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 7/10
+      encode=194.06 MB/s (4637.7ms)  decode mean=1642.688ms min=412.196ms max=2314.365ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 8/10
+      encode=193.32 MB/s (4655.6ms)  decode mean=1649.97ms min=409.807ms max=2313.038ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 9/10
+      encode=190.86 MB/s (4715.4ms)  decode mean=1646.239ms min=417.674ms max=2296.562ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 900 MB | rep 10/10
+      encode=193.02 MB/s (4662.8ms)  decode mean=1650.34ms min=411.517ms max=2307.374ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 1/10
+      encode=175.42 MB/s (5700.6ms)  decode mean=2383.243ms min=1045.039ms max=3109.143ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 2/10
+      encode=175.57 MB/s (5695.7ms)  decode mean=2375.399ms min=991.574ms max=3088.583ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 3/10
+      encode=176.06 MB/s (5679.9ms)  decode mean=2369.922ms min=1018.582ms max=3112.295ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 4/10
+      encode=176.02 MB/s (5681.2ms)  decode mean=2370.592ms min=1002.436ms max=3091.159ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 5/10
+      encode=175.4 MB/s (5701.2ms)  decode mean=2368.539ms min=989.045ms max=3076.184ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 6/10
+      encode=176.4 MB/s (5669.0ms)  decode mean=2372.093ms min=1000.99ms max=3088.897ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 7/10
+      encode=175.71 MB/s (5691.3ms)  decode mean=2368.652ms min=999.826ms max=3097.005ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 8/10
+      encode=177.1 MB/s (5646.4ms)  decode mean=2362.933ms min=1010.319ms max=3076.576ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 9/10
+      encode=173.68 MB/s (5757.8ms)  decode mean=2365.485ms min=994.027ms max=3079.056ms  6-shard=84/84  5-shard-fail=10/10  PASS
+T04 | 1000 MB | rep 10/10
+      encode=175.28 MB/s (5705.2ms)  decode mean=2359.228ms min=1007.977ms max=3064.687ms  6-shard=84/84  5-shard-fail=10/10  PASS
+  Saved → /home/nkimr25/nss-ec/tests/T04_erasure_coding/../../results/T04_erasure_coding/run_01.json
+
+T04 complete — RS(9,6) threshold proven in 100/100 trials
+  Encode throughput: mean=180.15 MB/s
+  Decode latency:    mean=1211.984 ms per combo
+=== Running T05_entropy ===
+T05 | 100 MB | rep 1/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 2/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 3/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 4/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 5/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 6/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 7/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 8/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 9/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 10/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 11/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 12/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 13/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 14/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 15/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 16/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 17/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 18/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 19/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 20/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 21/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 22/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 23/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 24/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 25/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 26/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 27/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 28/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 29/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 100 MB | rep 30/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 1/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 2/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 3/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 4/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 5/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 6/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 7/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 8/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 9/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 10/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 11/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 12/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 13/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 14/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 15/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 16/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 17/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 18/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 19/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 20/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 21/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 22/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 23/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 24/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 25/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 26/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 27/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 28/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 29/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 200 MB | rep 30/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 1/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 2/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 3/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 4/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 5/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 6/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 7/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 8/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 9/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 10/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 11/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 12/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 13/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 14/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 15/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 16/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 17/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 18/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 19/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 20/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 21/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 22/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 23/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 24/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 25/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 26/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 27/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 28/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 29/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 300 MB | rep 30/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 1/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 2/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 3/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 4/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 5/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 6/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 7/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 8/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 9/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 10/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 11/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 12/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 13/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 14/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 15/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 16/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 17/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 18/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 19/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 20/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 21/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 22/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 23/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 24/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 25/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 26/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 27/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 28/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 29/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 400 MB | rep 30/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 1/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 2/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 3/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 4/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 5/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 6/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 7/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 8/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 9/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 10/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 11/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 12/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 13/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 14/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 15/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 16/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 17/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 18/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 19/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 20/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 21/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 22/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 23/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 24/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 25/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 26/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 27/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 28/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 29/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+T05 | 500 MB | rep 30/30
+      entropy=8.0 bits/byte  sovereignty=PROVED
+  Saved → /home/nkimr25/nss-ec/tests/T05_entropy/../../results/T05_entropy/run_01.json
+
+T05 complete — sovereignty proved in 150/150 trials
+=== Running T06_recovery ===
+  Warmup OK  Azure-US
+  Warmup OK  AWS-Japan
+  Warmup OK  GCP-APAC
+T06 | 100 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=7.92s
+T06 | 100 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=7.98s
+T06 | 100 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=7.825s
+T06 | 100 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=8.122s
+T06 | 100 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=7.891s
+T06 | 100 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=7.842s
+T06 | 100 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=7.958s
+T06 | 100 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=7.902s
+T06 | 100 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=7.672s
+T06 | 100 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=8.024s
+T06 | 100 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=8.022s
+T06 | 100 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=7.861s
+T06 | 100 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=8.069s
+T06 | 100 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=7.963s
+T06 | 100 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=7.704s
+T06 | 100 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=8.046s
+T06 | 100 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=8.085s
+T06 | 100 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=7.745s
+T06 | 100 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=7.991s
+T06 | 100 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=8.114s
+T06 | 100 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=7.844s
+T06 | 100 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=7.892s
+T06 | 100 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=7.9s
+T06 | 100 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=7.685s
+T06 | 100 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=7.78s
+T06 | 100 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=7.9s
+T06 | 100 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=7.904s
+T06 | 100 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=7.986s
+T06 | 100 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=7.978s
+T06 | 100 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=7.654s
+T06 | 200 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=15.466s
+T06 | 200 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=15.745s
+T06 | 200 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=15.225s
+T06 | 200 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=15.553s
+T06 | 200 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=15.859s
+T06 | 200 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=15.256s
+T06 | 200 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=15.684s
+T06 | 200 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=15.578s
+T06 | 200 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=15.304s
+T06 | 200 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=15.669s
+T06 | 200 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=15.661s
+T06 | 200 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=15.18s
+T06 | 200 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=15.607s
+T06 | 200 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=15.711s
+T06 | 200 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=15.255s
+T06 | 200 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=15.741s
+T06 | 200 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=15.811s
+T06 | 200 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=15.195s
+T06 | 200 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=15.828s
+T06 | 200 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=15.679s
+T06 | 200 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=15.254s
+T06 | 200 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=15.749s
+T06 | 200 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=15.747s
+T06 | 200 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=15.235s
+T06 | 200 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=15.656s
+T06 | 200 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=15.696s
+T06 | 200 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=15.135s
+T06 | 200 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=15.746s
+T06 | 200 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=15.685s
+T06 | 200 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=15.182s
+T06 | 300 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=23.281s
+T06 | 300 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=23.527s
+T06 | 300 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=22.506s
+T06 | 300 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=23.21s
+T06 | 300 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=23.047s
+T06 | 300 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=22.547s
+T06 | 300 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=23.33s
+T06 | 300 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=23.169s
+T06 | 300 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=22.687s
+T06 | 300 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=23.222s
+T06 | 300 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=23.253s
+T06 | 300 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=22.723s
+T06 | 300 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=23.213s
+T06 | 300 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=23.095s
+T06 | 300 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=22.607s
+T06 | 300 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=23.207s
+T06 | 300 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=23.216s
+T06 | 300 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=22.542s
+T06 | 300 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=23.372s
+T06 | 300 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=23.268s
+T06 | 300 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=22.592s
+T06 | 300 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=23.116s
+T06 | 300 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=23.3s
+T06 | 300 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=22.52s
+T06 | 300 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=23.115s
+T06 | 300 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=23.161s
+T06 | 300 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=22.582s
+T06 | 300 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=23.229s
+T06 | 300 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=23.089s
+T06 | 300 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=22.569s
+T06 | 400 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=30.919s
+T06 | 400 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=31.045s
+T06 | 400 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=29.985s
+T06 | 400 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=30.983s
+T06 | 400 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=30.888s
+T06 | 400 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=30.496s
+T06 | 400 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=30.931s
+T06 | 400 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=30.931s
+T06 | 400 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=30.672s
+T06 | 400 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=31.014s
+T06 | 400 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=30.924s
+T06 | 400 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=30.123s
+T06 | 400 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=31.042s
+T06 | 400 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=30.974s
+T06 | 400 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=30.112s
+T06 | 400 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=30.995s
+T06 | 400 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=31.024s
+T06 | 400 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=30.135s
+T06 | 400 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=31.05s
+T06 | 400 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=30.881s
+T06 | 400 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=30.078s
+T06 | 400 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=31.01s
+T06 | 400 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=30.97s
+T06 | 400 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=30.274s
+T06 | 400 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=30.934s
+T06 | 400 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=30.859s
+T06 | 400 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=30.065s
+T06 | 400 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=31.084s
+T06 | 400 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=31.063s
+T06 | 400 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=30.056s
+T06 | 500 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=38.588s
+T06 | 500 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=38.609s
+T06 | 500 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=37.959s
+T06 | 500 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=38.769s
+T06 | 500 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=38.753s
+T06 | 500 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=37.535s
+T06 | 500 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=38.82s
+T06 | 500 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=38.667s
+T06 | 500 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=37.794s
+T06 | 500 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=38.661s
+T06 | 500 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=38.775s
+T06 | 500 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=37.697s
+T06 | 500 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=38.63s
+T06 | 500 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=38.513s
+T06 | 500 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=37.754s
+T06 | 500 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=38.768s
+T06 | 500 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=38.712s
+T06 | 500 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=37.58s
+T06 | 500 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=38.772s
+T06 | 500 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=38.685s
+T06 | 500 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=37.652s
+T06 | 500 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=38.546s
+T06 | 500 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=38.89s
+T06 | 500 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=37.66s
+T06 | 500 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=38.566s
+T06 | 500 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=38.826s
+T06 | 500 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=37.743s
+T06 | 500 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=38.628s
+T06 | 500 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=38.876s
+T06 | 500 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=37.586s
+T06 | 600 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=45.998s
+T06 | 600 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=46.076s
+T06 | 600 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=44.893s
+T06 | 600 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=46.064s
+T06 | 600 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=46.047s
+T06 | 600 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=44.839s
+T06 | 600 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=46.029s
+T06 | 600 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=45.948s
+T06 | 600 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=44.595s
+T06 | 600 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=46.075s
+T06 | 600 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=46.258s
+T06 | 600 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=44.916s
+T06 | 600 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=46.137s
+T06 | 600 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=46.365s
+T06 | 600 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=44.849s
+T06 | 600 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=46.021s
+T06 | 600 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=46.07s
+T06 | 600 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=44.833s
+T06 | 600 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=46.005s
+T06 | 600 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=46.277s
+T06 | 600 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=45.084s
+T06 | 600 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=46.019s
+T06 | 600 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=46.331s
+T06 | 600 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=44.898s
+T06 | 600 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=46.05s
+T06 | 600 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=46.199s
+T06 | 600 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=44.732s
+T06 | 600 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=46.158s
+T06 | 600 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=45.875s
+T06 | 600 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=44.748s
+T06 | 700 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=54.122s
+T06 | 700 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=54.158s
+T06 | 700 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=52.503s
+T06 | 700 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=54.238s
+T06 | 700 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=54.011s
+T06 | 700 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=52.519s
+T06 | 700 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=55.49s
+T06 | 700 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=55.443s
+T06 | 700 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=52.888s
+T06 | 700 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=53.942s
+T06 | 700 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=54.951s
+T06 | 700 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=52.495s
+T06 | 700 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=55.155s
+T06 | 700 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=54.16s
+T06 | 700 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=53.648s
+T06 | 700 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=55.572s
+T06 | 700 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=54.383s
+T06 | 700 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=55.536s
+T06 | 700 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=55.359s
+T06 | 700 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=61.41s
+T06 | 700 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=53.354s
+T06 | 700 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=54.904s
+T06 | 700 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=57.175s
+T06 | 700 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=53.679s
+T06 | 700 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=54.936s
+T06 | 700 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=54.806s
+T06 | 700 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=54.869s
+T06 | 700 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=56.547s
+T06 | 700 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=55.226s
+T06 | 700 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=56.196s
+T06 | 800 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=62.982s
+T06 | 800 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=68.31s
+T06 | 800 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=64.541s
+T06 | 800 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=73.051s
+T06 | 800 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=68.038s
+T06 | 800 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=69.079s
+T06 | 800 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=72.688s
+T06 | 800 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=73.817s
+T06 | 800 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=65.281s
+T06 | 800 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=70.193s
+T06 | 800 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=66.13s
+T06 | 800 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=60.97s
+T06 | 800 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=65.028s
+T06 | 800 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=62.529s
+T06 | 800 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=67.357s
+T06 | 800 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=62.903s
+T06 | 800 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=67.829s
+T06 | 800 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=68.738s
+T06 | 800 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=64.129s
+T06 | 800 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=63.239s
+T06 | 800 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=62.903s
+T06 | 800 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=63.965s
+T06 | 800 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=61.631s
+T06 | 800 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=60.109s
+T06 | 800 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=61.296s
+T06 | 800 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=61.825s
+T06 | 800 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=60.769s
+T06 | 800 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=61.948s
+T06 | 800 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=61.735s
+T06 | 800 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=60.163s
+T06 | 900 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=68.896s
+T06 | 900 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=68.997s
+T06 | 900 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=67.356s
+T06 | 900 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=69.39s
+T06 | 900 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=68.943s
+T06 | 900 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=67.252s
+T06 | 900 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=69.174s
+T06 | 900 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=69.472s
+T06 | 900 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=70.319s
+T06 | 900 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=68.939s
+T06 | 900 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=68.817s
+T06 | 900 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=67.345s
+T06 | 900 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=69.144s
+T06 | 900 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=69.836s
+T06 | 900 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=67.11s
+T06 | 900 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=69.172s
+T06 | 900 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=69.233s
+T06 | 900 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=67.598s
+T06 | 900 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=69.838s
+T06 | 900 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=69.135s
+T06 | 900 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=67.371s
+T06 | 900 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=69.504s
+T06 | 900 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=69.307s
+T06 | 900 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=67.187s
+T06 | 900 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=69.205s
+T06 | 900 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=68.899s
+T06 | 900 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=67.635s
+T06 | 900 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=68.947s
+T06 | 900 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=69.493s
+T06 | 900 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=67.653s
+T06 | 1000 MB | rep 1 | CSP0 offline
+      hash_match=True  recovery=77.374s
+T06 | 1000 MB | rep 1 | CSP1 offline
+      hash_match=True  recovery=77.035s
+T06 | 1000 MB | rep 1 | CSP2 offline
+      hash_match=True  recovery=75.019s
+T06 | 1000 MB | rep 2 | CSP0 offline
+      hash_match=True  recovery=77.284s
+T06 | 1000 MB | rep 2 | CSP1 offline
+      hash_match=True  recovery=77.347s
+T06 | 1000 MB | rep 2 | CSP2 offline
+      hash_match=True  recovery=75.025s
+T06 | 1000 MB | rep 3 | CSP0 offline
+      hash_match=True  recovery=77.655s
+T06 | 1000 MB | rep 3 | CSP1 offline
+      hash_match=True  recovery=78.174s
+T06 | 1000 MB | rep 3 | CSP2 offline
+      hash_match=True  recovery=75.085s
+T06 | 1000 MB | rep 4 | CSP0 offline
+      hash_match=True  recovery=78.678s
+T06 | 1000 MB | rep 4 | CSP1 offline
+      hash_match=True  recovery=79.147s
+T06 | 1000 MB | rep 4 | CSP2 offline
+      hash_match=True  recovery=76.717s
+T06 | 1000 MB | rep 5 | CSP0 offline
+      hash_match=True  recovery=78.148s
+T06 | 1000 MB | rep 5 | CSP1 offline
+      hash_match=True  recovery=77.904s
+T06 | 1000 MB | rep 5 | CSP2 offline
+      hash_match=True  recovery=75.922s
+T06 | 1000 MB | rep 6 | CSP0 offline
+      hash_match=True  recovery=79.724s
+T06 | 1000 MB | rep 6 | CSP1 offline
+      hash_match=True  recovery=78.087s
+T06 | 1000 MB | rep 6 | CSP2 offline
+      hash_match=True  recovery=76.179s
+T06 | 1000 MB | rep 7 | CSP0 offline
+      hash_match=True  recovery=79.224s
+T06 | 1000 MB | rep 7 | CSP1 offline
+      hash_match=True  recovery=77.598s
+T06 | 1000 MB | rep 7 | CSP2 offline
+      hash_match=True  recovery=75.77s
+T06 | 1000 MB | rep 8 | CSP0 offline
+      hash_match=True  recovery=78.376s
+T06 | 1000 MB | rep 8 | CSP1 offline
+      hash_match=True  recovery=77.281s
+T06 | 1000 MB | rep 8 | CSP2 offline
+      hash_match=True  recovery=74.885s
+T06 | 1000 MB | rep 9 | CSP0 offline
+      hash_match=True  recovery=77.327s
+T06 | 1000 MB | rep 9 | CSP1 offline
+      hash_match=True  recovery=77.115s
+T06 | 1000 MB | rep 9 | CSP2 offline
+      hash_match=True  recovery=75.171s
+T06 | 1000 MB | rep 10 | CSP0 offline
+      hash_match=True  recovery=77.014s
+T06 | 1000 MB | rep 10 | CSP1 offline
+      hash_match=True  recovery=77.869s
+T06 | 1000 MB | rep 10 | CSP2 offline
+      hash_match=True  recovery=75.16s
+  Saved → /home/nkimr25/nss-ec/tests/T06_recovery/../../results/T06_recovery/run_01.json
+
+T04 complete — 300/300 successful recoveries (100.0%)
+=== Running T07_cascading_failure ===
+  Warmup OK  AWS-Japan
+  Warmup OK  GCP-APAC
+  Warmup OK  Azure-US
+T07 | 100 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 100 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 200 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 300 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 400 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 500 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 600 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 700 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 800 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 900 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 1 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 1 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 1 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 2 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 2 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 2 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 3 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 3 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 3 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 4 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 4 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 4 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 5 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 5 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 5 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 6 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 6 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 6 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 7 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 7 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 7 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 8 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 8 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 8 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 9 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 9 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 9 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 10 | only CSP0
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 10 | only CSP1
+      failure_detected=True  silent_corrupt=False  PASS
+T07 | 1000 MB | rep 10 | only CSP2
+      failure_detected=True  silent_corrupt=False  PASS
+  Saved → /home/nkimr25/nss-ec/tests/T07_cascading_failure/../../results/T07_cascading_failure/run_01.json
+
+T13 complete — correct failure detection in 300/300 trials
+=== Running T08_rekeying ===
+  Warmup OK  AWS-Japan
+  Warmup OK  Azure-US
+  Warmup OK  GCP-APAC
+T08 | 100 MB | rep 1/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 2/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 3/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 4/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 5/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 6/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 7/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 8/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 9/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 100 MB | rep 10/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 1/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 2/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 3/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 4/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 5/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 6/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 7/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 8/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 9/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 200 MB | rep 10/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 1/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 2/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 3/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 4/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 5/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 6/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 7/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 8/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 9/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 300 MB | rep 10/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 1/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 2/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 3/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 4/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 5/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 6/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 7/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 8/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 9/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 500 MB | rep 10/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 1/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 2/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 3/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 4/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 5/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 6/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 7/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 8/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 9/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+T08 | 1000 MB | rep 10/10
+      old_cloud_blocked=True  new_cloud_works=True  PASS
+  Saved → /home/nkimr25/nss-ec/tests/T08_rekeying/../../results/T08_rekeying/run_01.json
+
+T11 complete — rekeying succeeded in 50/50 trials
+=== Running T09_provider_replacement ===
+  Created replacement bucket: nss-csp2-replacement
+  Warmup OK  GCP-APAC
+  Warmup OK  AWS-Japan
+  Warmup OK  Azure-US
+T09 | 100 MB | rep 1/10
+      migrate=5298ms (5 objects)  recover=8.074s  hash=OK
+T09 | 100 MB | rep 2/10
+      migrate=4250ms (5 objects)  recover=8.032s  hash=OK
+T09 | 100 MB | rep 3/10
+      migrate=1467ms (5 objects)  recover=8.046s  hash=OK
+T09 | 100 MB | rep 4/10
+      migrate=1514ms (5 objects)  recover=7.986s  hash=OK
+T09 | 100 MB | rep 5/10
+      migrate=1523ms (5 objects)  recover=7.964s  hash=OK
+T09 | 100 MB | rep 6/10
+      migrate=1497ms (5 objects)  recover=7.943s  hash=OK
+T09 | 100 MB | rep 7/10
+      migrate=1470ms (5 objects)  recover=8.028s  hash=OK
+T09 | 100 MB | rep 8/10
+      migrate=1515ms (5 objects)  recover=8.08s  hash=OK
+T09 | 100 MB | rep 9/10
+      migrate=1498ms (5 objects)  recover=8.074s  hash=OK
+T09 | 100 MB | rep 10/10
+      migrate=1487ms (5 objects)  recover=7.974s  hash=OK
+T09 | 200 MB | rep 1/10
+      migrate=2785ms (5 objects)  recover=15.561s  hash=OK
+T09 | 200 MB | rep 2/10
+      migrate=2764ms (5 objects)  recover=15.588s  hash=OK
+T09 | 200 MB | rep 3/10
+      migrate=2733ms (5 objects)  recover=15.498s  hash=OK
+T09 | 200 MB | rep 4/10
+      migrate=2706ms (5 objects)  recover=15.638s  hash=OK
+T09 | 200 MB | rep 5/10
+      migrate=2653ms (5 objects)  recover=15.621s  hash=OK
+T09 | 200 MB | rep 6/10
+      migrate=2695ms (5 objects)  recover=15.451s  hash=OK
+T09 | 200 MB | rep 7/10
+      migrate=2657ms (5 objects)  recover=15.608s  hash=OK
+T09 | 200 MB | rep 8/10
+      migrate=2822ms (5 objects)  recover=15.776s  hash=OK
+T09 | 200 MB | rep 9/10
+      migrate=8541ms (5 objects)  recover=15.923s  hash=OK
+T09 | 200 MB | rep 10/10
+      migrate=6723ms (5 objects)  recover=15.743s  hash=OK
+T09 | 300 MB | rep 1/10
+      migrate=14695ms (5 objects)  recover=23.361s  hash=OK
+T09 | 300 MB | rep 2/10
+      migrate=4093ms (5 objects)  recover=23.129s  hash=OK
+T09 | 300 MB | rep 3/10
+      migrate=4027ms (5 objects)  recover=23.224s  hash=OK
+T09 | 300 MB | rep 4/10
+      migrate=3874ms (5 objects)  recover=23.597s  hash=OK
+T09 | 300 MB | rep 5/10
+      migrate=4052ms (5 objects)  recover=23.142s  hash=OK
+T09 | 300 MB | rep 6/10
+      migrate=4060ms (5 objects)  recover=23.109s  hash=OK
+T09 | 300 MB | rep 7/10
+      migrate=4122ms (5 objects)  recover=23.63s  hash=OK
+T09 | 300 MB | rep 8/10
+      migrate=4162ms (5 objects)  recover=23.207s  hash=OK
+T09 | 300 MB | rep 9/10
+      migrate=11165ms (5 objects)  recover=23.271s  hash=OK
+T09 | 300 MB | rep 10/10
+      migrate=5736ms (5 objects)  recover=23.202s  hash=OK
+T09 | 400 MB | rep 1/10
+      migrate=5383ms (5 objects)  recover=31.123s  hash=OK
+T09 | 400 MB | rep 2/10
+      migrate=5376ms (5 objects)  recover=31.265s  hash=OK
+T09 | 400 MB | rep 3/10
+      migrate=5756ms (5 objects)  recover=31.05s  hash=OK
+T09 | 400 MB | rep 4/10
+      migrate=5381ms (5 objects)  recover=31.186s  hash=OK
+T09 | 400 MB | rep 5/10
+      migrate=5394ms (5 objects)  recover=30.924s  hash=OK
+T09 | 400 MB | rep 6/10
+      migrate=5375ms (5 objects)  recover=31.006s  hash=OK
+T09 | 400 MB | rep 7/10
+      migrate=15568ms (5 objects)  recover=31.212s  hash=OK
+T09 | 400 MB | rep 8/10
+      migrate=5382ms (5 objects)  recover=31.195s  hash=OK
+T09 | 400 MB | rep 9/10
+      migrate=5363ms (5 objects)  recover=31.177s  hash=OK
+T09 | 400 MB | rep 10/10
+      migrate=5282ms (5 objects)  recover=31.183s  hash=OK
+T09 | 500 MB | rep 1/10
+      migrate=6800ms (5 objects)  recover=39.202s  hash=OK
+T09 | 500 MB | rep 2/10
+      migrate=6733ms (5 objects)  recover=38.968s  hash=OK
+T09 | 500 MB | rep 3/10
+      migrate=6554ms (5 objects)  recover=39.063s  hash=OK
+T09 | 500 MB | rep 4/10
+      migrate=16041ms (5 objects)  recover=39.045s  hash=OK
+T09 | 500 MB | rep 5/10
+      migrate=6639ms (5 objects)  recover=39.047s  hash=OK
+T09 | 500 MB | rep 6/10
+      migrate=6714ms (5 objects)  recover=39.11s  hash=OK
+T09 | 500 MB | rep 7/10
+      migrate=6322ms (5 objects)  recover=38.858s  hash=OK
+T09 | 500 MB | rep 8/10
+      migrate=6503ms (5 objects)  recover=38.958s  hash=OK
+T09 | 500 MB | rep 9/10
+      migrate=6524ms (5 objects)  recover=38.96s  hash=OK
+T09 | 500 MB | rep 10/10
+      migrate=16346ms (5 objects)  recover=38.816s  hash=OK
+T09 | 600 MB | rep 1/10
+      migrate=16674ms (5 objects)  recover=46.422s  hash=OK
+T09 | 600 MB | rep 2/10
+      migrate=7929ms (5 objects)  recover=46.373s  hash=OK
+T09 | 600 MB | rep 3/10
+      migrate=7919ms (5 objects)  recover=46.453s  hash=OK
+T09 | 600 MB | rep 4/10
+      migrate=7889ms (5 objects)  recover=46.254s  hash=OK
+T09 | 600 MB | rep 5/10
+      migrate=7728ms (5 objects)  recover=46.106s  hash=OK
+T09 | 600 MB | rep 6/10
+      migrate=20096ms (5 objects)  recover=46.162s  hash=OK
+T09 | 600 MB | rep 7/10
+      migrate=7976ms (5 objects)  recover=46.321s  hash=OK
+T09 | 600 MB | rep 8/10
+      migrate=8010ms (5 objects)  recover=46.303s  hash=OK
+T09 | 600 MB | rep 9/10
+      migrate=7939ms (5 objects)  recover=46.259s  hash=OK
+T09 | 600 MB | rep 10/10
+      migrate=8095ms (5 objects)  recover=46.183s  hash=OK
+T09 | 700 MB | rep 1/10
+      migrate=13556ms (5 objects)  recover=54.416s  hash=OK
+T09 | 700 MB | rep 2/10
+      migrate=9194ms (5 objects)  recover=54.264s  hash=OK
+T09 | 700 MB | rep 3/10
+      migrate=8966ms (5 objects)  recover=54.193s  hash=OK
+T09 | 700 MB | rep 4/10
+      migrate=25303ms (5 objects)  recover=54.092s  hash=OK
+T09 | 700 MB | rep 5/10
+      migrate=9154ms (5 objects)  recover=53.929s  hash=OK
+T09 | 700 MB | rep 6/10
+      migrate=9208ms (5 objects)  recover=54.436s  hash=OK
+T09 | 700 MB | rep 7/10
+      migrate=31301ms (5 objects)  recover=54.499s  hash=OK
+T09 | 700 MB | rep 8/10
+      migrate=9182ms (5 objects)  recover=54.2s  hash=OK
+T09 | 700 MB | rep 9/10
+      migrate=29343ms (5 objects)  recover=54.329s  hash=OK
+T09 | 700 MB | rep 10/10
+      migrate=9273ms (5 objects)  recover=54.066s  hash=OK
+T09 | 800 MB | rep 1/10
+      migrate=10448ms (5 objects)  recover=61.664s  hash=OK
+T09 | 800 MB | rep 2/10
+      migrate=21328ms (5 objects)  recover=62.124s  hash=OK
+T09 | 800 MB | rep 3/10
+      migrate=22083ms (5 objects)  recover=61.649s  hash=OK
+T09 | 800 MB | rep 4/10
+      migrate=21587ms (5 objects)  recover=62.043s  hash=OK
+T09 | 800 MB | rep 5/10
+      migrate=33262ms (5 objects)  recover=61.567s  hash=OK
+T09 | 800 MB | rep 6/10
+      migrate=10476ms (5 objects)  recover=61.836s  hash=OK
+T09 | 800 MB | rep 7/10
+      migrate=16809ms (5 objects)  recover=62.185s  hash=OK
+T09 | 800 MB | rep 8/10
+      migrate=33758ms (5 objects)  recover=62.015s  hash=OK
+T09 | 800 MB | rep 9/10
+      migrate=10337ms (5 objects)  recover=61.44s  hash=OK
+T09 | 800 MB | rep 10/10
+      migrate=10438ms (5 objects)  recover=61.883s  hash=OK
+T09 | 900 MB | rep 1/10
+      migrate=11694ms (5 objects)  recover=69.454s  hash=OK
+T09 | 900 MB | rep 2/10
+      migrate=19866ms (5 objects)  recover=69.003s  hash=OK
+T09 | 900 MB | rep 3/10
+      migrate=11654ms (5 objects)  recover=69.076s  hash=OK
+T09 | 900 MB | rep 4/10
+      migrate=11853ms (5 objects)  recover=69.23s  hash=OK
+T09 | 900 MB | rep 5/10
+      migrate=30640ms (5 objects)  recover=69.417s  hash=OK
+T09 | 900 MB | rep 6/10
+      migrate=11642ms (5 objects)  recover=69.05s  hash=OK
+T09 | 900 MB | rep 7/10
+      migrate=11658ms (5 objects)  recover=68.911s  hash=OK
+T09 | 900 MB | rep 8/10
+      migrate=11583ms (5 objects)  recover=69.178s  hash=OK
+T09 | 900 MB | rep 9/10
+      migrate=26730ms (5 objects)  recover=69.115s  hash=OK
+T09 | 900 MB | rep 10/10
+      migrate=21005ms (5 objects)  recover=69.626s  hash=OK
+T09 | 1000 MB | rep 1/10
+      migrate=12867ms (5 objects)  recover=77.374s  hash=OK
+T09 | 1000 MB | rep 2/10
+      migrate=13005ms (5 objects)  recover=76.935s  hash=OK
+T09 | 1000 MB | rep 3/10
+      migrate=12938ms (5 objects)  recover=77.385s  hash=OK
+T09 | 1000 MB | rep 4/10
+      migrate=30347ms (5 objects)  recover=77.36s  hash=OK
+T09 | 1000 MB | rep 5/10
+      migrate=12865ms (5 objects)  recover=77.302s  hash=OK
+T09 | 1000 MB | rep 6/10
+      migrate=12835ms (5 objects)  recover=77.883s  hash=OK
+T09 | 1000 MB | rep 7/10
+      migrate=29577ms (5 objects)  recover=77.059s  hash=OK
+T09 | 1000 MB | rep 8/10
+      migrate=12849ms (5 objects)  recover=77.063s  hash=OK
+T09 | 1000 MB | rep 9/10
+      migrate=12925ms (5 objects)  recover=77.643s  hash=OK
+T09 | 1000 MB | rep 10/10
+      migrate=13261ms (5 objects)  recover=77.596s  hash=OK
+  Saved → /home/nkimr25/nss-ec/tests/T09_provider_replacement/../../results/T09_provider_replacement/run_01.json
+
+T09 complete — 100/100 successful after provider replacement
+=== Running T10_storage_efficiency ===
+  Warmup OK  GCP-APAC
+  Warmup OK  Azure-US
+  Warmup OK  AWS-Japan
+T10 | 100 MB | rep 1/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 2/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 3/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 4/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 5/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 6/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 7/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 8/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 9/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 100 MB | rep 10/10
+      original=100MB  total_stored=150MB  overhead=1.500×
+T10 | 200 MB | rep 1/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 2/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 3/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 4/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 5/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 6/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 7/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 8/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 9/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 200 MB | rep 10/10
+      original=200MB  total_stored=300MB  overhead=1.500×
+T10 | 300 MB | rep 1/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 2/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 3/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 4/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 5/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 6/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 7/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 8/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 9/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 300 MB | rep 10/10
+      original=300MB  total_stored=450MB  overhead=1.500×
+T10 | 400 MB | rep 1/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 2/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 3/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 4/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 5/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 6/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 7/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 8/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 9/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 400 MB | rep 10/10
+      original=400MB  total_stored=600MB  overhead=1.500×
+T10 | 500 MB | rep 1/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 2/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 3/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 4/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 5/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 6/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 7/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 8/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 9/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 500 MB | rep 10/10
+      original=500MB  total_stored=750MB  overhead=1.500×
+T10 | 750 MB | rep 1/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 2/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 3/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 4/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 5/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 6/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 7/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 8/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 9/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 750 MB | rep 10/10
+      original=750MB  total_stored=1125MB  overhead=1.500×
+T10 | 1000 MB | rep 1/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 2/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 3/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 4/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 5/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 6/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 7/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 8/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 9/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+T10 | 1000 MB | rep 10/10
+      original=1000MB  total_stored=1500MB  overhead=1.500×
+  Saved → /home/nkimr25/nss-ec/tests/T10_storage_efficiency/../../results/T10_storage_efficiency/run_01.json
+
+T12 complete — 70 measurements saved
+=== Running T11_compare ===
+  Warmup OK  Azure-US
+  Warmup OK  AWS-Japan
+  Warmup OK  GCP-APAC
+
+=== RTT = 2 ms ===
+[1/960] T_COMPARE | RTT=2ms | 100MB | A_plain_s3 | rep 1
+  encode=0.0ms  up=8.41s  throughput=11.89 MB/s  hash=OK
+[2/960] T_COMPARE | RTT=2ms | 100MB | B_aes_only | rep 1
+  encode=69.0ms  up=8.298s  throughput=11.95 MB/s  hash=OK
+[3/960] T_COMPARE | RTT=2ms | 100MB | C_rs_only | rep 1
+Traceback (most recent call last):
+  File "/home/nkimr25/nss-ec/tests/T11_compare/run.py", line 299, in <module>
+    r = arch_fn(size_mb, rep, rtt_ms)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T11_compare/run.py", line 195, in run_rs_only
+    list(ex.map(upload_csp, range(3)))
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nkimr25/nss-ec/tests/T11_compare/run.py", line 191, in upload_csp
+    upload_object(client, bucket, f"{file_id}/shard_{shard_idx}", shards[shard_idx])
+  File "/home/nkimr25/nss-ec/tests/T11_compare/../../core/cloud_client.py", line 228, in upload_object
+    client.put(key, payload)
+    ^^^^^^^^^^
+  File "/home/nkimr25/nss_env/lib/python3.12/site-packages/botocore/client.py", line 973, in __getattr__
+    raise AttributeError(
+AttributeError: 'S3' object has no attribute 'put'
+=== Running T12_parallel ===
+  Warmup OK  AWS-Japan
+  Warmup OK  Azure-US
+  Warmup OK  GCP-APAC
+T12 | 100 MB | sequential | rep 1/20
+      throughput=7.53 MB/s  upload=12.692s
+T12 | 100 MB | sequential | rep 2/20
+      throughput=7.52 MB/s  upload=12.728s
+T12 | 100 MB | sequential | rep 3/20
+      throughput=7.7 MB/s  upload=12.416s
+T12 | 100 MB | sequential | rep 4/20
+      throughput=7.76 MB/s  upload=12.316s
+T12 | 100 MB | sequential | rep 5/20
+      throughput=4.53 MB/s  upload=21.513s
+T12 | 100 MB | sequential | rep 6/20
+      throughput=7.64 MB/s  upload=12.537s
+T12 | 100 MB | sequential | rep 7/20
+      throughput=7.57 MB/s  upload=12.652s
+T12 | 100 MB | sequential | rep 8/20
+      throughput=7.5 MB/s  upload=12.791s
+T12 | 100 MB | sequential | rep 9/20
+      throughput=7.62 MB/s  upload=12.592s
+T12 | 100 MB | sequential | rep 10/20
+      throughput=7.59 MB/s  upload=12.623s
+T12 | 100 MB | sequential | rep 11/20
+      throughput=7.59 MB/s  upload=12.64s
+T12 | 100 MB | sequential | rep 12/20
+      throughput=7.59 MB/s  upload=12.627s
+T12 | 100 MB | sequential | rep 13/20
+      throughput=7.61 MB/s  upload=12.58s
+T12 | 100 MB | sequential | rep 14/20
+      throughput=7.52 MB/s  upload=12.751s
+T12 | 100 MB | sequential | rep 15/20
+      throughput=7.61 MB/s  upload=12.604s
+T12 | 100 MB | sequential | rep 16/20
+      throughput=7.65 MB/s  upload=12.524s
+T12 | 100 MB | sequential | rep 17/20
+      throughput=7.68 MB/s  upload=12.485s
+T12 | 100 MB | sequential | rep 18/20
+      throughput=7.56 MB/s  upload=12.698s
+T12 | 100 MB | sequential | rep 19/20
+      throughput=7.76 MB/s  upload=12.358s
+T12 | 100 MB | sequential | rep 20/20
+      throughput=7.74 MB/s  upload=12.389s
+T12 | 100 MB | parallel | rep 1/20
+      throughput=8.76 MB/s  upload=10.864s
+T12 | 100 MB | parallel | rep 2/20
+      throughput=5.51 MB/s  upload=17.629s
+T12 | 100 MB | parallel | rep 3/20
+      throughput=5.26 MB/s  upload=18.486s
+T12 | 100 MB | parallel | rep 4/20
+      throughput=7.79 MB/s  upload=12.292s
+T12 | 100 MB | parallel | rep 5/20
+      throughput=8.03 MB/s  upload=11.887s
+T12 | 100 MB | parallel | rep 6/20
+      throughput=8.85 MB/s  upload=10.765s
+T12 | 100 MB | parallel | rep 7/20
+      throughput=7.44 MB/s  upload=12.894s
+T12 | 100 MB | parallel | rep 8/20
+      throughput=7.35 MB/s  upload=13.053s
+T12 | 100 MB | parallel | rep 9/20
+      throughput=7.38 MB/s  upload=12.992s
+T12 | 100 MB | parallel | rep 10/20
+      throughput=7.2 MB/s  upload=13.362s
+T12 | 100 MB | parallel | rep 11/20
+      throughput=6.32 MB/s  upload=15.295s
+T12 | 100 MB | parallel | rep 12/20
+      throughput=7.36 MB/s  upload=13.059s
+T12 | 100 MB | parallel | rep 13/20
+      throughput=6.49 MB/s  upload=14.888s
+T12 | 100 MB | parallel | rep 14/20
+      throughput=6.24 MB/s  upload=15.486s
+T12 | 100 MB | parallel | rep 15/20
+      throughput=4.93 MB/s  upload=19.744s
+T12 | 100 MB | parallel | rep 16/20
+      throughput=6.15 MB/s  upload=15.721s
+T12 | 100 MB | parallel | rep 17/20
+      throughput=10.87 MB/s  upload=8.64s
+T12 | 100 MB | parallel | rep 18/20
+      throughput=11.25 MB/s  upload=8.326s
+T12 | 100 MB | parallel | rep 19/20
+      throughput=11.18 MB/s  upload=8.414s
+T12 | 100 MB | parallel | rep 20/20
+      throughput=11.4 MB/s  upload=8.223s
+T12 | 200 MB | sequential | rep 1/20
+      throughput=7.8 MB/s  upload=24.511s
+T12 | 200 MB | sequential | rep 2/20
+      throughput=7.86 MB/s  upload=24.299s
+T12 | 200 MB | sequential | rep 3/20
+      throughput=7.8 MB/s  upload=24.466s
+T12 | 200 MB | sequential | rep 4/20
+      throughput=7.75 MB/s  upload=24.666s
+T12 | 200 MB | sequential | rep 5/20
+      throughput=7.79 MB/s  upload=24.511s
+T12 | 200 MB | sequential | rep 6/20
+      throughput=7.74 MB/s  upload=24.669s
+T12 | 200 MB | sequential | rep 7/20
+      throughput=7.78 MB/s  upload=24.537s
+T12 | 200 MB | sequential | rep 8/20
+      throughput=7.85 MB/s  upload=24.346s
+T12 | 200 MB | sequential | rep 9/20
+      throughput=7.81 MB/s  upload=24.454s
+T12 | 200 MB | sequential | rep 10/20
+      throughput=7.76 MB/s  upload=24.618s
+T12 | 200 MB | sequential | rep 11/20
+      throughput=7.72 MB/s  upload=24.733s
+T12 | 200 MB | sequential | rep 12/20
+      throughput=4.59 MB/s  upload=42.383s
+T12 | 200 MB | sequential | rep 13/20
+      throughput=4.39 MB/s  upload=44.396s
+T12 | 200 MB | sequential | rep 14/20
+      throughput=4.2 MB/s  upload=46.439s
+T12 | 200 MB | sequential | rep 15/20
+      throughput=4.37 MB/s  upload=44.593s
+T12 | 200 MB | sequential | rep 16/20
+      throughput=7.78 MB/s  upload=24.537s
+T12 | 200 MB | sequential | rep 17/20
+      throughput=7.89 MB/s  upload=24.192s
+T12 | 200 MB | sequential | rep 18/20
+      throughput=7.8 MB/s  upload=24.469s
+T12 | 200 MB | sequential | rep 19/20
+      throughput=7.78 MB/s  upload=24.559s
+T12 | 200 MB | sequential | rep 20/20
+      throughput=6.86 MB/s  upload=28.007s
+T12 | 200 MB | parallel | rep 1/20
+      throughput=11.09 MB/s  upload=16.856s
+T12 | 200 MB | parallel | rep 2/20
+      throughput=10.82 MB/s  upload=17.328s
+T12 | 200 MB | parallel | rep 3/20
+      throughput=11.06 MB/s  upload=16.913s
+T12 | 200 MB | parallel | rep 4/20
+      throughput=10.91 MB/s  upload=17.174s
+T12 | 200 MB | parallel | rep 5/20
+      throughput=10.94 MB/s  upload=17.137s
+T12 | 200 MB | parallel | rep 6/20
+      throughput=10.93 MB/s  upload=17.136s
+T12 | 200 MB | parallel | rep 7/20
+      throughput=10.87 MB/s  upload=17.231s
+T12 | 200 MB | parallel | rep 8/20
+      throughput=11.22 MB/s  upload=16.68s
+T12 | 200 MB | parallel | rep 9/20
+      throughput=11.2 MB/s  upload=16.712s
+T12 | 200 MB | parallel | rep 10/20
+      throughput=11.0 MB/s  upload=17.028s
+T12 | 200 MB | parallel | rep 11/20
+      throughput=11.22 MB/s  upload=16.673s
+T12 | 200 MB | parallel | rep 12/20
+      throughput=6.47 MB/s  upload=29.741s
+T12 | 200 MB | parallel | rep 13/20
+      throughput=6.52 MB/s  upload=29.526s
+T12 | 200 MB | parallel | rep 14/20
+      throughput=7.49 MB/s  upload=25.547s
+T12 | 200 MB | parallel | rep 15/20
+      throughput=7.45 MB/s  upload=25.681s
+T12 | 200 MB | parallel | rep 16/20
+      throughput=5.65 MB/s  upload=34.221s
+T12 | 200 MB | parallel | rep 17/20
+      throughput=6.6 MB/s  upload=29.158s
+T12 | 200 MB | parallel | rep 18/20
+      throughput=9.62 MB/s  upload=19.609s
+T12 | 200 MB | parallel | rep 19/20
+      throughput=10.84 MB/s  upload=17.297s
+T12 | 200 MB | parallel | rep 20/20
+      throughput=11.24 MB/s  upload=16.635s
+T12 | 300 MB | sequential | rep 1/20
+      throughput=7.83 MB/s  upload=36.755s
+T12 | 300 MB | sequential | rep 2/20
+      throughput=7.89 MB/s  upload=36.434s
+T12 | 300 MB | sequential | rep 3/20
+      throughput=7.81 MB/s  upload=36.83s
+T12 | 300 MB | sequential | rep 4/20
+      throughput=7.79 MB/s  upload=36.951s
+T12 | 300 MB | sequential | rep 5/20
+      throughput=7.84 MB/s  upload=36.729s
+T12 | 300 MB | sequential | rep 6/20
+      throughput=7.87 MB/s  upload=36.571s
+T12 | 300 MB | sequential | rep 7/20
+      throughput=7.84 MB/s  upload=36.697s
+T12 | 300 MB | sequential | rep 8/20
+      throughput=6.41 MB/s  upload=45.224s
+T12 | 300 MB | sequential | rep 9/20
+      throughput=5.03 MB/s  upload=58.031s
+T12 | 300 MB | sequential | rep 10/20
+      throughput=4.73 MB/s  upload=61.823s
+T12 | 300 MB | sequential | rep 11/20
+      throughput=5.16 MB/s  upload=56.531s
+T12 | 300 MB | sequential | rep 12/20
+      throughput=7.79 MB/s  upload=36.925s
+T12 | 300 MB | sequential | rep 13/20
+      throughput=7.83 MB/s  upload=36.755s
+T12 | 300 MB | sequential | rep 14/20
+      throughput=7.2 MB/s  upload=40.084s
+T12 | 300 MB | sequential | rep 15/20
+      throughput=7.8 MB/s  upload=36.891s
+T12 | 300 MB | sequential | rep 16/20
+      throughput=7.82 MB/s  upload=36.786s
+T12 | 300 MB | sequential | rep 17/20
+      throughput=7.8 MB/s  upload=36.905s
+T12 | 300 MB | sequential | rep 18/20
+      throughput=7.86 MB/s  upload=36.615s
+T12 | 300 MB | sequential | rep 19/20
+      throughput=7.9 MB/s  upload=36.386s
+T12 | 300 MB | sequential | rep 20/20
+      throughput=7.8 MB/s  upload=36.874s
+T12 | 300 MB | parallel | rep 1/20
+      throughput=10.92 MB/s  upload=25.921s
+T12 | 300 MB | parallel | rep 2/20
+      throughput=6.59 MB/s  upload=43.935s
+T12 | 300 MB | parallel | rep 3/20
+      throughput=9.04 MB/s  upload=31.626s
+T12 | 300 MB | parallel | rep 4/20
+      throughput=6.73 MB/s  upload=42.984s
+T12 | 300 MB | parallel | rep 5/20
+      throughput=11.19 MB/s  upload=25.227s
+T12 | 300 MB | parallel | rep 6/20
+      throughput=11.06 MB/s  upload=25.563s
+T12 | 300 MB | parallel | rep 7/20
+      throughput=10.92 MB/s  upload=25.92s
+T12 | 300 MB | parallel | rep 8/20
+      throughput=11.6 MB/s  upload=24.281s
+T12 | 300 MB | parallel | rep 9/20
+      throughput=11.23 MB/s  upload=25.118s
+T12 | 300 MB | parallel | rep 10/20
+      throughput=11.7 MB/s  upload=24.059s
+T12 | 300 MB | parallel | rep 11/20
+      throughput=11.33 MB/s  upload=24.919s
+T12 | 300 MB | parallel | rep 12/20
+      throughput=11.35 MB/s  upload=24.858s
+T12 | 300 MB | parallel | rep 13/20
+      throughput=11.12 MB/s  upload=25.401s
+T12 | 300 MB | parallel | rep 14/20
+      throughput=10.98 MB/s  upload=25.753s
+T12 | 300 MB | parallel | rep 15/20
+      throughput=11.58 MB/s  upload=24.35s
+T12 | 300 MB | parallel | rep 16/20
+      throughput=10.95 MB/s  upload=25.836s
+T12 | 300 MB | parallel | rep 17/20
+      throughput=11.59 MB/s  upload=24.325s
+T12 | 300 MB | parallel | rep 18/20
+      throughput=11.06 MB/s  upload=25.564s
+T12 | 300 MB | parallel | rep 19/20
+      throughput=6.26 MB/s  upload=46.333s
+T12 | 300 MB | parallel | rep 20/20
+      throughput=8.93 MB/s  upload=32.035s
+T12 | 400 MB | sequential | rep 1/20
+      throughput=7.85 MB/s  upload=48.656s
+T12 | 400 MB | sequential | rep 2/20
+      throughput=7.8 MB/s  upload=49.001s
+T12 | 400 MB | sequential | rep 3/20
+      throughput=7.83 MB/s  upload=48.799s
+T12 | 400 MB | sequential | rep 4/20
+      throughput=7.22 MB/s  upload=53.105s
+T12 | 400 MB | sequential | rep 5/20
+      throughput=7.84 MB/s  upload=48.731s
+T12 | 400 MB | sequential | rep 6/20
+      throughput=7.81 MB/s  upload=48.923s
+T12 | 400 MB | sequential | rep 7/20
+      throughput=7.83 MB/s  upload=48.827s
+T12 | 400 MB | sequential | rep 8/20
+      throughput=7.81 MB/s  upload=48.915s
+T12 | 400 MB | sequential | rep 9/20
+      throughput=5.77 MB/s  upload=67.075s
+T12 | 400 MB | sequential | rep 10/20
+      throughput=6.31 MB/s  upload=61.149s
+T12 | 400 MB | sequential | rep 11/20
+      throughput=7.85 MB/s  upload=48.669s
+T12 | 400 MB | sequential | rep 12/20
+      throughput=7.87 MB/s  upload=48.547s
+T12 | 400 MB | sequential | rep 13/20
+      throughput=7.74 MB/s  upload=49.332s
+T12 | 400 MB | sequential | rep 14/20
+      throughput=7.85 MB/s  upload=48.686s
+T12 | 400 MB | sequential | rep 15/20
+      throughput=7.84 MB/s  upload=48.734s
+T12 | 400 MB | sequential | rep 16/20
+      throughput=7.87 MB/s  upload=48.497s
+T12 | 400 MB | sequential | rep 17/20
+      throughput=7.85 MB/s  upload=48.671s
+T12 | 400 MB | sequential | rep 18/20
+      throughput=7.81 MB/s  upload=48.938s
+T12 | 400 MB | sequential | rep 19/20
+      throughput=5.69 MB/s  upload=67.997s
+T12 | 400 MB | sequential | rep 20/20
+      throughput=5.23 MB/s  upload=74.219s
+T12 | 400 MB | parallel | rep 1/20
+      throughput=7.07 MB/s  upload=54.285s
+T12 | 400 MB | parallel | rep 2/20
+      throughput=11.71 MB/s  upload=31.847s
+T12 | 400 MB | parallel | rep 3/20
+      throughput=9.46 MB/s  upload=39.992s
+T12 | 400 MB | parallel | rep 4/20
+      throughput=11.45 MB/s  upload=32.668s
+T12 | 400 MB | parallel | rep 5/20
+      throughput=11.78 MB/s  upload=31.663s
+T12 | 400 MB | parallel | rep 6/20
+      throughput=11.61 MB/s  upload=32.152s
+T12 | 400 MB | parallel | rep 7/20
+      throughput=11.53 MB/s  upload=32.377s
+T12 | 400 MB | parallel | rep 8/20
+      throughput=11.67 MB/s  upload=31.982s
+T12 | 400 MB | parallel | rep 9/20
+      throughput=6.7 MB/s  upload=57.411s
+T12 | 400 MB | parallel | rep 10/20
+      throughput=7.99 MB/s  upload=47.787s
+T12 | 400 MB | parallel | rep 11/20
+      throughput=11.62 MB/s  upload=32.116s
+T12 | 400 MB | parallel | rep 12/20
+      throughput=11.45 MB/s  upload=32.648s
+T12 | 400 MB | parallel | rep 13/20
+      throughput=11.73 MB/s  upload=31.81s
+T12 | 400 MB | parallel | rep 14/20
+      throughput=11.46 MB/s  upload=32.621s
+T12 | 400 MB | parallel | rep 15/20
+      throughput=11.56 MB/s  upload=32.293s
+T12 | 400 MB | parallel | rep 16/20
+      throughput=11.84 MB/s  upload=31.452s
+T12 | 400 MB | parallel | rep 17/20
+      throughput=11.34 MB/s  upload=32.957s
+T12 | 400 MB | parallel | rep 18/20
+      throughput=11.76 MB/s  upload=31.721s
+T12 | 400 MB | parallel | rep 19/20
+      throughput=8.19 MB/s  upload=46.569s
+T12 | 400 MB | parallel | rep 20/20
+      throughput=8.57 MB/s  upload=44.388s
+T12 | 500 MB | sequential | rep 1/20
+      throughput=7.88 MB/s  upload=60.604s
+T12 | 500 MB | sequential | rep 2/20
+      throughput=7.84 MB/s  upload=60.885s
+T12 | 500 MB | sequential | rep 3/20
+      throughput=7.8 MB/s  upload=61.195s
+T12 | 500 MB | sequential | rep 4/20
+      throughput=7.85 MB/s  upload=60.809s
+T12 | 500 MB | sequential | rep 5/20
+      throughput=7.85 MB/s  upload=60.844s
+T12 | 500 MB | sequential | rep 6/20
+      throughput=7.87 MB/s  upload=60.698s
+T12 | 500 MB | sequential | rep 7/20
+      throughput=5.09 MB/s  upload=95.327s
+T12 | 500 MB | sequential | rep 8/20
+      throughput=7.31 MB/s  upload=65.557s
+T12 | 500 MB | sequential | rep 9/20
+      throughput=7.79 MB/s  upload=61.292s
+T12 | 500 MB | sequential | rep 10/20
+      throughput=7.87 MB/s  upload=60.707s
+T12 | 500 MB | sequential | rep 11/20
+      throughput=7.85 MB/s  upload=60.873s
+T12 | 500 MB | sequential | rep 12/20
+      throughput=7.86 MB/s  upload=60.729s
+T12 | 500 MB | sequential | rep 13/20
+      throughput=7.8 MB/s  upload=61.235s
+T12 | 500 MB | sequential | rep 14/20
+      throughput=7.83 MB/s  upload=61.034s
+T12 | 500 MB | sequential | rep 15/20
+      throughput=5.92 MB/s  upload=81.555s
+T12 | 500 MB | sequential | rep 16/20
+      throughput=5.86 MB/s  upload=82.363s
+T12 | 500 MB | sequential | rep 17/20
+      throughput=7.8 MB/s  upload=61.267s
+T12 | 500 MB | sequential | rep 18/20
+      throughput=7.85 MB/s  upload=60.829s
+T12 | 500 MB | sequential | rep 19/20
+      throughput=7.84 MB/s  upload=60.94s
+T12 | 500 MB | sequential | rep 20/20
+      throughput=7.82 MB/s  upload=61.076s
+T12 | 500 MB | parallel | rep 1/20
+      throughput=10.99 MB/s  upload=42.629s
+T12 | 500 MB | parallel | rep 2/20
+      throughput=10.87 MB/s  upload=43.135s
+T12 | 500 MB | parallel | rep 3/20
+      throughput=8.38 MB/s  upload=56.753s
+T12 | 500 MB | parallel | rep 4/20
+      throughput=7.28 MB/s  upload=65.868s
+T12 | 500 MB | parallel | rep 5/20
+      throughput=10.97 MB/s  upload=42.708s
+T12 | 500 MB | parallel | rep 6/20
+      throughput=10.99 MB/s  upload=42.625s
+T12 | 500 MB | parallel | rep 7/20
+      throughput=11.01 MB/s  upload=42.513s
+T12 | 500 MB | parallel | rep 8/20
+      throughput=11.07 MB/s  upload=42.288s
+T12 | 500 MB | parallel | rep 9/20
+      throughput=11.0 MB/s  upload=42.578s
+T12 | 500 MB | parallel | rep 10/20
+      throughput=10.88 MB/s  upload=43.112s
+T12 | 500 MB | parallel | rep 11/20
+      throughput=10.91 MB/s  upload=42.954s
+T12 | 500 MB | parallel | rep 12/20
+      throughput=7.76 MB/s  upload=61.539s
+T12 | 500 MB | parallel | rep 13/20
+      throughput=9.57 MB/s  upload=49.376s
+T12 | 500 MB | parallel | rep 14/20
+      throughput=11.03 MB/s  upload=42.477s
+T12 | 500 MB | parallel | rep 15/20
+      throughput=11.24 MB/s  upload=41.642s
+T12 | 500 MB | parallel | rep 16/20
+      throughput=10.92 MB/s  upload=42.913s
+T12 | 500 MB | parallel | rep 17/20
+      throughput=11.01 MB/s  upload=42.537s
+T12 | 500 MB | parallel | rep 18/20
+      throughput=11.28 MB/s  upload=41.463s
+T12 | 500 MB | parallel | rep 19/20
+      throughput=10.86 MB/s  upload=43.18s
+T12 | 500 MB | parallel | rep 20/20
+      throughput=11.02 MB/s  upload=42.497s
+T12 | 600 MB | sequential | rep 1/20
+      throughput=6.6 MB/s  upload=87.782s
+T12 | 600 MB | sequential | rep 2/20
+      throughput=6.14 MB/s  upload=94.62s
+T12 | 600 MB | sequential | rep 3/20
+      throughput=7.89 MB/s  upload=72.96s
+T12 | 600 MB | sequential | rep 4/20
+      throughput=7.89 MB/s  upload=72.919s
+T12 | 600 MB | sequential | rep 5/20
+      throughput=7.9 MB/s  upload=72.789s
+T12 | 600 MB | sequential | rep 6/20
+      throughput=7.86 MB/s  upload=73.265s
+T12 | 600 MB | sequential | rep 7/20
+      throughput=7.87 MB/s  upload=73.13s
+T12 | 600 MB | sequential | rep 8/20
+      throughput=5.63 MB/s  upload=103.513s
+T12 | 600 MB | sequential | rep 9/20
+      throughput=7.38 MB/s  upload=78.179s
+T12 | 600 MB | sequential | rep 10/20
+      throughput=7.85 MB/s  upload=73.316s
+T12 | 600 MB | sequential | rep 11/20
+      throughput=7.87 MB/s  upload=73.092s
+T12 | 600 MB | sequential | rep 12/20
+      throughput=7.8 MB/s  upload=73.79s
+T12 | 600 MB | sequential | rep 13/20
+      throughput=7.87 MB/s  upload=73.149s
+T12 | 600 MB | sequential | rep 14/20
+      throughput=7.91 MB/s  upload=72.762s
+T12 | 600 MB | sequential | rep 15/20
+      throughput=5.54 MB/s  upload=105.248s
+T12 | 600 MB | sequential | rep 16/20
+      throughput=7.34 MB/s  upload=78.597s
+T12 | 600 MB | sequential | rep 17/20
+      throughput=7.86 MB/s  upload=73.212s
+T12 | 600 MB | sequential | rep 18/20
+      throughput=7.89 MB/s  upload=72.897s
+T12 | 600 MB | sequential | rep 19/20
+      throughput=7.84 MB/s  upload=73.402s
+T12 | 600 MB | sequential | rep 20/20
+      throughput=7.88 MB/s  upload=73.001s
+T12 | 600 MB | parallel | rep 1/20
+      throughput=9.31 MB/s  upload=61.347s
+T12 | 600 MB | parallel | rep 2/20
+      throughput=8.62 MB/s  upload=66.45s
+T12 | 600 MB | parallel | rep 3/20
+      throughput=11.2 MB/s  upload=50.489s
+T12 | 600 MB | parallel | rep 4/20
+      throughput=11.12 MB/s  upload=50.865s
+T12 | 600 MB | parallel | rep 5/20
+      throughput=11.09 MB/s  upload=50.988s
+T12 | 600 MB | parallel | rep 6/20
+      throughput=11.05 MB/s  upload=51.192s
+T12 | 600 MB | parallel | rep 7/20
+      throughput=11.11 MB/s  upload=50.911s
+T12 | 600 MB | parallel | rep 8/20
+      throughput=6.52 MB/s  upload=88.94s
+T12 | 600 MB | parallel | rep 9/20
+      throughput=9.96 MB/s  upload=57.1s
+T12 | 600 MB | parallel | rep 10/20
+      throughput=11.0 MB/s  upload=51.413s
+T12 | 600 MB | parallel | rep 11/20
+      throughput=9.71 MB/s  upload=58.662s
+T12 | 600 MB | parallel | rep 12/20
+      throughput=10.9 MB/s  upload=51.949s
+T12 | 600 MB | parallel | rep 13/20
+      throughput=10.97 MB/s  upload=51.548s
+T12 | 600 MB | parallel | rep 14/20
+      throughput=8.54 MB/s  upload=67.176s
+T12 | 600 MB | parallel | rep 15/20
+      throughput=6.74 MB/s  upload=85.895s
+T12 | 600 MB | parallel | rep 16/20
+      throughput=11.03 MB/s  upload=51.29s
+T12 | 600 MB | parallel | rep 17/20
+      throughput=11.03 MB/s  upload=51.26s
+T12 | 600 MB | parallel | rep 18/20
+      throughput=11.26 MB/s  upload=50.155s
+T12 | 600 MB | parallel | rep 19/20
+      throughput=11.11 MB/s  upload=50.869s
+T12 | 600 MB | parallel | rep 20/20
+      throughput=9.33 MB/s  upload=61.188s
+T12 | 700 MB | sequential | rep 1/20
+      throughput=4.67 MB/s  upload=145.981s
+T12 | 700 MB | sequential | rep 2/20
+      throughput=7.08 MB/s  upload=94.902s
+T12 | 700 MB | sequential | rep 3/20
+      throughput=7.85 MB/s  upload=85.229s
+T12 | 700 MB | sequential | rep 4/20
+      throughput=7.84 MB/s  upload=85.267s
+T12 | 700 MB | sequential | rep 5/20
+      throughput=7.2 MB/s  upload=93.247s
+T12 | 700 MB | sequential | rep 6/20
+      throughput=4.61 MB/s  upload=147.793s
+T12 | 700 MB | sequential | rep 7/20
+      throughput=7.87 MB/s  upload=84.942s
+T12 | 700 MB | sequential | rep 8/20
+      throughput=7.86 MB/s  upload=85.051s
+T12 | 700 MB | sequential | rep 9/20
+      throughput=7.81 MB/s  upload=85.631s
+T12 | 700 MB | sequential | rep 10/20
+      throughput=7.8 MB/s  upload=85.752s
+T12 | 700 MB | sequential | rep 11/20
+      throughput=6.84 MB/s  upload=98.353s
+T12 | 700 MB | sequential | rep 12/20
+      throughput=5.06 MB/s  upload=134.227s
+T12 | 700 MB | sequential | rep 13/20
+      throughput=7.84 MB/s  upload=85.236s
+T12 | 700 MB | sequential | rep 14/20
+      throughput=7.81 MB/s  upload=85.608s
+T12 | 700 MB | sequential | rep 15/20
+      throughput=7.87 MB/s  upload=84.983s
+T12 | 700 MB | sequential | rep 16/20
+      throughput=7.82 MB/s  upload=85.47s
+T12 | 700 MB | sequential | rep 17/20
+      throughput=5.76 MB/s  upload=117.588s
+T12 | 700 MB | sequential | rep 18/20
+      throughput=7.23 MB/s  upload=92.857s
+T12 | 700 MB | sequential | rep 19/20
+      throughput=7.84 MB/s  upload=85.348s
+T12 | 700 MB | sequential | rep 20/20
+      throughput=7.87 MB/s  upload=84.95s
+T12 | 700 MB | parallel | rep 1/20
+      throughput=10.97 MB/s  upload=59.832s
+T12 | 700 MB | parallel | rep 2/20
+      throughput=11.05 MB/s  upload=59.354s
+T12 | 700 MB | parallel | rep 3/20
+      throughput=8.04 MB/s  upload=83.085s
+T12 | 700 MB | parallel | rep 4/20
+      throughput=8.31 MB/s  upload=80.197s
+T12 | 700 MB | parallel | rep 5/20
+      throughput=10.96 MB/s  upload=59.842s
+T12 | 700 MB | parallel | rep 6/20
+      throughput=11.05 MB/s  upload=59.343s
+T12 | 700 MB | parallel | rep 7/20
+      throughput=9.68 MB/s  upload=68.347s
+T12 | 700 MB | parallel | rep 8/20
+      throughput=8.03 MB/s  upload=83.209s
+T12 | 700 MB | parallel | rep 9/20
+      throughput=11.0 MB/s  upload=59.661s
+T12 | 700 MB | parallel | rep 10/20
+      throughput=11.0 MB/s  upload=59.653s
+T12 | 700 MB | parallel | rep 11/20
+      throughput=7.43 MB/s  upload=90.185s
+T12 | 700 MB | parallel | rep 12/20
+      throughput=7.68 MB/s  upload=87.172s
+T12 | 700 MB | parallel | rep 13/20
+      throughput=9.76 MB/s  upload=67.749s
+T12 | 700 MB | parallel | rep 14/20
+      throughput=8.84 MB/s  upload=75.229s
+T12 | 700 MB | parallel | rep 15/20
+      throughput=7.77 MB/s  upload=86.062s
+T12 | 700 MB | parallel | rep 16/20
+      throughput=7.28 MB/s  upload=92.11s
+T12 | 700 MB | parallel | rep 17/20
+      throughput=9.9 MB/s  upload=66.728s
+T12 | 700 MB | parallel | rep 18/20
+      throughput=7.12 MB/s  upload=94.396s
+T12 | 700 MB | parallel | rep 19/20
+      throughput=8.41 MB/s  upload=79.299s
+T12 | 700 MB | parallel | rep 20/20
+      throughput=7.96 MB/s  upload=83.946s
+T12 | 800 MB | sequential | rep 1/20
+      throughput=7.89 MB/s  upload=96.799s
+T12 | 800 MB | sequential | rep 2/20
+      throughput=7.88 MB/s  upload=96.993s
+T12 | 800 MB | sequential | rep 3/20
+      throughput=7.86 MB/s  upload=97.246s
+T12 | 800 MB | sequential | rep 4/20
+      throughput=5.11 MB/s  upload=152.092s
+T12 | 800 MB | sequential | rep 5/20
+      throughput=7.88 MB/s  upload=96.991s
+T12 | 800 MB | sequential | rep 6/20
+      throughput=7.89 MB/s  upload=96.914s
+T12 | 800 MB | sequential | rep 7/20
+      throughput=7.85 MB/s  upload=97.299s
+T12 | 800 MB | sequential | rep 8/20
+      throughput=6.88 MB/s  upload=111.678s
+T12 | 800 MB | sequential | rep 9/20
+      throughput=4.96 MB/s  upload=156.822s
+T12 | 800 MB | sequential | rep 10/20
+      throughput=7.87 MB/s  upload=97.042s
+T12 | 800 MB | sequential | rep 11/20
+      throughput=7.91 MB/s  upload=96.635s
+T12 | 800 MB | sequential | rep 12/20
+      throughput=7.89 MB/s  upload=96.895s
+T12 | 800 MB | sequential | rep 13/20
+      throughput=6.71 MB/s  upload=114.69s
+T12 | 800 MB | sequential | rep 14/20
+      throughput=5.83 MB/s  upload=132.766s
+T12 | 800 MB | sequential | rep 15/20
+      throughput=7.91 MB/s  upload=96.565s
+T12 | 800 MB | sequential | rep 16/20
+      throughput=7.86 MB/s  upload=97.21s
+T12 | 800 MB | sequential | rep 17/20
+      throughput=7.82 MB/s  upload=97.776s
+T12 | 800 MB | sequential | rep 18/20
+      throughput=7.82 MB/s  upload=97.7s
+T12 | 800 MB | sequential | rep 19/20
+      throughput=7.18 MB/s  upload=106.808s
+T12 | 800 MB | sequential | rep 20/20
+      throughput=7.24 MB/s  upload=105.893s
+T12 | 800 MB | parallel | rep 1/20
+      throughput=10.98 MB/s  upload=68.325s
+T12 | 800 MB | parallel | rep 2/20
+      throughput=11.09 MB/s  upload=67.577s
+T12 | 800 MB | parallel | rep 3/20
+      throughput=11.3 MB/s  upload=66.263s
+T12 | 800 MB | parallel | rep 4/20
+      throughput=9.68 MB/s  upload=78.132s
+T12 | 800 MB | parallel | rep 5/20
+      throughput=10.35 MB/s  upload=72.745s
+T12 | 800 MB | parallel | rep 6/20
+      throughput=11.16 MB/s  upload=67.1s
+T12 | 800 MB | parallel | rep 7/20
+      throughput=11.21 MB/s  upload=66.802s
+T12 | 800 MB | parallel | rep 8/20
+      throughput=8.74 MB/s  upload=86.868s
+T12 | 800 MB | parallel | rep 9/20
+      throughput=8.56 MB/s  upload=88.867s
+T12 | 800 MB | parallel | rep 10/20
+      throughput=11.12 MB/s  upload=67.425s
+T12 | 800 MB | parallel | rep 11/20
+      throughput=11.13 MB/s  upload=67.305s
+T12 | 800 MB | parallel | rep 12/20
+      throughput=8.57 MB/s  upload=88.761s
+T12 | 800 MB | parallel | rep 13/20
+      throughput=9.12 MB/s  upload=83.147s
+T12 | 800 MB | parallel | rep 14/20
+      throughput=11.1 MB/s  upload=67.52s
+T12 | 800 MB | parallel | rep 15/20
+      throughput=11.12 MB/s  upload=67.426s
+T12 | 800 MB | parallel | rep 16/20
+      throughput=7.76 MB/s  upload=98.536s
+T12 | 800 MB | parallel | rep 17/20
+      throughput=9.61 MB/s  upload=78.668s
+T12 | 800 MB | parallel | rep 18/20
+      throughput=11.07 MB/s  upload=67.705s
+T12 | 800 MB | parallel | rep 19/20
+      throughput=11.18 MB/s  upload=66.971s
+T12 | 800 MB | parallel | rep 20/20
+      throughput=11.14 MB/s  upload=67.224s
+T12 | 900 MB | sequential | rep 1/20
+      throughput=6.83 MB/s  upload=127.064s
+T12 | 900 MB | sequential | rep 2/20
+      throughput=7.94 MB/s  upload=108.772s
+T12 | 900 MB | sequential | rep 3/20
+      throughput=7.89 MB/s  upload=109.374s
+T12 | 900 MB | sequential | rep 4/20
+      throughput=7.9 MB/s  upload=109.202s
+T12 | 900 MB | sequential | rep 5/20
+      throughput=6.49 MB/s  upload=133.921s
+T12 | 900 MB | sequential | rep 6/20
+      throughput=7.92 MB/s  upload=108.938s
+T12 | 900 MB | sequential | rep 7/20
+      throughput=7.92 MB/s  upload=108.959s
+T12 | 900 MB | sequential | rep 8/20
+      throughput=7.93 MB/s  upload=108.786s
+T12 | 900 MB | sequential | rep 9/20
+      throughput=6.97 MB/s  upload=124.54s
+T12 | 900 MB | sequential | rep 10/20
+      throughput=6.88 MB/s  upload=126.23s
+T12 | 900 MB | sequential | rep 11/20
+      throughput=7.91 MB/s  upload=109.112s
+T12 | 900 MB | sequential | rep 12/20
+      throughput=7.92 MB/s  upload=109.035s
+T12 | 900 MB | sequential | rep 13/20
+      throughput=7.89 MB/s  upload=109.448s
+T12 | 900 MB | sequential | rep 14/20
+      throughput=6.32 MB/s  upload=137.799s
+T12 | 900 MB | sequential | rep 15/20
+      throughput=7.93 MB/s  upload=108.876s
+T12 | 900 MB | sequential | rep 16/20
+      throughput=7.91 MB/s  upload=109.158s
+T12 | 900 MB | sequential | rep 17/20
+      throughput=7.87 MB/s  upload=109.623s
+T12 | 900 MB | sequential | rep 18/20
+      throughput=7.9 MB/s  upload=109.296s
+T12 | 900 MB | sequential | rep 19/20
+      throughput=7.6 MB/s  upload=113.811s
+T12 | 900 MB | sequential | rep 20/20
+      throughput=7.63 MB/s  upload=113.32s
+T12 | 900 MB | parallel | rep 1/20
+      throughput=11.12 MB/s  upload=76.261s
+T12 | 900 MB | parallel | rep 2/20
+      throughput=11.21 MB/s  upload=75.647s
+T12 | 900 MB | parallel | rep 3/20
+      throughput=10.53 MB/s  upload=80.754s
+T12 | 900 MB | parallel | rep 4/20
+      throughput=10.37 MB/s  upload=82.13s
+T12 | 900 MB | parallel | rep 5/20
+      throughput=11.19 MB/s  upload=75.767s
+T12 | 900 MB | parallel | rep 6/20
+      throughput=11.38 MB/s  upload=74.449s
+T12 | 900 MB | parallel | rep 7/20
+      throughput=9.29 MB/s  upload=92.21s
+T12 | 900 MB | parallel | rep 8/20
+      throughput=11.17 MB/s  upload=75.94s
+T12 | 900 MB | parallel | rep 9/20
+      throughput=11.2 MB/s  upload=75.72s
+T12 | 900 MB | parallel | rep 10/20
+      throughput=11.16 MB/s  upload=76.008s
+T12 | 900 MB | parallel | rep 11/20
+      throughput=9.74 MB/s  upload=87.775s
+T12 | 900 MB | parallel | rep 12/20
+      throughput=11.05 MB/s  upload=76.713s
+T12 | 900 MB | parallel | rep 13/20
+      throughput=11.18 MB/s  upload=75.8s
+T12 | 900 MB | parallel | rep 14/20
+      throughput=11.07 MB/s  upload=76.67s
+T12 | 900 MB | parallel | rep 15/20
+      throughput=9.76 MB/s  upload=87.565s
+T12 | 900 MB | parallel | rep 16/20
+      throughput=11.2 MB/s  upload=75.733s
+T12 | 900 MB | parallel | rep 17/20
+      throughput=11.23 MB/s  upload=75.449s
+T12 | 900 MB | parallel | rep 18/20
+      throughput=11.18 MB/s  upload=75.82s
+T12 | 900 MB | parallel | rep 19/20
+      throughput=8.83 MB/s  upload=97.262s
+T12 | 900 MB | parallel | rep 20/20
+      throughput=11.16 MB/s  upload=76.021s
+T12 | 1000 MB | sequential | rep 1/20
+      throughput=7.86 MB/s  upload=121.523s
+T12 | 1000 MB | sequential | rep 2/20
+      throughput=7.3 MB/s  upload=131.249s
+T12 | 1000 MB | sequential | rep 3/20
+      throughput=7.48 MB/s  upload=128.057s
+T12 | 1000 MB | sequential | rep 4/20
+      throughput=7.9 MB/s  upload=120.928s
+T12 | 1000 MB | sequential | rep 5/20
+      throughput=7.87 MB/s  upload=121.304s
+T12 | 1000 MB | sequential | rep 6/20
+      throughput=6.94 MB/s  upload=138.406s
+T12 | 1000 MB | sequential | rep 7/20
+      throughput=7.91 MB/s  upload=120.661s
+T12 | 1000 MB | sequential | rep 8/20
+      throughput=7.93 MB/s  upload=120.328s
+T12 | 1000 MB | sequential | rep 9/20
+      throughput=7.9 MB/s  upload=120.809s
+T12 | 1000 MB | sequential | rep 10/20
+      throughput=7.8 MB/s  upload=122.461s
+T12 | 1000 MB | sequential | rep 11/20
+      throughput=7.87 MB/s  upload=121.397s
+T12 | 1000 MB | sequential | rep 12/20
+      throughput=7.87 MB/s  upload=121.319s
+T12 | 1000 MB | sequential | rep 13/20
+      throughput=7.86 MB/s  upload=121.538s
+T12 | 1000 MB | sequential | rep 14/20
+      throughput=7.37 MB/s  upload=129.973s
+T12 | 1000 MB | sequential | rep 15/20
+      throughput=7.44 MB/s  upload=128.727s
+T12 | 1000 MB | sequential | rep 16/20
+      throughput=7.89 MB/s  upload=121.023s
+T12 | 1000 MB | sequential | rep 17/20
+      throughput=7.9 MB/s  upload=120.83s
+T12 | 1000 MB | sequential | rep 18/20
+      throughput=7.88 MB/s  upload=121.293s
+T12 | 1000 MB | sequential | rep 19/20
+      throughput=7.9 MB/s  upload=120.858s
+T12 | 1000 MB | sequential | rep 20/20
+      throughput=6.71 MB/s  upload=143.393s
+T12 | 1000 MB | parallel | rep 1/20
+      throughput=11.1 MB/s  upload=84.299s
+T12 | 1000 MB | parallel | rep 2/20
+      throughput=11.02 MB/s  upload=85.022s
+T12 | 1000 MB | parallel | rep 3/20
+      throughput=9.25 MB/s  upload=102.407s
+T12 | 1000 MB | parallel | rep 4/20
+      throughput=8.49 MB/s  upload=112.15s
+T12 | 1000 MB | parallel | rep 5/20
+      throughput=11.17 MB/s  upload=83.848s
+T12 | 1000 MB | parallel | rep 6/20
+      throughput=11.15 MB/s  upload=83.952s
+T12 | 1000 MB | parallel | rep 7/20
+      throughput=9.3 MB/s  upload=101.84s
+T12 | 1000 MB | parallel | rep 8/20
+      throughput=10.25 MB/s  upload=91.845s
+T12 | 1000 MB | parallel | rep 9/20
+      throughput=11.29 MB/s  upload=82.859s
+T12 | 1000 MB | parallel | rep 10/20
+      throughput=10.43 MB/s  upload=90.214s
+T12 | 1000 MB | parallel | rep 11/20
+      throughput=7.24 MB/s  upload=132.42s
+T12 | 1000 MB | parallel | rep 12/20
+      throughput=11.05 MB/s  upload=84.746s
+T12 | 1000 MB | parallel | rep 13/20
+      throughput=11.24 MB/s  upload=83.288s
+T12 | 1000 MB | parallel | rep 14/20
+      throughput=10.37 MB/s  upload=90.724s
+T12 | 1000 MB | parallel | rep 15/20
+      throughput=9.68 MB/s  upload=97.624s
+T12 | 1000 MB | parallel | rep 16/20
+      throughput=11.02 MB/s  upload=85.046s
+T12 | 1000 MB | parallel | rep 17/20
+      throughput=11.04 MB/s  upload=84.916s
+T12 | 1000 MB | parallel | rep 18/20
+      throughput=8.46 MB/s  upload=112.409s
+T12 | 1000 MB | parallel | rep 19/20
+      throughput=7.86 MB/s  upload=121.548s
+T12 | 1000 MB | parallel | rep 20/20
+      throughput=11.06 MB/s  upload=84.669s
+  Saved → /home/nkimr25/nss-ec/tests/T12_parallel/../../results/T12_parallel/run_01.json
+
+T01 complete — 400 measurements saved.
+=== Running T13_tcp_rto ===
+  Warmup OK  GCP-APAC
+  Warmup OK  AWS-Japan
+  Warmup OK  Azure-US
+
+======================================================================
+PHASE 1: QUIC RTT Sweep — Flat Throughput Expected (No RTO Cliff)
+======================================================================
+  [1/390] QUIC | RTT=2ms | 100MB | rep 1
+         11.59 MB/s  stall=564.9ms  ✓
+  [2/390] QUIC | RTT=2ms | 100MB | rep 2
+         12.07 MB/s  stall=540.8ms  ✓
+  [3/390] QUIC | RTT=2ms | 100MB | rep 3
+         11.84 MB/s  stall=541.2ms  ✓
+  [4/390] QUIC | RTT=2ms | 100MB | rep 4
+         11.81 MB/s  stall=534.4ms  ✓
+  [5/390] QUIC | RTT=2ms | 100MB | rep 5
+         12.41 MB/s  stall=549.4ms  ✓
+  [6/390] QUIC | RTT=2ms | 100MB | rep 6
+         11.67 MB/s  stall=534.0ms  ✓
+  [7/390] QUIC | RTT=2ms | 100MB | rep 7
+         11.98 MB/s  stall=519.1ms  ✓
+  [8/390] QUIC | RTT=2ms | 100MB | rep 8
+         11.85 MB/s  stall=530.8ms  ✓
+  [9/390] QUIC | RTT=2ms | 100MB | rep 9
+         12.09 MB/s  stall=522.7ms  ✓
+  [10/390] QUIC | RTT=2ms | 100MB | rep 10
+         12.71 MB/s  stall=523.6ms  ✓
+  [11/390] QUIC | RTT=2ms | 300MB | rep 1
+         11.6 MB/s  stall=1544.1ms  ✓
+  [12/390] QUIC | RTT=2ms | 300MB | rep 2
+         8.56 MB/s  stall=1529.4ms  ✓
+  [13/390] QUIC | RTT=2ms | 300MB | rep 3
+         10.54 MB/s  stall=1543.1ms  ✓
+  [14/390] QUIC | RTT=2ms | 300MB | rep 4
+         8.25 MB/s  stall=1552.1ms  ✓
+  [15/390] QUIC | RTT=2ms | 300MB | rep 5
+         11.58 MB/s  stall=1540.6ms  ✓
+  [16/390] QUIC | RTT=2ms | 300MB | rep 6
+         12.16 MB/s  stall=1533.8ms  ✓
+  [17/390] QUIC | RTT=2ms | 300MB | rep 7
+         11.68 MB/s  stall=1537.7ms  ✓
+  [18/390] QUIC | RTT=2ms | 300MB | rep 8
+         11.8 MB/s  stall=1554.7ms  ✓
+  [19/390] QUIC | RTT=2ms | 300MB | rep 9
+         11.77 MB/s  stall=1513.0ms  ✓
+  [20/390] QUIC | RTT=2ms | 300MB | rep 10
+         11.96 MB/s  stall=1541.6ms  ✓
+  [21/390] QUIC | RTT=2ms | 500MB | rep 1
+         11.29 MB/s  stall=2817.9ms  ✓
+  [22/390] QUIC | RTT=2ms | 500MB | rep 2
+         11.82 MB/s  stall=2810.6ms  ✓
+  [23/390] QUIC | RTT=2ms | 500MB | rep 3
+         9.12 MB/s  stall=2833.7ms  ✓
+  [24/390] QUIC | RTT=2ms | 500MB | rep 4
+         9.35 MB/s  stall=2815.2ms  ✓
+  [25/390] QUIC | RTT=2ms | 500MB | rep 5
+         11.71 MB/s  stall=2809.7ms  ✓
+  [26/390] QUIC | RTT=2ms | 500MB | rep 6
+         11.91 MB/s  stall=2806.3ms  ✓
+  [27/390] QUIC | RTT=2ms | 500MB | rep 7
+         11.9 MB/s  stall=2851.0ms  ✓
+  [28/390] QUIC | RTT=2ms | 500MB | rep 8
+         11.87 MB/s  stall=2816.0ms  ✓
+  [29/390] QUIC | RTT=2ms | 500MB | rep 9
+         11.6 MB/s  stall=2791.1ms  ✓
+  [30/390] QUIC | RTT=2ms | 500MB | rep 10
+         11.68 MB/s  stall=2805.1ms  ✓
+  [31/390] QUIC | RTT=5ms | 100MB | rep 1
+         12.2 MB/s  stall=510.3ms  ✓
+  [32/390] QUIC | RTT=5ms | 100MB | rep 2
+         11.64 MB/s  stall=514.7ms  ✓
+  [33/390] QUIC | RTT=5ms | 100MB | rep 3
+         8.51 MB/s  stall=543.2ms  ✓
+  [34/390] QUIC | RTT=5ms | 100MB | rep 4
+         7.53 MB/s  stall=519.7ms  ✓
+  [35/390] QUIC | RTT=5ms | 100MB | rep 5
+         9.07 MB/s  stall=528.9ms  ✓
+  [36/390] QUIC | RTT=5ms | 100MB | rep 6
+         9.64 MB/s  stall=531.5ms  ✓
+  [37/390] QUIC | RTT=5ms | 100MB | rep 7
+         7.58 MB/s  stall=519.0ms  ✓
+  [38/390] QUIC | RTT=5ms | 100MB | rep 8
+         6.46 MB/s  stall=541.2ms  ✓
+  [39/390] QUIC | RTT=5ms | 100MB | rep 9
+         9.96 MB/s  stall=530.7ms  ✓
+  [40/390] QUIC | RTT=5ms | 100MB | rep 10
+         12.59 MB/s  stall=539.8ms  ✓
+  [41/390] QUIC | RTT=5ms | 300MB | rep 1
+         11.61 MB/s  stall=1533.2ms  ✓
+  [42/390] QUIC | RTT=5ms | 300MB | rep 2
+         11.68 MB/s  stall=1543.2ms  ✓
+  [43/390] QUIC | RTT=5ms | 300MB | rep 3
+         11.74 MB/s  stall=1545.0ms  ✓
+  [44/390] QUIC | RTT=5ms | 300MB | rep 4
+         11.62 MB/s  stall=1535.2ms  ✓
+  [45/390] QUIC | RTT=5ms | 300MB | rep 5
+         11.79 MB/s  stall=1543.1ms  ✓
+  [46/390] QUIC | RTT=5ms | 300MB | rep 6
+         11.7 MB/s  stall=1538.6ms  ✓
+  [47/390] QUIC | RTT=5ms | 300MB | rep 7
+         11.87 MB/s  stall=1533.9ms  ✓
+  [48/390] QUIC | RTT=5ms | 300MB | rep 8
+         11.73 MB/s  stall=1536.7ms  ✓
+  [49/390] QUIC | RTT=5ms | 300MB | rep 9
+         11.85 MB/s  stall=1526.3ms  ✓
+  [50/390] QUIC | RTT=5ms | 300MB | rep 10
+         11.7 MB/s  stall=1532.6ms  ✓
+  [51/390] QUIC | RTT=5ms | 500MB | rep 1
+         11.66 MB/s  stall=2805.0ms  ✓
+  [52/390] QUIC | RTT=5ms | 500MB | rep 2
+         11.93 MB/s  stall=2823.5ms  ✓
+  [53/390] QUIC | RTT=5ms | 500MB | rep 3
+         9.04 MB/s  stall=2791.8ms  ✓
+  [54/390] QUIC | RTT=5ms | 500MB | rep 4
+         12.03 MB/s  stall=2810.4ms  ✓
+  [55/390] QUIC | RTT=5ms | 500MB | rep 5
+         11.87 MB/s  stall=2816.2ms  ✓
+  [56/390] QUIC | RTT=5ms | 500MB | rep 6
+         11.8 MB/s  stall=2833.8ms  ✓
+  [57/390] QUIC | RTT=5ms | 500MB | rep 7
+         12.08 MB/s  stall=2801.3ms  ✓
+  [58/390] QUIC | RTT=5ms | 500MB | rep 8
+         11.96 MB/s  stall=2799.5ms  ✓
+  [59/390] QUIC | RTT=5ms | 500MB | rep 9
+         11.69 MB/s  stall=2870.7ms  ✓
+  [60/390] QUIC | RTT=5ms | 500MB | rep 10
+         12.07 MB/s  stall=2796.1ms  ✓
+  [61/390] QUIC | RTT=10ms | 100MB | rep 1
+         12.42 MB/s  stall=524.9ms  ✓
+  [62/390] QUIC | RTT=10ms | 100MB | rep 2
+         11.22 MB/s  stall=518.6ms  ✓
+  [63/390] QUIC | RTT=10ms | 100MB | rep 3
+         8.25 MB/s  stall=535.4ms  ✓
+  [64/390] QUIC | RTT=10ms | 100MB | rep 4
+         10.19 MB/s  stall=521.0ms  ✓
+  [65/390] QUIC | RTT=10ms | 100MB | rep 5
+         10.92 MB/s  stall=517.2ms  ✓
+  [66/390] QUIC | RTT=10ms | 100MB | rep 6
+         8.72 MB/s  stall=546.1ms  ✓
+  [67/390] QUIC | RTT=10ms | 100MB | rep 7
+         6.52 MB/s  stall=536.5ms  ✓
+  [68/390] QUIC | RTT=10ms | 100MB | rep 8
+         10.12 MB/s  stall=521.8ms  ✓
+  [69/390] QUIC | RTT=10ms | 100MB | rep 9
+         11.68 MB/s  stall=563.8ms  ✓
+  [70/390] QUIC | RTT=10ms | 100MB | rep 10
+         11.67 MB/s  stall=541.5ms  ✓
+  [71/390] QUIC | RTT=10ms | 300MB | rep 1
+         11.45 MB/s  stall=1538.7ms  ✓
+  [72/390] QUIC | RTT=10ms | 300MB | rep 2
+         11.62 MB/s  stall=1525.5ms  ✓
+  [73/390] QUIC | RTT=10ms | 300MB | rep 3
+         11.95 MB/s  stall=1534.2ms  ✓
+  [74/390] QUIC | RTT=10ms | 300MB | rep 4
+         11.98 MB/s  stall=1537.6ms  ✓
+  [75/390] QUIC | RTT=10ms | 300MB | rep 5
+         11.98 MB/s  stall=1507.2ms  ✓
+  [76/390] QUIC | RTT=10ms | 300MB | rep 6
+         11.98 MB/s  stall=1538.6ms  ✓
+  [77/390] QUIC | RTT=10ms | 300MB | rep 7
+         11.82 MB/s  stall=1547.6ms  ✓
+  [78/390] QUIC | RTT=10ms | 300MB | rep 8
+         11.72 MB/s  stall=1539.0ms  ✓
+  [79/390] QUIC | RTT=10ms | 300MB | rep 9
+         11.95 MB/s  stall=1530.7ms  ✓
+  [80/390] QUIC | RTT=10ms | 300MB | rep 10
+         11.67 MB/s  stall=1564.6ms  ✓
+  [81/390] QUIC | RTT=10ms | 500MB | rep 1
+         11.61 MB/s  stall=2827.2ms  ✓
+  [82/390] QUIC | RTT=10ms | 500MB | rep 2
+         9.57 MB/s  stall=2801.7ms  ✓
+  [83/390] QUIC | RTT=10ms | 500MB | rep 3
+         11.68 MB/s  stall=2797.9ms  ✓
+  [84/390] QUIC | RTT=10ms | 500MB | rep 4
+         12.08 MB/s  stall=2817.6ms  ✓
+  [85/390] QUIC | RTT=10ms | 500MB | rep 5
+         11.57 MB/s  stall=2792.6ms  ✓
+  [86/390] QUIC | RTT=10ms | 500MB | rep 6
+         10.68 MB/s  stall=2819.7ms  ✓
+  [87/390] QUIC | RTT=10ms | 500MB | rep 7
+         11.92 MB/s  stall=2818.7ms  ✓
+  [88/390] QUIC | RTT=10ms | 500MB | rep 8
+         11.94 MB/s  stall=2817.8ms  ✓
+  [89/390] QUIC | RTT=10ms | 500MB | rep 9
+         12.02 MB/s  stall=2795.7ms  ✓
+  [90/390] QUIC | RTT=10ms | 500MB | rep 10
+         9.33 MB/s  stall=2814.8ms  ✓
+  [91/390] QUIC | RTT=20ms | 100MB | rep 1
+         12.47 MB/s  stall=524.5ms  ✓
+  [92/390] QUIC | RTT=20ms | 100MB | rep 2
+         11.97 MB/s  stall=527.6ms  ✓
+  [93/390] QUIC | RTT=20ms | 100MB | rep 3
+         11.61 MB/s  stall=525.5ms  ✓
+  [94/390] QUIC | RTT=20ms | 100MB | rep 4
+         11.77 MB/s  stall=542.6ms  ✓
+  [95/390] QUIC | RTT=20ms | 100MB | rep 5
+         8.32 MB/s  stall=528.4ms  ✓
+  [96/390] QUIC | RTT=20ms | 100MB | rep 6
+         11.75 MB/s  stall=520.6ms  ✓
+  [97/390] QUIC | RTT=20ms | 100MB | rep 7
+         13.08 MB/s  stall=537.8ms  ✓
+  [98/390] QUIC | RTT=20ms | 100MB | rep 8
+         11.51 MB/s  stall=566.3ms  ✓
+  [99/390] QUIC | RTT=20ms | 100MB | rep 9
+         11.6 MB/s  stall=540.4ms  ✓
+  [100/390] QUIC | RTT=20ms | 100MB | rep 10
+         11.68 MB/s  stall=523.3ms  ✓
+  [101/390] QUIC | RTT=20ms | 300MB | rep 1
+         11.73 MB/s  stall=1537.5ms  ✓
+  [102/390] QUIC | RTT=20ms | 300MB | rep 2
+         11.52 MB/s  stall=1514.9ms  ✓
+  [103/390] QUIC | RTT=20ms | 300MB | rep 3
+         11.83 MB/s  stall=1540.0ms  ✓
+  [104/390] QUIC | RTT=20ms | 300MB | rep 4
+         11.58 MB/s  stall=1541.3ms  ✓
+  [105/390] QUIC | RTT=20ms | 300MB | rep 5
+         11.7 MB/s  stall=1532.5ms  ✓
+  [106/390] QUIC | RTT=20ms | 300MB | rep 6
+         12.05 MB/s  stall=1538.6ms  ✓
+  [107/390] QUIC | RTT=20ms | 300MB | rep 7
+         11.57 MB/s  stall=1543.0ms  ✓
+  [108/390] QUIC | RTT=20ms | 300MB | rep 8
+         11.71 MB/s  stall=1532.8ms  ✓
+  [109/390] QUIC | RTT=20ms | 300MB | rep 9
+         9.43 MB/s  stall=1537.9ms  ✓
+  [110/390] QUIC | RTT=20ms | 300MB | rep 10
+         9.07 MB/s  stall=1528.3ms  ✓
+  [111/390] QUIC | RTT=20ms | 500MB | rep 1
+         11.82 MB/s  stall=2816.6ms  ✓
+  [112/390] QUIC | RTT=20ms | 500MB | rep 2
+         11.99 MB/s  stall=2830.5ms  ✓
+  [113/390] QUIC | RTT=20ms | 500MB | rep 3
+         11.89 MB/s  stall=2815.5ms  ✓
+  [114/390] QUIC | RTT=20ms | 500MB | rep 4
+         11.68 MB/s  stall=2791.8ms  ✓
+  [115/390] QUIC | RTT=20ms | 500MB | rep 5
+         11.87 MB/s  stall=2817.3ms  ✓
+  [116/390] QUIC | RTT=20ms | 500MB | rep 6
+         11.85 MB/s  stall=2796.0ms  ✓
+  [117/390] QUIC | RTT=20ms | 500MB | rep 7
+         11.67 MB/s  stall=2803.8ms  ✓
+  [118/390] QUIC | RTT=20ms | 500MB | rep 8
+         7.14 MB/s  stall=2821.6ms  ✓
+  [119/390] QUIC | RTT=20ms | 500MB | rep 9
+         9.7 MB/s  stall=2799.7ms  ✓
+  [120/390] QUIC | RTT=20ms | 500MB | rep 10
+         11.81 MB/s  stall=2830.5ms  ✓
+  [121/390] QUIC | RTT=30ms | 100MB | rep 1
+         11.72 MB/s  stall=525.3ms  ✓
+  [122/390] QUIC | RTT=30ms | 100MB | rep 2
+         9.04 MB/s  stall=508.3ms  ✓
+  [123/390] QUIC | RTT=30ms | 100MB | rep 3
+         11.47 MB/s  stall=531.6ms  ✓
+  [124/390] QUIC | RTT=30ms | 100MB | rep 4
+         11.54 MB/s  stall=539.3ms  ✓
+  [125/390] QUIC | RTT=30ms | 100MB | rep 5
+         11.49 MB/s  stall=520.0ms  ✓
+  [126/390] QUIC | RTT=30ms | 100MB | rep 6
+         11.65 MB/s  stall=535.1ms  ✓
+  [127/390] QUIC | RTT=30ms | 100MB | rep 7
+         11.74 MB/s  stall=546.7ms  ✓
+  [128/390] QUIC | RTT=30ms | 100MB | rep 8
+         11.62 MB/s  stall=540.1ms  ✓
+  [129/390] QUIC | RTT=30ms | 100MB | rep 9
+         12.45 MB/s  stall=552.0ms  ✓
+  [130/390] QUIC | RTT=30ms | 100MB | rep 10
+         11.44 MB/s  stall=534.7ms  ✓
+  [131/390] QUIC | RTT=30ms | 300MB | rep 1
+         11.89 MB/s  stall=1512.2ms  ✓
+  [132/390] QUIC | RTT=30ms | 300MB | rep 2
+         12.06 MB/s  stall=1528.9ms  ✓
+  [133/390] QUIC | RTT=30ms | 300MB | rep 3
+         11.77 MB/s  stall=1557.3ms  ✓
+  [134/390] QUIC | RTT=30ms | 300MB | rep 4
+         11.68 MB/s  stall=1531.0ms  ✓
+  [135/390] QUIC | RTT=30ms | 300MB | rep 5
+         11.65 MB/s  stall=1537.6ms  ✓
+  [136/390] QUIC | RTT=30ms | 300MB | rep 6
+         10.37 MB/s  stall=1549.5ms  ✓
+  [137/390] QUIC | RTT=30ms | 300MB | rep 7
+         11.48 MB/s  stall=1543.4ms  ✓
+  [138/390] QUIC | RTT=30ms | 300MB | rep 8
+         11.97 MB/s  stall=1533.9ms  ✓
+  [139/390] QUIC | RTT=30ms | 300MB | rep 9
+         11.99 MB/s  stall=1518.7ms  ✓
+  [140/390] QUIC | RTT=30ms | 300MB | rep 10
+         11.7 MB/s  stall=1552.7ms  ✓
+  [141/390] QUIC | RTT=30ms | 500MB | rep 1
+         11.8 MB/s  stall=2800.6ms  ✓
+  [142/390] QUIC | RTT=30ms | 500MB | rep 2
+         11.91 MB/s  stall=2821.1ms  ✓
+  [143/390] QUIC | RTT=30ms | 500MB | rep 3
+         11.86 MB/s  stall=2798.4ms  ✓
+  [144/390] QUIC | RTT=30ms | 500MB | rep 4
+         11.57 MB/s  stall=2818.6ms  ✓
+  [145/390] QUIC | RTT=30ms | 500MB | rep 5
+         11.76 MB/s  stall=2815.3ms  ✓
+  [146/390] QUIC | RTT=30ms | 500MB | rep 6
+         11.83 MB/s  stall=2788.6ms  ✓
+  [147/390] QUIC | RTT=30ms | 500MB | rep 7
+         11.88 MB/s  stall=2806.4ms  ✓
+  [148/390] QUIC | RTT=30ms | 500MB | rep 8
+         10.85 MB/s  stall=2799.8ms  ✓
+  [149/390] QUIC | RTT=30ms | 500MB | rep 9
+         9.56 MB/s  stall=2831.8ms  ✓
+  [150/390] QUIC | RTT=30ms | 500MB | rep 10
+         11.71 MB/s  stall=2810.3ms  ✓
+  [151/390] QUIC | RTT=40ms | 100MB | rep 1
+         9.2 MB/s  stall=519.1ms  ✓
+  [152/390] QUIC | RTT=40ms | 100MB | rep 2
+         13.21 MB/s  stall=537.6ms  ✓
+  [153/390] QUIC | RTT=40ms | 100MB | rep 3
+         9.84 MB/s  stall=541.4ms  ✓
+  [154/390] QUIC | RTT=40ms | 100MB | rep 4
+         11.95 MB/s  stall=518.2ms  ✓
+  [155/390] QUIC | RTT=40ms | 100MB | rep 5
+         11.83 MB/s  stall=536.8ms  ✓
+  [156/390] QUIC | RTT=40ms | 100MB | rep 6
+         11.88 MB/s  stall=541.5ms  ✓
+  [157/390] QUIC | RTT=40ms | 100MB | rep 7
+         9.1 MB/s  stall=549.4ms  ✓
+  [158/390] QUIC | RTT=40ms | 100MB | rep 8
+         11.79 MB/s  stall=567.3ms  ✓
+  [159/390] QUIC | RTT=40ms | 100MB | rep 9
+         11.74 MB/s  stall=521.1ms  ✓
+  [160/390] QUIC | RTT=40ms | 100MB | rep 10
+         12.22 MB/s  stall=547.3ms  ✓
+  [161/390] QUIC | RTT=40ms | 300MB | rep 1
+         11.45 MB/s  stall=1544.1ms  ✓
+  [162/390] QUIC | RTT=40ms | 300MB | rep 2
+         11.54 MB/s  stall=1541.9ms  ✓
+  [163/390] QUIC | RTT=40ms | 300MB | rep 3
+         12.09 MB/s  stall=1539.4ms  ✓
+  [164/390] QUIC | RTT=40ms | 300MB | rep 4
+         11.71 MB/s  stall=1558.2ms  ✓
+  [165/390] QUIC | RTT=40ms | 300MB | rep 5
+         11.77 MB/s  stall=1537.6ms  ✓
+  [166/390] QUIC | RTT=40ms | 300MB | rep 6
+         7.99 MB/s  stall=1513.4ms  ✓
+  [167/390] QUIC | RTT=40ms | 300MB | rep 7
+         11.95 MB/s  stall=1540.8ms  ✓
+  [168/390] QUIC | RTT=40ms | 300MB | rep 8
+         11.53 MB/s  stall=1548.5ms  ✓
+  [169/390] QUIC | RTT=40ms | 300MB | rep 9
+         11.6 MB/s  stall=1538.1ms  ✓
+  [170/390] QUIC | RTT=40ms | 300MB | rep 10
+         11.66 MB/s  stall=1528.4ms  ✓
+  [171/390] QUIC | RTT=40ms | 500MB | rep 1
+         11.8 MB/s  stall=2812.5ms  ✓
+  [172/390] QUIC | RTT=40ms | 500MB | rep 2
+         11.67 MB/s  stall=2803.8ms  ✓
+  [173/390] QUIC | RTT=40ms | 500MB | rep 3
+         11.84 MB/s  stall=2823.7ms  ✓
+  [174/390] QUIC | RTT=40ms | 500MB | rep 4
+         12.06 MB/s  stall=2797.6ms  ✓
+  [175/390] QUIC | RTT=40ms | 500MB | rep 5
+         11.86 MB/s  stall=2815.7ms  ✓
+  [176/390] QUIC | RTT=40ms | 500MB | rep 6
+         9.21 MB/s  stall=2832.8ms  ✓
+  [177/390] QUIC | RTT=40ms | 500MB | rep 7
+         12.0 MB/s  stall=2810.2ms  ✓
+  [178/390] QUIC | RTT=40ms | 500MB | rep 8
+         11.8 MB/s  stall=2817.3ms  ✓
+  [179/390] QUIC | RTT=40ms | 500MB | rep 9
+         12.39 MB/s  stall=2797.8ms  ✓
+  [180/390] QUIC | RTT=40ms | 500MB | rep 10
+         11.66 MB/s  stall=2812.4ms  ✓
+  [181/390] QUIC | RTT=50ms | 100MB | rep 1
+         12.11 MB/s  stall=521.2ms  ✓
+  [182/390] QUIC | RTT=50ms | 100MB | rep 2
+         12.18 MB/s  stall=529.1ms  ✓
+  [183/390] QUIC | RTT=50ms | 100MB | rep 3
+         12.94 MB/s  stall=558.2ms  ✓
+  [184/390] QUIC | RTT=50ms | 100MB | rep 4
+         11.21 MB/s  stall=531.4ms  ✓
+  [185/390] QUIC | RTT=50ms | 100MB | rep 5
+         11.43 MB/s  stall=544.7ms  ✓
+  [186/390] QUIC | RTT=50ms | 100MB | rep 6
+         11.27 MB/s  stall=535.3ms  ✓
+  [187/390] QUIC | RTT=50ms | 100MB | rep 7
+         11.23 MB/s  stall=520.6ms  ✓
+  [188/390] QUIC | RTT=50ms | 100MB | rep 8
+         10.88 MB/s  stall=539.1ms  ✓
+  [189/390] QUIC | RTT=50ms | 100MB | rep 9
+         12.06 MB/s  stall=569.9ms  ✓
+  [190/390] QUIC | RTT=50ms | 100MB | rep 10
+         11.86 MB/s  stall=528.8ms  ✓
+  [191/390] QUIC | RTT=50ms | 300MB | rep 1
+         12.13 MB/s  stall=1548.1ms  ✓
+  [192/390] QUIC | RTT=50ms | 300MB | rep 2
+         9.54 MB/s  stall=1531.5ms  ✓
+  [193/390] QUIC | RTT=50ms | 300MB | rep 3
+         10.5 MB/s  stall=1531.6ms  ✓
+  [194/390] QUIC | RTT=50ms | 300MB | rep 4
+         10.16 MB/s  stall=1526.8ms  ✓
+  [195/390] QUIC | RTT=50ms | 300MB | rep 5
+         11.87 MB/s  stall=1536.5ms  ✓
+  [196/390] QUIC | RTT=50ms | 300MB | rep 6
+         11.74 MB/s  stall=1532.2ms  ✓
+  [197/390] QUIC | RTT=50ms | 300MB | rep 7
+         11.72 MB/s  stall=1540.8ms  ✓
+  [198/390] QUIC | RTT=50ms | 300MB | rep 8
+         11.7 MB/s  stall=1540.0ms  ✓
+  [199/390] QUIC | RTT=50ms | 300MB | rep 9
+         11.67 MB/s  stall=1538.2ms  ✓
+  [200/390] QUIC | RTT=50ms | 300MB | rep 10
+         12.19 MB/s  stall=1557.0ms  ✓
+  [201/390] QUIC | RTT=50ms | 500MB | rep 1
+         12.04 MB/s  stall=2806.5ms  ✓
+  [202/390] QUIC | RTT=50ms | 500MB | rep 2
+         11.65 MB/s  stall=2838.5ms  ✓
+  [203/390] QUIC | RTT=50ms | 500MB | rep 3
+         11.87 MB/s  stall=2796.4ms  ✓
+  [204/390] QUIC | RTT=50ms | 500MB | rep 4
+         6.58 MB/s  stall=2801.5ms  ✓
+  [205/390] QUIC | RTT=50ms | 500MB | rep 5
+         10.81 MB/s  stall=2837.7ms  ✓
+  [206/390] QUIC | RTT=50ms | 500MB | rep 6
+         11.7 MB/s  stall=2822.4ms  ✓
+  [207/390] QUIC | RTT=50ms | 500MB | rep 7
+         11.49 MB/s  stall=3095.8ms  ✓
+  [208/390] QUIC | RTT=50ms | 500MB | rep 8
+         11.5 MB/s  stall=2792.7ms  ✓
+  [209/390] QUIC | RTT=50ms | 500MB | rep 9
+         11.72 MB/s  stall=2816.9ms  ✓
+  [210/390] QUIC | RTT=50ms | 500MB | rep 10
+         11.62 MB/s  stall=2803.6ms  ✓
+  [211/390] QUIC | RTT=60ms | 100MB | rep 1
+         12.67 MB/s  stall=524.2ms  ✓
+  [212/390] QUIC | RTT=60ms | 100MB | rep 2
+         12.18 MB/s  stall=524.5ms  ✓
+  [213/390] QUIC | RTT=60ms | 100MB | rep 3
+         11.79 MB/s  stall=524.3ms  ✓
+  [214/390] QUIC | RTT=60ms | 100MB | rep 4
+         6.56 MB/s  stall=530.9ms  ✓
+  [215/390] QUIC | RTT=60ms | 100MB | rep 5
+         7.06 MB/s  stall=538.3ms  ✓
+  [216/390] QUIC | RTT=60ms | 100MB | rep 6
+         8.66 MB/s  stall=519.4ms  ✓
+  [217/390] QUIC | RTT=60ms | 100MB | rep 7
+         8.02 MB/s  stall=536.9ms  ✓
+  [218/390] QUIC | RTT=60ms | 100MB | rep 8
+         7.19 MB/s  stall=528.4ms  ✓
+  [219/390] QUIC | RTT=60ms | 100MB | rep 9
+         12.37 MB/s  stall=513.0ms  ✓
+  [220/390] QUIC | RTT=60ms | 100MB | rep 10
+         11.52 MB/s  stall=550.1ms  ✓
+  [221/390] QUIC | RTT=60ms | 300MB | rep 1
+         11.66 MB/s  stall=1538.7ms  ✓
+  [222/390] QUIC | RTT=60ms | 300MB | rep 2
+         11.89 MB/s  stall=1532.1ms  ✓
+  [223/390] QUIC | RTT=60ms | 300MB | rep 3
+         12.82 MB/s  stall=1545.6ms  ✓
+  [224/390] QUIC | RTT=60ms | 300MB | rep 4
+         11.56 MB/s  stall=1533.9ms  ✓
+  [225/390] QUIC | RTT=60ms | 300MB | rep 5
+         11.88 MB/s  stall=1534.3ms  ✓
+  [226/390] QUIC | RTT=60ms | 300MB | rep 6
+         11.58 MB/s  stall=1516.6ms  ✓
+  [227/390] QUIC | RTT=60ms | 300MB | rep 7
+         11.63 MB/s  stall=1530.5ms  ✓
+  [228/390] QUIC | RTT=60ms | 300MB | rep 8
+         11.49 MB/s  stall=1532.4ms  ✓
+  [229/390] QUIC | RTT=60ms | 300MB | rep 9
+         11.62 MB/s  stall=1528.8ms  ✓
+  [230/390] QUIC | RTT=60ms | 300MB | rep 10
+         11.46 MB/s  stall=1527.7ms  ✓
+  [231/390] QUIC | RTT=60ms | 500MB | rep 1
+         9.91 MB/s  stall=2825.1ms  ✓
+  [232/390] QUIC | RTT=60ms | 500MB | rep 2
+         8.7 MB/s  stall=2828.4ms  ✓
+  [233/390] QUIC | RTT=60ms | 500MB | rep 3
+         11.51 MB/s  stall=2819.9ms  ✓
+  [234/390] QUIC | RTT=60ms | 500MB | rep 4
+         11.87 MB/s  stall=2805.8ms  ✓
+  [235/390] QUIC | RTT=60ms | 500MB | rep 5
+         11.73 MB/s  stall=2799.0ms  ✓
+  [236/390] QUIC | RTT=60ms | 500MB | rep 6
+         11.55 MB/s  stall=2812.5ms  ✓
+  [237/390] QUIC | RTT=60ms | 500MB | rep 7
+         12.17 MB/s  stall=2790.9ms  ✓
+  [238/390] QUIC | RTT=60ms | 500MB | rep 8
+         11.97 MB/s  stall=2818.5ms  ✓
+  [239/390] QUIC | RTT=60ms | 500MB | rep 9
+         11.52 MB/s  stall=2814.7ms  ✓
+  [240/390] QUIC | RTT=60ms | 500MB | rep 10
+         11.44 MB/s  stall=2817.5ms  ✓
+  [241/390] QUIC | RTT=80ms | 100MB | rep 1
+         11.89 MB/s  stall=524.9ms  ✓
+  [242/390] QUIC | RTT=80ms | 100MB | rep 2
+         11.64 MB/s  stall=526.7ms  ✓
+  [243/390] QUIC | RTT=80ms | 100MB | rep 3
+         12.7 MB/s  stall=534.1ms  ✓
+  [244/390] QUIC | RTT=80ms | 100MB | rep 4
+         12.11 MB/s  stall=534.4ms  ✓
+  [245/390] QUIC | RTT=80ms | 100MB | rep 5
+         8.14 MB/s  stall=538.9ms  ✓
+  [246/390] QUIC | RTT=80ms | 100MB | rep 6
+         7.25 MB/s  stall=520.2ms  ✓
+  [247/390] QUIC | RTT=80ms | 100MB | rep 7
+         8.24 MB/s  stall=546.5ms  ✓
+  [248/390] QUIC | RTT=80ms | 100MB | rep 8
+         7.16 MB/s  stall=525.3ms  ✓
+  [249/390] QUIC | RTT=80ms | 100MB | rep 9
+         8.42 MB/s  stall=516.7ms  ✓
+  [250/390] QUIC | RTT=80ms | 100MB | rep 10
+         6.81 MB/s  stall=526.5ms  ✓
+  [251/390] QUIC | RTT=80ms | 300MB | rep 1
+         8.07 MB/s  stall=1533.0ms  ✓
+  [252/390] QUIC | RTT=80ms | 300MB | rep 2
+         11.63 MB/s  stall=1562.5ms  ✓
+  [253/390] QUIC | RTT=80ms | 300MB | rep 3
+         11.61 MB/s  stall=1549.6ms  ✓
+  [254/390] QUIC | RTT=80ms | 300MB | rep 4
+         11.52 MB/s  stall=1533.0ms  ✓
+  [255/390] QUIC | RTT=80ms | 300MB | rep 5
+         11.51 MB/s  stall=1534.1ms  ✓
+  [256/390] QUIC | RTT=80ms | 300MB | rep 6
+         11.67 MB/s  stall=1531.4ms  ✓
+  [257/390] QUIC | RTT=80ms | 300MB | rep 7
+         11.78 MB/s  stall=1553.2ms  ✓
+  [258/390] QUIC | RTT=80ms | 300MB | rep 8
+         8.04 MB/s  stall=1532.9ms  ✓
+  [259/390] QUIC | RTT=80ms | 300MB | rep 9
+         11.74 MB/s  stall=1530.5ms  ✓
+  [260/390] QUIC | RTT=80ms | 300MB | rep 10
+         11.56 MB/s  stall=1538.9ms  ✓
+  [261/390] QUIC | RTT=80ms | 500MB | rep 1
+         9.19 MB/s  stall=2830.6ms  ✓
+  [262/390] QUIC | RTT=80ms | 500MB | rep 2
+         9.85 MB/s  stall=2815.3ms  ✓
+  [263/390] QUIC | RTT=80ms | 500MB | rep 3
+         11.98 MB/s  stall=2810.7ms  ✓
+  [264/390] QUIC | RTT=80ms | 500MB | rep 4
+         12.05 MB/s  stall=2786.5ms  ✓
+  [265/390] QUIC | RTT=80ms | 500MB | rep 5
+         11.9 MB/s  stall=2819.9ms  ✓
+  [266/390] QUIC | RTT=80ms | 500MB | rep 6
+         11.57 MB/s  stall=2794.4ms  ✓
+  [267/390] QUIC | RTT=80ms | 500MB | rep 7
+         11.96 MB/s  stall=2797.4ms  ✓
+  [268/390] QUIC | RTT=80ms | 500MB | rep 8
+         11.45 MB/s  stall=2789.9ms  ✓
+  [269/390] QUIC | RTT=80ms | 500MB | rep 9
+         8.98 MB/s  stall=2795.8ms  ✓
+  [270/390] QUIC | RTT=80ms | 500MB | rep 10
+         8.04 MB/s  stall=2790.0ms  ✓
+  [271/390] QUIC | RTT=100ms | 100MB | rep 1
+         11.62 MB/s  stall=505.0ms  ✓
+  [272/390] QUIC | RTT=100ms | 100MB | rep 2
+         10.12 MB/s  stall=523.7ms  ✓
+  [273/390] QUIC | RTT=100ms | 100MB | rep 3
+         12.2 MB/s  stall=539.6ms  ✓
+  [274/390] QUIC | RTT=100ms | 100MB | rep 4
+         11.56 MB/s  stall=519.9ms  ✓
+  [275/390] QUIC | RTT=100ms | 100MB | rep 5
+         12.08 MB/s  stall=547.9ms  ✓
+  [276/390] QUIC | RTT=100ms | 100MB | rep 6
+         11.94 MB/s  stall=535.9ms  ✓
+  [277/390] QUIC | RTT=100ms | 100MB | rep 7
+         12.52 MB/s  stall=539.7ms  ✓
+  [278/390] QUIC | RTT=100ms | 100MB | rep 8
+         11.85 MB/s  stall=524.8ms  ✓
+  [279/390] QUIC | RTT=100ms | 100MB | rep 9
+         11.12 MB/s  stall=525.3ms  ✓
+  [280/390] QUIC | RTT=100ms | 100MB | rep 10
+         11.41 MB/s  stall=534.1ms  ✓
+  [281/390] QUIC | RTT=100ms | 300MB | rep 1
+         11.52 MB/s  stall=1557.0ms  ✓
+  [282/390] QUIC | RTT=100ms | 300MB | rep 2
+         11.93 MB/s  stall=1528.4ms  ✓
+  [283/390] QUIC | RTT=100ms | 300MB | rep 3
+         11.68 MB/s  stall=1539.0ms  ✓
+  [284/390] QUIC | RTT=100ms | 300MB | rep 4
+         11.89 MB/s  stall=1514.0ms  ✓
+  [285/390] QUIC | RTT=100ms | 300MB | rep 5
+         11.75 MB/s  stall=1523.0ms  ✓
+  [286/390] QUIC | RTT=100ms | 300MB | rep 6
+         11.83 MB/s  stall=1542.6ms  ✓
+  [287/390] QUIC | RTT=100ms | 300MB | rep 7
+         8.75 MB/s  stall=1539.4ms  ✓
+  [288/390] QUIC | RTT=100ms | 300MB | rep 8
+         7.22 MB/s  stall=1527.5ms  ✓
+  [289/390] QUIC | RTT=100ms | 300MB | rep 9
+         7.91 MB/s  stall=1537.2ms  ✓
+  [290/390] QUIC | RTT=100ms | 300MB | rep 10
+         11.97 MB/s  stall=1524.4ms  ✓
+  [291/390] QUIC | RTT=100ms | 500MB | rep 1
+         11.93 MB/s  stall=2787.2ms  ✓
+  [292/390] QUIC | RTT=100ms | 500MB | rep 2
+         11.76 MB/s  stall=2793.3ms  ✓
+  [293/390] QUIC | RTT=100ms | 500MB | rep 3
+         11.74 MB/s  stall=2806.4ms  ✓
+  [294/390] QUIC | RTT=100ms | 500MB | rep 4
+         11.71 MB/s  stall=2785.5ms  ✓
+  [295/390] QUIC | RTT=100ms | 500MB | rep 5
+         11.78 MB/s  stall=2844.3ms  ✓
+  [296/390] QUIC | RTT=100ms | 500MB | rep 6
+         11.72 MB/s  stall=2810.8ms  ✓
+  [297/390] QUIC | RTT=100ms | 500MB | rep 7
+         5.76 MB/s  stall=2794.5ms  ✓
+  [298/390] QUIC | RTT=100ms | 500MB | rep 8
+         11.8 MB/s  stall=2861.3ms  ✓
+  [299/390] QUIC | RTT=100ms | 500MB | rep 9
+         12.07 MB/s  stall=2780.9ms  ✓
+  [300/390] QUIC | RTT=100ms | 500MB | rep 10
+         11.74 MB/s  stall=2799.0ms  ✓
+  [301/390] QUIC | RTT=150ms | 100MB | rep 1
+         11.8 MB/s  stall=512.5ms  ✓
+  [302/390] QUIC | RTT=150ms | 100MB | rep 2
+         11.15 MB/s  stall=524.0ms  ✓
+  [303/390] QUIC | RTT=150ms | 100MB | rep 3
+         12.11 MB/s  stall=537.4ms  ✓
+  [304/390] QUIC | RTT=150ms | 100MB | rep 4
+         12.38 MB/s  stall=519.8ms  ✓
+  [305/390] QUIC | RTT=150ms | 100MB | rep 5
+         12.01 MB/s  stall=532.1ms  ✓
+  [306/390] QUIC | RTT=150ms | 100MB | rep 6
+         11.73 MB/s  stall=520.4ms  ✓
+  [307/390] QUIC | RTT=150ms | 100MB | rep 7
+         11.72 MB/s  stall=526.8ms  ✓
+  [308/390] QUIC | RTT=150ms | 100MB | rep 8
+         10.9 MB/s  stall=530.3ms  ✓
+  [309/390] QUIC | RTT=150ms | 100MB | rep 9
+         11.02 MB/s  stall=536.4ms  ✓
+  [310/390] QUIC | RTT=150ms | 100MB | rep 10
+         12.02 MB/s  stall=537.8ms  ✓
+  [311/390] QUIC | RTT=150ms | 300MB | rep 1
+         11.65 MB/s  stall=1528.3ms  ✓
+  [312/390] QUIC | RTT=150ms | 300MB | rep 2
+         11.83 MB/s  stall=1511.1ms  ✓
+  [313/390] QUIC | RTT=150ms | 300MB | rep 3
+         11.59 MB/s  stall=1539.6ms  ✓
+  [314/390] QUIC | RTT=150ms | 300MB | rep 4
+         8.24 MB/s  stall=1512.5ms  ✓
+  [315/390] QUIC | RTT=150ms | 300MB | rep 5
+         6.32 MB/s  stall=1536.3ms  ✓
+  [316/390] QUIC | RTT=150ms | 300MB | rep 6
+         10.32 MB/s  stall=1511.9ms  ✓
+  [317/390] QUIC | RTT=150ms | 300MB | rep 7
+         12.12 MB/s  stall=1511.3ms  ✓
+  [318/390] QUIC | RTT=150ms | 300MB | rep 8
+         11.32 MB/s  stall=1526.3ms  ✓
+  [319/390] QUIC | RTT=150ms | 300MB | rep 9
+         11.66 MB/s  stall=1514.8ms  ✓
+  [320/390] QUIC | RTT=150ms | 300MB | rep 10
+         11.57 MB/s  stall=1531.7ms  ✓
+  [321/390] QUIC | RTT=150ms | 500MB | rep 1
+         12.07 MB/s  stall=2882.5ms  ✓
+  [322/390] QUIC | RTT=150ms | 500MB | rep 2
+         11.86 MB/s  stall=2819.4ms  ✓
+  [323/390] QUIC | RTT=150ms | 500MB | rep 3
+         11.84 MB/s  stall=2826.7ms  ✓
+  [324/390] QUIC | RTT=150ms | 500MB | rep 4
+         11.8 MB/s  stall=2791.3ms  ✓
+  [325/390] QUIC | RTT=150ms | 500MB | rep 5
+         11.47 MB/s  stall=2788.0ms  ✓
+  [326/390] QUIC | RTT=150ms | 500MB | rep 6
+         8.77 MB/s  stall=2788.1ms  ✓
+  [327/390] QUIC | RTT=150ms | 500MB | rep 7
+         7.8 MB/s  stall=2811.0ms  ✓
+  [328/390] QUIC | RTT=150ms | 500MB | rep 8
+         12.08 MB/s  stall=2801.3ms  ✓
+  [329/390] QUIC | RTT=150ms | 500MB | rep 9
+         11.98 MB/s  stall=2808.3ms  ✓
+  [330/390] QUIC | RTT=150ms | 500MB | rep 10
+         11.54 MB/s  stall=2809.1ms  ✓
+  [331/390] QUIC | RTT=200ms | 100MB | rep 1
+         11.89 MB/s  stall=516.9ms  ✓
+  [332/390] QUIC | RTT=200ms | 100MB | rep 2
+         11.66 MB/s  stall=534.2ms  ✓
+  [333/390] QUIC | RTT=200ms | 100MB | rep 3
+         10.91 MB/s  stall=524.6ms  ✓
+  [334/390] QUIC | RTT=200ms | 100MB | rep 4
+         11.64 MB/s  stall=530.0ms  ✓
+  [335/390] QUIC | RTT=200ms | 100MB | rep 5
+         11.89 MB/s  stall=532.8ms  ✓
+  [336/390] QUIC | RTT=200ms | 100MB | rep 6
+         12.22 MB/s  stall=549.9ms  ✓
+  [337/390] QUIC | RTT=200ms | 100MB | rep 7
+         12.48 MB/s  stall=528.3ms  ✓
+  [338/390] QUIC | RTT=200ms | 100MB | rep 8
+         11.81 MB/s  stall=519.0ms  ✓
+  [339/390] QUIC | RTT=200ms | 100MB | rep 9
+         10.29 MB/s  stall=541.1ms  ✓
+  [340/390] QUIC | RTT=200ms | 100MB | rep 10
+         5.91 MB/s  stall=543.8ms  ✓
+  [341/390] QUIC | RTT=200ms | 300MB | rep 1
+         11.39 MB/s  stall=1525.8ms  ✓
+  [342/390] QUIC | RTT=200ms | 300MB | rep 2
+         11.68 MB/s  stall=1531.4ms  ✓
+  [343/390] QUIC | RTT=200ms | 300MB | rep 3
+         11.54 MB/s  stall=1532.2ms  ✓
+  [344/390] QUIC | RTT=200ms | 300MB | rep 4
+         9.73 MB/s  stall=1557.5ms  ✓
+  [345/390] QUIC | RTT=200ms | 300MB | rep 5
+         7.57 MB/s  stall=1506.6ms  ✓
+  [346/390] QUIC | RTT=200ms | 300MB | rep 6
+         7.96 MB/s  stall=1536.5ms  ✓
+  [347/390] QUIC | RTT=200ms | 300MB | rep 7
+         11.71 MB/s  stall=1500.3ms  ✓
+  [348/390] QUIC | RTT=200ms | 300MB | rep 8
+         12.25 MB/s  stall=1516.6ms  ✓
+  [349/390] QUIC | RTT=200ms | 300MB | rep 9
+         11.56 MB/s  stall=1534.7ms  ✓
+  [350/390] QUIC | RTT=200ms | 300MB | rep 10
+         11.68 MB/s  stall=1536.7ms  ✓
+  [351/390] QUIC | RTT=200ms | 500MB | rep 1
+         11.75 MB/s  stall=2831.5ms  ✓
+  [352/390] QUIC | RTT=200ms | 500MB | rep 2
+         11.66 MB/s  stall=2808.5ms  ✓
+  [353/390] QUIC | RTT=200ms | 500MB | rep 3
+         11.73 MB/s  stall=2792.6ms  ✓
+  [354/390] QUIC | RTT=200ms | 500MB | rep 4
+         9.07 MB/s  stall=2789.3ms  ✓
+  [355/390] QUIC | RTT=200ms | 500MB | rep 5
+         7.54 MB/s  stall=2876.6ms  ✓
+  [356/390] QUIC | RTT=200ms | 500MB | rep 6
+         11.38 MB/s  stall=2875.2ms  ✓
+  [357/390] QUIC | RTT=200ms | 500MB | rep 7
+         12.06 MB/s  stall=2796.2ms  ✓
+  [358/390] QUIC | RTT=200ms | 500MB | rep 8
+         12.16 MB/s  stall=2805.2ms  ✓
+  [359/390] QUIC | RTT=200ms | 500MB | rep 9
+         11.5 MB/s  stall=2802.1ms  ✓
+  [360/390] QUIC | RTT=200ms | 500MB | rep 10
+         11.46 MB/s  stall=2814.0ms  ✓
+  [361/390] QUIC | RTT=250ms | 100MB | rep 1
+         12.26 MB/s  stall=518.1ms  ✓
+  [362/390] QUIC | RTT=250ms | 100MB | rep 2
+         11.69 MB/s  stall=531.6ms  ✓
+  [363/390] QUIC | RTT=250ms | 100MB | rep 3
+         11.42 MB/s  stall=535.0ms  ✓
+  [364/390] QUIC | RTT=250ms | 100MB | rep 4
+         12.02 MB/s  stall=527.5ms  ✓
+  [365/390] QUIC | RTT=250ms | 100MB | rep 5
+         11.97 MB/s  stall=527.4ms  ✓
+  [366/390] QUIC | RTT=250ms | 100MB | rep 6
+         10.16 MB/s  stall=525.8ms  ✓
+  [367/390] QUIC | RTT=250ms | 100MB | rep 7
+         8.65 MB/s  stall=559.3ms  ✓
+  [368/390] QUIC | RTT=250ms | 100MB | rep 8
+         8.86 MB/s  stall=547.5ms  ✓
+  [369/390] QUIC | RTT=250ms | 100MB | rep 9
+         9.2 MB/s  stall=519.2ms  ✓
+  [370/390] QUIC | RTT=250ms | 100MB | rep 10
+         9.45 MB/s  stall=518.8ms  ✓
+  [371/390] QUIC | RTT=250ms | 300MB | rep 1
+         10.19 MB/s  stall=1569.9ms  ✓
+  [372/390] QUIC | RTT=250ms | 300MB | rep 2
+         11.17 MB/s  stall=1523.8ms  ✓
+  [373/390] QUIC | RTT=250ms | 300MB | rep 3
+         8.63 MB/s  stall=1574.4ms  ✓
+  [374/390] QUIC | RTT=250ms | 300MB | rep 4
+         11.67 MB/s  stall=1510.9ms  ✓
+  [375/390] QUIC | RTT=250ms | 300MB | rep 5
+         12.0 MB/s  stall=1550.2ms  ✓
+  [376/390] QUIC | RTT=250ms | 300MB | rep 6
+         11.7 MB/s  stall=1535.0ms  ✓
+  [377/390] QUIC | RTT=250ms | 300MB | rep 7
+         11.44 MB/s  stall=1533.2ms  ✓
+  [378/390] QUIC | RTT=250ms | 300MB | rep 8
+         11.91 MB/s  stall=1534.6ms  ✓
+  [379/390] QUIC | RTT=250ms | 300MB | rep 9
+         11.67 MB/s  stall=1573.4ms  ✓
+  [380/390] QUIC | RTT=250ms | 300MB | rep 10
+         11.46 MB/s  stall=1531.0ms  ✓
+  [381/390] QUIC | RTT=250ms | 500MB | rep 1
+         11.42 MB/s  stall=2798.3ms  ✓
+  [382/390] QUIC | RTT=250ms | 500MB | rep 2
+         9.26 MB/s  stall=2810.5ms  ✓
+  [383/390] QUIC | RTT=250ms | 500MB | rep 3
+         8.16 MB/s  stall=2810.7ms  ✓
+  [384/390] QUIC | RTT=250ms | 500MB | rep 4
+         11.66 MB/s  stall=2824.2ms  ✓
+  [385/390] QUIC | RTT=250ms | 500MB | rep 5
+         11.88 MB/s  stall=2829.0ms  ✓
+  [386/390] QUIC | RTT=250ms | 500MB | rep 6
+         10.34 MB/s  stall=2821.2ms  ✓
+  [387/390] QUIC | RTT=250ms | 500MB | rep 7
+         11.75 MB/s  stall=2856.8ms  ✓
+  [388/390] QUIC | RTT=250ms | 500MB | rep 8
+         11.75 MB/s  stall=2800.2ms  ✓
+  [389/390] QUIC | RTT=250ms | 500MB | rep 9
+         11.64 MB/s  stall=2860.9ms  ✓
+  [390/390] QUIC | RTT=250ms | 500MB | rep 10
+         7.73 MB/s  stall=2798.3ms  ✓
+
+======================================================================
+PHASE 2: QUIC Stall Immunity at Cliff RTT (50ms, 100ms)
+  Encode stall >> TCP_RTO_MIN — no effect under QUIC
+======================================================================
+  [1/120] QUIC | RTT=50ms | 100MB | rep 1
+         8.26 MB/s  stall=518.8ms  IMMUNE
+  [2/120] QUIC | RTT=50ms | 100MB | rep 2
+         6.9 MB/s  stall=541.1ms  IMMUNE
+  [3/120] QUIC | RTT=50ms | 100MB | rep 3
+         6.43 MB/s  stall=527.6ms  IMMUNE
+  [4/120] QUIC | RTT=50ms | 100MB | rep 4
+         6.87 MB/s  stall=539.5ms  IMMUNE
+  [5/120] QUIC | RTT=50ms | 100MB | rep 5
+         7.48 MB/s  stall=543.3ms  IMMUNE
+  [6/120] QUIC | RTT=50ms | 100MB | rep 6
+         6.03 MB/s  stall=545.8ms  IMMUNE
+  [7/120] QUIC | RTT=50ms | 100MB | rep 7
+         11.86 MB/s  stall=524.5ms  IMMUNE
+  [8/120] QUIC | RTT=50ms | 100MB | rep 8
+         11.56 MB/s  stall=546.2ms  IMMUNE
+  [9/120] QUIC | RTT=50ms | 100MB | rep 9
+         12.27 MB/s  stall=544.6ms  IMMUNE
+  [10/120] QUIC | RTT=50ms | 100MB | rep 10
+         12.23 MB/s  stall=547.5ms  IMMUNE
+  [11/120] QUIC | RTT=50ms | 100MB | rep 11
+         11.6 MB/s  stall=552.6ms  IMMUNE
+  [12/120] QUIC | RTT=50ms | 100MB | rep 12
+         11.75 MB/s  stall=567.5ms  IMMUNE
+  [13/120] QUIC | RTT=50ms | 100MB | rep 13
+         11.47 MB/s  stall=562.3ms  IMMUNE
+  [14/120] QUIC | RTT=50ms | 100MB | rep 14
+         12.29 MB/s  stall=556.0ms  IMMUNE
+  [15/120] QUIC | RTT=50ms | 100MB | rep 15
+         11.61 MB/s  stall=544.8ms  IMMUNE
+  [16/120] QUIC | RTT=50ms | 100MB | rep 16
+         11.77 MB/s  stall=532.5ms  IMMUNE
+  [17/120] QUIC | RTT=50ms | 100MB | rep 17
+         11.72 MB/s  stall=542.1ms  IMMUNE
+  [18/120] QUIC | RTT=50ms | 100MB | rep 18
+         12.01 MB/s  stall=534.8ms  IMMUNE
+  [19/120] QUIC | RTT=50ms | 100MB | rep 19
+         11.49 MB/s  stall=524.0ms  IMMUNE
+  [20/120] QUIC | RTT=50ms | 100MB | rep 20
+         11.24 MB/s  stall=564.1ms  IMMUNE
+  [21/120] QUIC | RTT=50ms | 300MB | rep 1
+         11.7 MB/s  stall=1515.2ms  IMMUNE
+  [22/120] QUIC | RTT=50ms | 300MB | rep 2
+         11.92 MB/s  stall=1538.3ms  IMMUNE
+  [23/120] QUIC | RTT=50ms | 300MB | rep 3
+         11.68 MB/s  stall=1531.5ms  IMMUNE
+  [24/120] QUIC | RTT=50ms | 300MB | rep 4
+         11.71 MB/s  stall=1592.3ms  IMMUNE
+  [25/120] QUIC | RTT=50ms | 300MB | rep 5
+         11.86 MB/s  stall=1553.5ms  IMMUNE
+  [26/120] QUIC | RTT=50ms | 300MB | rep 6
+         11.77 MB/s  stall=1586.9ms  IMMUNE
+  [27/120] QUIC | RTT=50ms | 300MB | rep 7
+         11.85 MB/s  stall=1563.6ms  IMMUNE
+  [28/120] QUIC | RTT=50ms | 300MB | rep 8
+         11.52 MB/s  stall=1546.4ms  IMMUNE
+  [29/120] QUIC | RTT=50ms | 300MB | rep 9
+         11.83 MB/s  stall=1575.5ms  IMMUNE
+  [30/120] QUIC | RTT=50ms | 300MB | rep 10
+         11.83 MB/s  stall=1569.7ms  IMMUNE
+  [31/120] QUIC | RTT=50ms | 300MB | rep 11
+         12.14 MB/s  stall=1572.2ms  IMMUNE
+  [32/120] QUIC | RTT=50ms | 300MB | rep 12
+         12.14 MB/s  stall=1576.3ms  IMMUNE
+  [33/120] QUIC | RTT=50ms | 300MB | rep 13
+         8.43 MB/s  stall=1539.9ms  IMMUNE
+  [34/120] QUIC | RTT=50ms | 300MB | rep 14
+         8.46 MB/s  stall=1572.2ms  IMMUNE
+  [35/120] QUIC | RTT=50ms | 300MB | rep 15
+         11.68 MB/s  stall=1589.6ms  IMMUNE
+  [36/120] QUIC | RTT=50ms | 300MB | rep 16
+         11.88 MB/s  stall=1548.2ms  IMMUNE
+  [37/120] QUIC | RTT=50ms | 300MB | rep 17
+         11.59 MB/s  stall=1553.8ms  IMMUNE
+  [38/120] QUIC | RTT=50ms | 300MB | rep 18
+         11.72 MB/s  stall=1582.3ms  IMMUNE
+  [39/120] QUIC | RTT=50ms | 300MB | rep 19
+         10.74 MB/s  stall=1561.9ms  IMMUNE
+  [40/120] QUIC | RTT=50ms | 300MB | rep 20
+         11.68 MB/s  stall=1556.3ms  IMMUNE
+  [41/120] QUIC | RTT=50ms | 500MB | rep 1
+         11.75 MB/s  stall=2838.3ms  IMMUNE
+  [42/120] QUIC | RTT=50ms | 500MB | rep 2
+         11.71 MB/s  stall=2864.1ms  IMMUNE
+  [43/120] QUIC | RTT=50ms | 500MB | rep 3
+         11.82 MB/s  stall=2868.1ms  IMMUNE
+  [44/120] QUIC | RTT=50ms | 500MB | rep 4
+         11.82 MB/s  stall=2846.3ms  IMMUNE
+  [45/120] QUIC | RTT=50ms | 500MB | rep 5
+         12.01 MB/s  stall=2857.3ms  IMMUNE
+  [46/120] QUIC | RTT=50ms | 500MB | rep 6
+         9.16 MB/s  stall=2881.0ms  IMMUNE
+  [47/120] QUIC | RTT=50ms | 500MB | rep 7
+         9.13 MB/s  stall=2866.7ms  IMMUNE
+  [48/120] QUIC | RTT=50ms | 500MB | rep 8
+         11.84 MB/s  stall=2861.1ms  IMMUNE
+  [49/120] QUIC | RTT=50ms | 500MB | rep 9
+         11.74 MB/s  stall=2903.8ms  IMMUNE
+  [50/120] QUIC | RTT=50ms | 500MB | rep 10
+         11.83 MB/s  stall=2874.2ms  IMMUNE
+  [51/120] QUIC | RTT=50ms | 500MB | rep 11
+         11.74 MB/s  stall=2852.1ms  IMMUNE
+  [52/120] QUIC | RTT=50ms | 500MB | rep 12
+         12.08 MB/s  stall=2888.0ms  IMMUNE
+  [53/120] QUIC | RTT=50ms | 500MB | rep 13
+         11.95 MB/s  stall=2873.3ms  IMMUNE
+  [54/120] QUIC | RTT=50ms | 500MB | rep 14
+         12.27 MB/s  stall=2909.5ms  IMMUNE
+  [55/120] QUIC | RTT=50ms | 500MB | rep 15
+         11.94 MB/s  stall=2874.0ms  IMMUNE
+  [56/120] QUIC | RTT=50ms | 500MB | rep 16
+         8.54 MB/s  stall=2849.4ms  IMMUNE
+  [57/120] QUIC | RTT=50ms | 500MB | rep 17
+         9.7 MB/s  stall=2853.3ms  IMMUNE
+  [58/120] QUIC | RTT=50ms | 500MB | rep 18
+         12.01 MB/s  stall=2875.3ms  IMMUNE
+  [59/120] QUIC | RTT=50ms | 500MB | rep 19
+         11.71 MB/s  stall=2874.1ms  IMMUNE
+  [60/120] QUIC | RTT=50ms | 500MB | rep 20
+         11.83 MB/s  stall=2861.1ms  IMMUNE
+  [61/120] QUIC | RTT=100ms | 100MB | rep 1
+         12.29 MB/s  stall=534.6ms  IMMUNE
+  [62/120] QUIC | RTT=100ms | 100MB | rep 2
+         11.59 MB/s  stall=535.3ms  IMMUNE
+  [63/120] QUIC | RTT=100ms | 100MB | rep 3
+         11.82 MB/s  stall=524.9ms  IMMUNE
+  [64/120] QUIC | RTT=100ms | 100MB | rep 4
+         7.72 MB/s  stall=551.4ms  IMMUNE
+  [65/120] QUIC | RTT=100ms | 100MB | rep 5
+         11.93 MB/s  stall=553.0ms  IMMUNE
+  [66/120] QUIC | RTT=100ms | 100MB | rep 6
+         12.1 MB/s  stall=541.3ms  IMMUNE
+  [67/120] QUIC | RTT=100ms | 100MB | rep 7
+         11.9 MB/s  stall=550.9ms  IMMUNE
+  [68/120] QUIC | RTT=100ms | 100MB | rep 8
+         11.71 MB/s  stall=538.1ms  IMMUNE
+  [69/120] QUIC | RTT=100ms | 100MB | rep 9
+         12.75 MB/s  stall=535.9ms  IMMUNE
+  [70/120] QUIC | RTT=100ms | 100MB | rep 10
+         12.05 MB/s  stall=534.0ms  IMMUNE
+  [71/120] QUIC | RTT=100ms | 100MB | rep 11
+         12.16 MB/s  stall=531.5ms  IMMUNE
+  [72/120] QUIC | RTT=100ms | 100MB | rep 12
+         11.96 MB/s  stall=533.4ms  IMMUNE
+  [73/120] QUIC | RTT=100ms | 100MB | rep 13
+         12.6 MB/s  stall=560.0ms  IMMUNE
+  [74/120] QUIC | RTT=100ms | 100MB | rep 14
+         11.66 MB/s  stall=520.7ms  IMMUNE
+  [75/120] QUIC | RTT=100ms | 100MB | rep 15
+         11.69 MB/s  stall=536.2ms  IMMUNE
+  [76/120] QUIC | RTT=100ms | 100MB | rep 16
+         11.86 MB/s  stall=568.3ms  IMMUNE
+  [77/120] QUIC | RTT=100ms | 100MB | rep 17
+         8.46 MB/s  stall=533.7ms  IMMUNE
+  [78/120] QUIC | RTT=100ms | 100MB | rep 18
+         8.64 MB/s  stall=539.2ms  IMMUNE
+  [79/120] QUIC | RTT=100ms | 100MB | rep 19
+         8.24 MB/s  stall=566.8ms  IMMUNE
+  [80/120] QUIC | RTT=100ms | 100MB | rep 20
+         10.65 MB/s  stall=554.9ms  IMMUNE
+  [81/120] QUIC | RTT=100ms | 300MB | rep 1
+         8.9 MB/s  stall=1556.8ms  IMMUNE
+  [82/120] QUIC | RTT=100ms | 300MB | rep 2
+         11.69 MB/s  stall=1566.7ms  IMMUNE
+  [83/120] QUIC | RTT=100ms | 300MB | rep 3
+         11.74 MB/s  stall=1556.2ms  IMMUNE
+  [84/120] QUIC | RTT=100ms | 300MB | rep 4
+         11.79 MB/s  stall=1599.4ms  IMMUNE
+  [85/120] QUIC | RTT=100ms | 300MB | rep 5
+         11.8 MB/s  stall=1547.2ms  IMMUNE
+  [86/120] QUIC | RTT=100ms | 300MB | rep 6
+         12.03 MB/s  stall=1566.7ms  IMMUNE
+  [87/120] QUIC | RTT=100ms | 300MB | rep 7
+         11.47 MB/s  stall=1578.4ms  IMMUNE
+  [88/120] QUIC | RTT=100ms | 300MB | rep 8
+         12.0 MB/s  stall=1565.8ms  IMMUNE
+  [89/120] QUIC | RTT=100ms | 300MB | rep 9
+         11.76 MB/s  stall=1579.8ms  IMMUNE
+  [90/120] QUIC | RTT=100ms | 300MB | rep 10
+         11.84 MB/s  stall=1598.7ms  IMMUNE
+  [91/120] QUIC | RTT=100ms | 300MB | rep 11
+         12.25 MB/s  stall=1574.8ms  IMMUNE
+  [92/120] QUIC | RTT=100ms | 300MB | rep 12
+         11.64 MB/s  stall=1571.4ms  IMMUNE
+  [93/120] QUIC | RTT=100ms | 300MB | rep 13
+         9.45 MB/s  stall=1587.9ms  IMMUNE
+  [94/120] QUIC | RTT=100ms | 300MB | rep 14
+         7.68 MB/s  stall=1567.7ms  IMMUNE
+  [95/120] QUIC | RTT=100ms | 300MB | rep 15
+         7.48 MB/s  stall=1585.6ms  IMMUNE
+  [96/120] QUIC | RTT=100ms | 300MB | rep 16
+         11.65 MB/s  stall=1564.1ms  IMMUNE
+  [97/120] QUIC | RTT=100ms | 300MB | rep 17
+         11.63 MB/s  stall=1591.0ms  IMMUNE
+  [98/120] QUIC | RTT=100ms | 300MB | rep 18
+         11.66 MB/s  stall=1574.2ms  IMMUNE
+  [99/120] QUIC | RTT=100ms | 300MB | rep 19
+         11.87 MB/s  stall=1564.5ms  IMMUNE
+  [100/120] QUIC | RTT=100ms | 300MB | rep 20
+         12.02 MB/s  stall=1573.5ms  IMMUNE
+  [101/120] QUIC | RTT=100ms | 500MB | rep 1
+         11.74 MB/s  stall=2871.0ms  IMMUNE
+  [102/120] QUIC | RTT=100ms | 500MB | rep 2
+         12.17 MB/s  stall=2873.0ms  IMMUNE
+  [103/120] QUIC | RTT=100ms | 500MB | rep 3
+         12.23 MB/s  stall=2845.2ms  IMMUNE
+  [104/120] QUIC | RTT=100ms | 500MB | rep 4
+         8.0 MB/s  stall=2861.7ms  IMMUNE
+  [105/120] QUIC | RTT=100ms | 500MB | rep 5
+         6.77 MB/s  stall=2849.4ms  IMMUNE
+  [106/120] QUIC | RTT=100ms | 500MB | rep 6
+         10.31 MB/s  stall=2901.7ms  IMMUNE
+  [107/120] QUIC | RTT=100ms | 500MB | rep 7
+         11.49 MB/s  stall=2882.9ms  IMMUNE
+  [108/120] QUIC | RTT=100ms | 500MB | rep 8
+         11.8 MB/s  stall=2905.3ms  IMMUNE
+  [109/120] QUIC | RTT=100ms | 500MB | rep 9
+         11.77 MB/s  stall=2884.0ms  IMMUNE
+  [110/120] QUIC | RTT=100ms | 500MB | rep 10
+         11.79 MB/s  stall=2849.2ms  IMMUNE
+  [111/120] QUIC | RTT=100ms | 500MB | rep 11
+         11.91 MB/s  stall=2898.8ms  IMMUNE
+  [112/120] QUIC | RTT=100ms | 500MB | rep 12
+         7.28 MB/s  stall=2852.8ms  IMMUNE
+  [113/120] QUIC | RTT=100ms | 500MB | rep 13
+         7.11 MB/s  stall=2847.3ms  IMMUNE
+  [114/120] QUIC | RTT=100ms | 500MB | rep 14
+         11.8 MB/s  stall=2862.0ms  IMMUNE
+  [115/120] QUIC | RTT=100ms | 500MB | rep 15
+         11.72 MB/s  stall=2877.0ms  IMMUNE
+  [116/120] QUIC | RTT=100ms | 500MB | rep 16
+         11.94 MB/s  stall=2845.9ms  IMMUNE
+  [117/120] QUIC | RTT=100ms | 500MB | rep 17
+         11.88 MB/s  stall=2908.4ms  IMMUNE
+  [118/120] QUIC | RTT=100ms | 500MB | rep 18
+         11.85 MB/s  stall=2873.1ms  IMMUNE
+  [119/120] QUIC | RTT=100ms | 500MB | rep 19
+         8.38 MB/s  stall=2882.3ms  IMMUNE
+  [120/120] QUIC | RTT=100ms | 500MB | rep 20
+         5.85 MB/s  stall=2863.1ms  IMMUNE
+
+======================================================================
+PHASE 3: QUIC Stream Parallelism — 9 Independent Shard Streams
+======================================================================
+  [1/30] QUIC | 100MB | rep 1
+         total=13.569s  CSP0=13.533s CSP1=13.567s CSP2=13.455s  efficiency=1.0
+  [2/30] QUIC | 100MB | rep 2
+         total=8.095s  CSP0=8.087s CSP1=7.975s CSP2=8.086s  efficiency=0.999
+  [3/30] QUIC | 100MB | rep 3
+         total=8.248s  CSP0=8.242s CSP1=8.242s CSP2=8.041s  efficiency=0.999
+  [4/30] QUIC | 100MB | rep 4
+         total=8.487s  CSP0=8.483s CSP1=8.437s CSP2=8.486s  efficiency=1.0
+  [5/30] QUIC | 100MB | rep 5
+         total=8.499s  CSP0=8.498s CSP1=8.462s CSP2=8.456s  efficiency=1.0
+  [6/30] QUIC | 100MB | rep 6
+         total=8.144s  CSP0=8.134s CSP1=7.942s CSP2=8.144s  efficiency=1.0
+  [7/30] QUIC | 100MB | rep 7
+         total=17.853s  CSP0=17.767s CSP1=17.8s CSP2=17.852s  efficiency=1.0
+  [8/30] QUIC | 100MB | rep 8
+         total=8.369s  CSP0=8.34s CSP1=8.368s CSP2=8.337s  efficiency=1.0
+  [9/30] QUIC | 100MB | rep 9
+         total=8.432s  CSP0=8.431s CSP1=8.351s CSP2=8.358s  efficiency=1.0
+  [10/30] QUIC | 100MB | rep 10
+         total=8.475s  CSP0=8.474s CSP1=8.474s CSP2=8.418s  efficiency=1.0
+  [11/30] QUIC | 300MB | rep 1
+         total=25.065s  CSP0=25.029s CSP1=25.017s CSP2=25.051s  efficiency=0.999
+  [12/30] QUIC | 300MB | rep 2
+         total=25.479s  CSP0=24.987s CSP1=25.466s CSP2=25.446s  efficiency=1.0
+  [13/30] QUIC | 300MB | rep 3
+         total=25.666s  CSP0=25.651s CSP1=25.662s CSP2=25.639s  efficiency=1.0
+  [14/30] QUIC | 300MB | rep 4
+         total=23.851s  CSP0=23.825s CSP1=21.978s CSP2=23.838s  efficiency=0.999
+  [15/30] QUIC | 300MB | rep 5
+         total=25.736s  CSP0=25.732s CSP1=25.712s CSP2=25.727s  efficiency=1.0
+  [16/30] QUIC | 300MB | rep 6
+         total=25.312s  CSP0=25.299s CSP1=25.257s CSP2=25.285s  efficiency=1.0
+  [17/30] QUIC | 300MB | rep 7
+         total=25.07s  CSP0=25.057s CSP1=24.618s CSP2=25.036s  efficiency=0.999
+  [18/30] QUIC | 300MB | rep 8
+         total=44.37s  CSP0=44.356s CSP1=38.647s CSP2=39.297s  efficiency=1.0
+  [19/30] QUIC | 300MB | rep 9
+         total=33.239s  CSP0=29.246s CSP1=28.921s CSP2=33.227s  efficiency=1.0
+  [20/30] QUIC | 300MB | rep 10
+         total=36.869s  CSP0=34.719s CSP1=36.843s CSP2=34.704s  efficiency=0.999
+  [21/30] QUIC | 500MB | rep 1
+         total=42.68s  CSP0=42.27s CSP1=42.62s CSP2=42.66s  efficiency=1.0
+  [22/30] QUIC | 500MB | rep 2
+         total=42.661s  CSP0=42.614s CSP1=42.634s CSP2=42.65s  efficiency=1.0
+  [23/30] QUIC | 500MB | rep 3
+         total=40.61s  CSP0=40.076s CSP1=40.588s CSP2=40.528s  efficiency=0.999
+  [24/30] QUIC | 500MB | rep 4
+         total=40.394s  CSP0=40.373s CSP1=39.273s CSP2=40.386s  efficiency=1.0
+  [25/30] QUIC | 500MB | rep 5
+         total=42.102s  CSP0=41.732s CSP1=42.015s CSP2=42.08s  efficiency=0.999
+  [26/30] QUIC | 500MB | rep 6
+         total=42.503s  CSP0=42.486s CSP1=42.469s CSP2=42.445s  efficiency=1.0
+  [27/30] QUIC | 500MB | rep 7
+         total=43.121s  CSP0=43.091s CSP1=43.097s CSP2=43.113s  efficiency=1.0
+  [28/30] QUIC | 500MB | rep 8
+         total=42.238s  CSP0=41.737s CSP1=42.215s CSP2=42.156s  efficiency=0.999
+  [29/30] QUIC | 500MB | rep 9
+         total=62.172s  CSP0=62.151s CSP1=54.13s CSP2=54.659s  efficiency=1.0
+  [30/30] QUIC | 500MB | rep 10
+         total=77.978s  CSP0=77.235s CSP1=77.955s CSP2=59.677s  efficiency=1.0
+  Saved → /home/nkimr25/nss-ec/tests/T13_tcp_rto/../../results/T13_tcp_rto/run_01.json
+
+T13 complete — 540 total measurements
+  Phase 1 (RTT sweep):        390 measurements
+  Phase 2 (stall immunity):   120 measurements  → 120 confirmed immune
+  Phase 3 (stream parallel):  30 measurements
+  All SeaweedFS objects deleted after each trial

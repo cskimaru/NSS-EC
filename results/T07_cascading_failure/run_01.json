@@ -1,0 +1,2415 @@
+{
+  "test_id": "T07_cascading_failure",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-06T14:36:07.379984+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "SeaweedFS-3node",
+    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+  },
+  "measurements": [
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "only_csp": 0,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "only_csp": 1,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "only_csp": 2,
+      "failure_detected": true,
+      "silent_corruption": false,
+      "correct_behaviour": true
+    }
+  ],
+  "correct_behaviour_pct": 100.0
+}

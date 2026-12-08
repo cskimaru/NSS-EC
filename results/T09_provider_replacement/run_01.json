@@ -1,0 +1,1016 @@
+{
+  "test_id": "T09_provider_replacement",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-06T19:11:53.242456+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "SeaweedFS-3node",
+    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+  },
+  "measurements": [
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "migrate_ms": 5297.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 8.074,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "migrate_ms": 4250.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 8.032,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "migrate_ms": 1467.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 8.046,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "migrate_ms": 1514.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 7.986,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "migrate_ms": 1523.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 7.964,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "migrate_ms": 1497.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 7.943,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "migrate_ms": 1469.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 8.028,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "migrate_ms": 1515.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 8.08,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "migrate_ms": 1498.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 8.074,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "migrate_ms": 1487.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 7.974,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "migrate_ms": 2785.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.561,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "migrate_ms": 2763.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.588,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "migrate_ms": 2733.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.498,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "migrate_ms": 2706.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.638,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "migrate_ms": 2652.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.621,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "migrate_ms": 2694.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.451,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "migrate_ms": 2657.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.608,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "migrate_ms": 2822.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.776,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "migrate_ms": 8541.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.923,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "migrate_ms": 6722.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 15.743,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "migrate_ms": 14695.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.361,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "migrate_ms": 4093.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.129,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "migrate_ms": 4026.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.224,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "migrate_ms": 3873.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.597,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "migrate_ms": 4051.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.142,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "migrate_ms": 4060.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.109,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "migrate_ms": 4122.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.63,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "migrate_ms": 4162.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.207,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "migrate_ms": 11165.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.271,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "migrate_ms": 5736.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 23.202,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "migrate_ms": 5383.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.123,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "migrate_ms": 5376.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.265,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "migrate_ms": 5755.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.05,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "migrate_ms": 5381.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.186,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "migrate_ms": 5393.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 30.924,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "migrate_ms": 5375.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.006,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "migrate_ms": 15568.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.212,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "migrate_ms": 5382.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.195,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "migrate_ms": 5362.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.177,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "migrate_ms": 5281.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 31.183,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "migrate_ms": 6800.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 39.202,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "migrate_ms": 6733.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 38.968,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "migrate_ms": 6553.8,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 39.063,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "migrate_ms": 16041.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 39.045,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "migrate_ms": 6639.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 39.047,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "migrate_ms": 6713.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 39.11,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "migrate_ms": 6322.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 38.858,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "migrate_ms": 6503.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 38.958,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "migrate_ms": 6523.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 38.96,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "migrate_ms": 16345.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 38.816,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "migrate_ms": 16674.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.422,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "migrate_ms": 7929.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.373,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "migrate_ms": 7919.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.453,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "migrate_ms": 7888.8,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.254,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "migrate_ms": 7728.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.106,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "migrate_ms": 20095.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.162,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "migrate_ms": 7975.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.321,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "migrate_ms": 8010.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.303,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "migrate_ms": 7939.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.259,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "migrate_ms": 8095.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 46.183,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "migrate_ms": 13556.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.416,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "migrate_ms": 9194.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.264,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "migrate_ms": 8966.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.193,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "migrate_ms": 25302.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.092,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "migrate_ms": 9153.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 53.929,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "migrate_ms": 9207.8,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.436,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "migrate_ms": 31300.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.499,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "migrate_ms": 9182.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.2,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "migrate_ms": 29343.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.329,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "migrate_ms": 9273.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 54.066,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "migrate_ms": 10448.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 61.664,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "migrate_ms": 21327.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 62.124,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "migrate_ms": 22082.8,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 61.649,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "migrate_ms": 21587.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 62.043,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "migrate_ms": 33261.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 61.567,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "migrate_ms": 10476.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 61.836,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "migrate_ms": 16808.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 62.185,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "migrate_ms": 33758.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 62.015,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "migrate_ms": 10337.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 61.44,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "migrate_ms": 10438.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 61.883,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "migrate_ms": 11693.8,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.454,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "migrate_ms": 19866.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.003,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "migrate_ms": 11653.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.076,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "migrate_ms": 11852.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.23,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "migrate_ms": 30639.5,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.417,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "migrate_ms": 11642.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.05,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "migrate_ms": 11658.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 68.911,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "migrate_ms": 11583.0,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.178,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "migrate_ms": 26730.1,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.115,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "migrate_ms": 21004.7,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 69.626,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "migrate_ms": 12866.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.374,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "migrate_ms": 13004.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 76.935,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "migrate_ms": 12938.2,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.385,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "migrate_ms": 30347.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.36,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "migrate_ms": 12864.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.302,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "migrate_ms": 12834.9,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.883,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "migrate_ms": 29576.6,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.059,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "migrate_ms": 12849.3,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.063,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "migrate_ms": 12925.4,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.643,
+      "hash_match": true,
+      "recover_error": null
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "migrate_ms": 13260.8,
+      "migrated_objects": 5,
+      "migrate_errors": [],
+      "recover_s": 77.596,
+      "hash_match": true,
+      "recover_error": null
+    }
+  ],
+  "success_rate_pct": 100.0,
+  "methodology_note": "CSP 2 fully replaced. Migration copies shard_{i}, share_{csp}, keys_for_csp{next} \u2014 correct SeaweedFS object key names. Recovery uses replacement bucket directly, not CSP 0+1 bypass. ENDPOINTS[2][bucket] patched for download, then restored."
+}

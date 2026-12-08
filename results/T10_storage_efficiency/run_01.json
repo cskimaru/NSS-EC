@@ -1,0 +1,995 @@
+{
+  "test_id": "T10_storage_efficiency",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-06T20:08:11.425609+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "SeaweedFS-3node",
+    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+  },
+  "measurements": [
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429366,
+        52429366
+      ],
+      "total_bytes": 157288098,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429366,
+        52429365,
+        52429366
+      ],
+      "total_bytes": 157288097,
+      "max_csp_bytes": 52429366,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "original_bytes": 104857600,
+      "per_csp_bytes": [
+        52429365,
+        52429365,
+        52429365
+      ],
+      "total_bytes": 157288095,
+      "max_csp_bytes": 52429365,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858166,
+        104858167
+      ],
+      "total_bytes": 314574500,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858166,
+        104858166,
+        104858167
+      ],
+      "total_bytes": 314574499,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574501,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574501,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574501,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574501,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574501,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574501,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858166,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574500,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "original_bytes": 209715200,
+      "per_csp_bytes": [
+        104858167,
+        104858167,
+        104858167
+      ],
+      "total_bytes": 314574501,
+      "max_csp_bytes": 104858167,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860895,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860895,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286964,
+        157286965
+      ],
+      "total_bytes": 471860894,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286964,
+        157286964,
+        157286965
+      ],
+      "total_bytes": 471860893,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860895,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286964,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860894,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860895,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860895,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860895,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "original_bytes": 314572800,
+      "per_csp_bytes": [
+        157286965,
+        157286965,
+        157286965
+      ],
+      "total_bytes": 471860895,
+      "max_csp_bytes": 157286965,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715765,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147297,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "original_bytes": 419430400,
+      "per_csp_bytes": [
+        209715766,
+        209715766,
+        209715766
+      ],
+      "total_bytes": 629147298,
+      "max_csp_bytes": 209715766,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144566,
+        262144566,
+        262144566
+      ],
+      "total_bytes": 786433698,
+      "max_csp_bytes": 262144566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144566,
+        262144567,
+        262144567
+      ],
+      "total_bytes": 786433700,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144567
+      ],
+      "total_bytes": 786433701,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144566
+      ],
+      "total_bytes": 786433700,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144566
+      ],
+      "total_bytes": 786433700,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144567
+      ],
+      "total_bytes": 786433701,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144567
+      ],
+      "total_bytes": 786433701,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144567
+      ],
+      "total_bytes": 786433701,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144567
+      ],
+      "total_bytes": 786433701,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "original_bytes": 524288000,
+      "per_csp_bytes": [
+        262144567,
+        262144567,
+        262144567
+      ],
+      "total_bytes": 786433701,
+      "max_csp_bytes": 262144567,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 1,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 2,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 3,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 4,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216564
+      ],
+      "total_bytes": 1179649694,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 5,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 6,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216564,
+        393216564,
+        393216564
+      ],
+      "total_bytes": 1179649692,
+      "max_csp_bytes": 393216564,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 7,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 8,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 9,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 750,
+      "rep": 10,
+      "original_bytes": 786432000,
+      "per_csp_bytes": [
+        393216565,
+        393216565,
+        393216565
+      ],
+      "total_bytes": 1179649695,
+      "max_csp_bytes": 393216565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288566,
+        524288566
+      ],
+      "total_bytes": 1572865698,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288566,
+        524288565
+      ],
+      "total_bytes": 1572865697,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288565,
+        524288566
+      ],
+      "total_bytes": 1572865697,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288565,
+        524288565,
+        524288565
+      ],
+      "total_bytes": 1572865695,
+      "max_csp_bytes": 524288565,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288566,
+        524288566
+      ],
+      "total_bytes": 1572865698,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288565,
+        524288566
+      ],
+      "total_bytes": 1572865697,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288566,
+        524288566
+      ],
+      "total_bytes": 1572865698,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288566,
+        524288566
+      ],
+      "total_bytes": 1572865698,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288566,
+        524288566
+      ],
+      "total_bytes": 1572865698,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "original_bytes": 1048576000,
+      "per_csp_bytes": [
+        524288566,
+        524288566,
+        524288566
+      ],
+      "total_bytes": 1572865698,
+      "max_csp_bytes": 524288566,
+      "overhead_ratio": 1.5,
+      "overhead_pct": 50.0
+    }
+  ],
+  "mean_overhead_ratio": 1.5
+}
