@@ -85,7 +85,7 @@ def _s3_client(csp_idx: int):
 
 def _get_shard_object_key(file_id: str, shard_idx: int) -> str:
     """Object key for shard_idx as stored in its CSP's bucket."""
-    return f"shard_{file_id}_{shard_idx}"
+    return f"{file_id}/shard_{shard_idx}"
 
 
 def _corrupt_bytes(blob: bytes, scenario: str) -> bytes:
