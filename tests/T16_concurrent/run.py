@@ -57,6 +57,18 @@ from core.nss_ec import encode
 from core.cloud_client import upload_file, ensure_buckets
 from core.results import save
 
+
+def _upload_with_retry(file_id, enc_result, retries=3):
+    """Upload with retry for transient QUIC IncompleteBody errors."""
+    for attempt in range(1, retries + 1):
+        try:
+            upload_file(file_id, enc_result, parallel=True)
+            return
+        except Exception as e:
+            if attempt == retries:
+                raise
+            time.sleep(2)
+
 CONCURRENCY_LEVELS = [1, 2, 4, 8]
 FILE_SIZES_MB = [100, 200, 500]
 REPS = 5
@@ -78,7 +90,7 @@ def _client_task(client_id: int, size_mb: int, file_id: str,
     barrier.wait()
 
     t_up = time.perf_counter()
-    upload_file(file_id, enc_result, parallel=True)
+    _upload_with_retry(file_id, enc_result)
     upload_s = time.perf_counter() - t_up
 
     total_s = (encode_ms / 1000) + upload_s
