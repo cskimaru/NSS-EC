@@ -66,29 +66,20 @@ RUN_NUMBER = 1
 
 
 # ---------------------------------------------------------------------------
-# tc netem helpers — applied to QUIC UDP ports
+# tc netem helpers — applied on the proxy-to-MinIO TCP leg
 # ---------------------------------------------------------------------------
 def set_rtt(rtt_ms: int):
-    """
-    Apply one-way delay = rtt_ms/2 to QUIC proxy UDP ports (14433-14435).
-    Uses tc-netem on eth0 with per-port filtering.
-    """
-    delay = rtt_ms // 2
-    for port in [14433, 14434, 14435]:
-        band = port - 14430
-        subprocess.run(
-            f"tc qdisc change dev eth0 parent 1:{band} handle {band*10}: "
-            f"netem delay {delay}ms",
-            shell=True, capture_output=True)
+    """Add rtt_ms of latency toward the Silo S3 MinIO ports (core/netem.py).
+    The QUIC leg is loopback; the shaped leg is proxy -> MinIO over TCP.
+    Verified by timing TCP connects; raises if the delay is not in effect."""
+    from core import netem
+    info = netem.apply(rtt_ms)
+    print(f"      netem: requested {rtt_ms} ms, measured TCP connect {info.get('measured_connect_ms')}")
 
 
 def clear_rtt():
-    for port in [14433, 14434, 14435]:
-        band = port - 14430
-        subprocess.run(
-            f"tc qdisc change dev eth0 parent 1:{band} handle {band*10}: "
-            f"netem delay 1ms",
-            shell=True, capture_output=True)
+    from core import netem
+    netem.clear()
 
 
 # ---------------------------------------------------------------------------

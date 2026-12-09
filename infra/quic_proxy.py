@@ -17,7 +17,7 @@ Wire protocol (each QUIC stream = one operation):
 Usage:
   python infra/quic_proxy.py \\
     --quic-host 133.16.241.50 --quic-port 14433 \\
-    --s3-url http://127.0.0.1:8333 --bucket nss-aws
+    --s3-url http://133.16.241.50:9000 --bucket nss-aws
 
 Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 """

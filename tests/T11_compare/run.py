@@ -37,7 +37,7 @@ Measurement:
   - 3 file sizes × 4 RTT settings × 4 architectures × 20 reps
   - File sizes: 100 MB, 300 MB, 500 MB
   - RTT settings: 2ms (LAN), 50ms (intra-continental), 100ms (trans-Pacific), 180ms (global)
-  - Applied via tc netem per Silo S3 port
+  - Applied via tc netem on the NIC toward the Silo S3 MinIO ports (core/netem.py)
   - Metrics per run: encode_ms, upload_s, download_s, total_s, throughput_mb_s, overhead_ratio
 
 Output: the overhead table that justifies the security cost.
@@ -53,7 +53,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../.."))
 from core.nss_ec import encode, decode, rs_encode, rs_decode, RS_K, RS_N
 from core.cloud_client import (
     upload_file, download_file, upload_object, download_object,
-    ensure_buckets, ENDPOINTS, _make_client, SHARDS_PER_CSP
+    ensure_buckets, ENDPOINTS, SHARDS_PER_CSP
 )
 from core.results import save
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -72,29 +72,17 @@ ARCH_NSS_EC    = "D_nss_ec"
 # ---------------------------------------------------------------------------
 # tc netem helpers
 # ---------------------------------------------------------------------------
-PORTS = [8333, 8334, 8335]  # AWS / GCP / Azure
+from core import netem as _netem
 
 def _apply_netem(rtt_ms: int):
-    """Apply one-way delay = rtt_ms/2 to each Silo S3 port."""
-    delay_ms = rtt_ms // 2
-    jitter_ms = max(1, delay_ms // 20)
-    for i, port in enumerate(PORTS):
-        # Using ingress/egress mark-based approach via iptables + tc
-        mark = i + 1
-        # Reset and re-apply
-        subprocess.run(
-            f"tc qdisc replace dev eth0 parent 1:{mark} handle {mark*10}: "
-            f"netem delay {delay_ms}ms {jitter_ms}ms",
-            shell=True, capture_output=True
-        )
+    """Add rtt_ms of latency on the client NIC toward the Silo S3 MinIO ports
+    (133.16.241.50:9000/9010/9020). Verified by core.netem; raises if ineffective."""
+    info = _netem.apply(rtt_ms, jitter_ms=max(1, rtt_ms // 20) if rtt_ms > 2 else 0)
+    print(f"      netem: requested {rtt_ms} ms, measured TCP connect {info.get('measured_connect_ms')}")
+    return info
 
 def _clear_netem():
-    for i, port in enumerate(PORTS):
-        mark = i + 1
-        subprocess.run(
-            f"tc qdisc replace dev eth0 parent 1:{mark} handle {mark*10}: netem delay 1ms",
-            shell=True, capture_output=True
-        )
+    _netem.clear()
 
 
 # ---------------------------------------------------------------------------
@@ -181,14 +169,11 @@ def run_rs_only(size_mb: int, rep: int, rtt_ms: int) -> dict:
 
     # Upload shards to 3 CSPs (3 shards each), parallel within each CSP
     import concurrent.futures
-    clients = [_make_client(ep) for ep in ENDPOINTS]
-
     def upload_csp(csp_idx):
-        client = clients[csp_idx]
-        bucket = ENDPOINTS[csp_idx]["bucket"]
+        ep = ENDPOINTS[csp_idx]
         for k in range(SHARDS_PER_CSP):
             shard_idx = csp_idx * SHARDS_PER_CSP + k
-            upload_object(client, bucket, f"{file_id}/shard_{shard_idx}", shards[shard_idx])
+            upload_object(ep, f"{file_id}/shard_{shard_idx}", shards[shard_idx])
 
     t1 = time.perf_counter()
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
@@ -199,11 +184,10 @@ def run_rs_only(size_mb: int, rep: int, rtt_ms: int) -> dict:
     t2 = time.perf_counter()
     down_shards, down_indices = [], []
     for csp_idx in range(2):
-        client = clients[csp_idx]
-        bucket = ENDPOINTS[csp_idx]["bucket"]
+        ep = ENDPOINTS[csp_idx]
         for k in range(SHARDS_PER_CSP):
             shard_idx = csp_idx * SHARDS_PER_CSP + k
-            raw = download_object(client, bucket, f"{file_id}/shard_{shard_idx}")
+            raw = download_object(ep, f"{file_id}/shard_{shard_idx}")
             down_shards.append(raw)
             down_indices.append(shard_idx)
     recovered = rs_decode(down_shards, down_indices, padding)

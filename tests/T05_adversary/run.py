@@ -313,7 +313,7 @@ if __name__ == "__main__":
             sC = r["scenario_C"]
             print(
                 f"      A(single-CSP): recovery={'BREACH!' if not sA['sovereignty_held'] else 'NONE'}  "
-                f"B(two-CSP): recovery={'OK' if sB['threshold_correct'] else 'FAIL!'}  "
+                f"B(two-CSP): recovery={'OK' if sB['threshold_behaves_correctly'] else 'FAIL!'}  "
                 f"C(brute): hits={sC['successful_guesses']}/{sC['candidates_tried']}"
             )
 

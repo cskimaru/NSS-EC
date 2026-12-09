@@ -1,120 +1,65 @@
 #!/usr/bin/env bash
-# tc_netem.sh — Apply / remove network emulation profiles
-# Simulates realistic CSP latency on the client NIC
+# tc_netem.sh — latency emulation toward the Silo S3 host (3x MinIO on TrueNAS)
 #
-# Usage:
-#   bash tc_netem.sh apply   — apply all three CSP profiles
-#   bash tc_netem.sh remove  — remove all tc rules
-#   bash tc_netem.sh status  — show current rules
+# The QUIC proxies (infra/quic_proxy.py) listen on loopback and reach MinIO
+# over TCP at 133.16.241.50:9000 / 9010 / 9020. The delay is applied on the
+# egress of the NIC that routes to that host, matched on destination IP and
+# destination TCP port. Egress-only netem adds the configured delay to the RTT
+# once, so `apply <rtt_ms>` sets delay = rtt_ms.
 #
-# Profiles:
-#   AWS/Japan  (port 8333): 2ms RTT / 0.5ms jitter / 1 Gbps
-#   GCP/APAC   (port 8334): 80ms RTT / 5ms jitter / 100 Mbps
-#   Azure/US   (port 8335): 180ms RTT / 10ms jitter / 50 Mbps
+# Usage (root required):
+#   sudo bash tc_netem.sh apply <rtt_ms> [jitter_ms]
+#   sudo bash tc_netem.sh remove
+#   bash tc_netem.sh status
+#   bash tc_netem.sh verify          # time TCP connects to the three ports
 #
-# Note: RTT is one-way delay × 2. Set delay = RTT/2.
+# NIC is detected from the route to the server; override with NIC=<name>.
 #
 # Author: Noah Kimaru | Kyoto Institute of Technology | 2026
+set -euo pipefail
 
-NIC=${NIC:-eth0}
 SERVER_IP="133.16.241.50"
+PORTS=(9000 9010 9020)   # AWS-Japan, GCP-APAC, Azure-US
+NIC="${NIC:-$(ip -o route get "$SERVER_IP" | sed -n 's/.* dev \([^ ]*\).*/\1/p')}"
+[ -n "$NIC" ] || { echo "cannot detect NIC for $SERVER_IP"; exit 1; }
 
 apply() {
-  echo "Applying tc netem rules on $NIC → $SERVER_IP ..."
-
-  # Remove existing rules
+  local rtt=${1:?usage: apply <rtt_ms> [jitter_ms]} jit=${2:-0}
   tc qdisc del dev "$NIC" root 2>/dev/null || true
-
-  # Root HTB qdisc
-  tc qdisc add dev "$NIC" root handle 1: htb default 30
-
-  # AWS/Japan — port 8333: 1 Gbps, 1ms one-way delay (2ms RTT), 0.5ms jitter
-  tc class add dev "$NIC" parent 1: classid 1:1 htb rate 1gbit burst 10mb
-  tc qdisc add dev "$NIC" parent 1:1 handle 10: netem delay 1ms 500us distribution normal
-  tc filter add dev "$NIC" parent 1: protocol ip u32 \
-    match ip dst "$SERVER_IP" match ip dport 8333 0xffff \
-    flowid 1:1
-
-  # GCP/APAC — port 8334: 100 Mbps, 40ms one-way delay (80ms RTT), 5ms jitter
-  tc class add dev "$NIC" parent 1: classid 1:2 htb rate 100mbit burst 2mb
-  tc qdisc add dev "$NIC" parent 1:2 handle 20: netem delay 40ms 5ms distribution normal loss 0.01%
-  tc filter add dev "$NIC" parent 1: protocol ip u32 \
-    match ip dst "$SERVER_IP" match ip dport 8334 0xffff \
-    flowid 1:2
-
-  # Azure/US — port 8335: 50 Mbps, 90ms one-way delay (180ms RTT), 10ms jitter
-  tc class add dev "$NIC" parent 1: classid 1:3 htb rate 50mbit burst 1mb
-  tc qdisc add dev "$NIC" parent 1:3 handle 30: netem delay 90ms 10ms distribution normal loss 0.02%
-  tc filter add dev "$NIC" parent 1: protocol ip u32 \
-    match ip dst "$SERVER_IP" match ip dport 8335 0xffff \
-    flowid 1:3
-
-  echo "Done. Run 'bash tc_netem.sh status' to verify."
-}
-
-remove() {
-  echo "Removing tc rules from $NIC ..."
-  tc qdisc del dev "$NIC" root 2>/dev/null && echo "Removed." || echo "No rules to remove."
-}
-
-set_rtt() {
-  # set_rtt <port> <rtt_ms> <jitter_ms> <bw_mbit>
-  # Used by T16B sweep tests to override per-port delay
-  local port=$1 rtt_ms=$2 jitter_ms=${3:-1} bw=${4:-100}
-  local delay_ms=$(echo "$rtt_ms / 2" | bc -l | xargs printf "%.1f")
-  echo "  Setting port $port → RTT=${rtt_ms}ms (delay=${delay_ms}ms), jitter=${jitter_ms}ms, bw=${bw}mbit"
-  # Rebuild only the matching class — script-friendly, single port override
-  case $port in
-    8333) handle=10 classid=1:1 ;;
-    8334) handle=20 classid=1:2 ;;
-    8335) handle=30 classid=1:3 ;;
-  esac
-  tc qdisc change dev "$NIC" parent "$classid" handle "${handle}:" \
-    netem delay "${delay_ms}ms" "${jitter_ms}ms" distribution normal
-  tc class change dev "$NIC" parent 1: classid "$classid" htb rate "${bw}mbit" burst 2mb
-}
-
-sweep_rtt() {
-  # sweep_rtt <port> <rtt_ms>  — sets all three ports to same RTT for T16B tests
-  local rtt=$1
-  local delay=$(echo "$rtt / 2" | bc -l | xargs printf "%.1f")
-  for handle in 10 20 30; do
-    tc qdisc change dev "$NIC" parent "1:$((handle/10))" handle "${handle}:" \
-      netem delay "${delay}ms" 1ms distribution normal 2>/dev/null || true
+  tc qdisc add dev "$NIC" root handle 1: prio bands 4 priomap 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+  if [ "$jit" != "0" ]; then
+    tc qdisc add dev "$NIC" parent 1:1 handle 10: netem delay "${rtt}ms" "${jit}ms"
+  else
+    tc qdisc add dev "$NIC" parent 1:1 handle 10: netem delay "${rtt}ms"
+  fi
+  for p in "${PORTS[@]}"; do
+    tc filter add dev "$NIC" protocol ip parent 1: prio 1 u32 \
+      match ip dst "$SERVER_IP"/32 match ip dport "$p" 0xffff flowid 1:1
   done
+  echo "Applied ${rtt}ms on $NIC -> $SERVER_IP ports ${PORTS[*]}"
+  verify
 }
 
-status() {
-  echo "=== tc qdiscs ==="
-  tc qdisc show dev "$NIC"
-  echo "=== tc classes ==="
-  tc class show dev "$NIC"
-  echo "=== tc filters ==="
-  tc filter show dev "$NIC"
+remove() { tc qdisc del dev "$NIC" root 2>/dev/null && echo "Removed." || echo "No rules."; }
+
+status() { tc -s qdisc show dev "$NIC"; tc filter show dev "$NIC" parent 1:; }
+
+verify() {
+  python3 - "$SERVER_IP" "${PORTS[@]}" <<'PY'
+import socket, sys, time, statistics
+ip, ports = sys.argv[1], map(int, sys.argv[2:])
+for p in ports:
+    v = []
+    for _ in range(5):
+        t = time.perf_counter(); s = socket.create_connection((ip, p), 10); v.append((time.perf_counter()-t)*1000); s.close()
+    print(f"  {ip}:{p} TCP connect median {statistics.median(v):.1f} ms")
+PY
 }
 
-tcp_tuning() {
-  # Apply Big Fat Pipe / BDP-aware TCP settings
-  # For 100 Mbps × 200ms RTT: BDP = 2.5 MB → use 128 MB buffers for headroom
-  echo "Applying BDP-tuned TCP settings..."
-  sysctl -w net.core.rmem_max=134217728
-  sysctl -w net.core.wmem_max=134217728
-  sysctl -w net.ipv4.tcp_rmem="4096 87380 134217728"
-  sysctl -w net.ipv4.tcp_wmem="4096 65536 134217728"
-  sysctl -w net.ipv4.tcp_congestion_control=bbr
-  sysctl -w net.core.default_qdisc=fq
-  sysctl -w net.ipv4.tcp_window_scaling=1
-  sysctl -w net.ipv4.tcp_timestamps=1
-  sysctl -w net.ipv4.tcp_sack=1
-  echo "TCP tuning applied. Congestion control: $(sysctl -n net.ipv4.tcp_congestion_control)"
-}
-
-case "$1" in
-  apply)   apply ;;
-  remove)  remove ;;
-  status)  status ;;
-  set_rtt) set_rtt "$2" "$3" "${4:-1}" "${5:-100}" ;;
-  sweep)   sweep_rtt "$2" ;;
-  tcp)     tcp_tuning ;;
-  *) echo "Usage: $0 {apply|remove|status|tcp|set_rtt <port> <rtt_ms>|sweep <rtt_ms>}" ;;
+case "${1:-}" in
+  apply) shift; apply "$@" ;;
+  remove) remove ;;
+  status) status ;;
+  verify) verify ;;
+  *) echo "Usage: $0 {apply <rtt_ms> [jitter_ms]|remove|status|verify}" ;;
 esac

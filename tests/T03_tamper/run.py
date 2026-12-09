@@ -41,6 +41,19 @@ def _ep_for_shard(shard_idx: int) -> dict:
     return ENDPOINTS[shard_idx // 3]
 
 
+def _retry(fn, retries=3):
+    """Retry transient QUIC / MinIO errors (IncompleteBody, InternalError)."""
+    import time
+    for attempt in range(1, retries + 1):
+        try:
+            return fn()
+        except Exception as e:
+            if attempt == retries:
+                raise
+            print(f"      transient error ({type(e).__name__}), retry {attempt}")
+            time.sleep(2)
+
+
 def corrupt_shard(file_id: str, shard_idx: int) -> bytes:
     """
     Flip one byte in the ciphertext portion of the stored shard.
@@ -48,13 +61,18 @@ def corrupt_shard(file_id: str, shard_idx: int) -> bytes:
     """
     ep = _ep_for_shard(shard_idx)
     key = f"{file_id}/shard_{shard_idx}"
-    with _make_endpoint(ep) as client:
-        original = client.get(key)
-        corrupted = bytearray(original)
-        # Flip byte at NONCE_LEN + 10 (inside ciphertext, after nonce + GCM tag start)
-        pos = NONCE_LEN + 10
-        corrupted[pos] ^= 0xFF
-        client.put(key, bytes(corrupted))
+    def _get():
+        with _make_endpoint(ep) as client:
+            return client.get(key)
+    original = _retry(_get)
+    corrupted = bytearray(original)
+    # Flip byte at NONCE_LEN + 10 (inside ciphertext, after nonce + GCM tag start)
+    corrupted[NONCE_LEN + 10] ^= 0xFF
+
+    def _put():
+        with _make_endpoint(ep) as client:
+            client.put(key, bytes(corrupted))
+    _retry(_put)
     return original  # caller restores this
 
 
@@ -62,8 +80,10 @@ def restore_shard(file_id: str, shard_idx: int, original: bytes):
     """Put the original shard bytes back after the tamper test."""
     ep = _ep_for_shard(shard_idx)
     key = f"{file_id}/shard_{shard_idx}"
-    with _make_endpoint(ep) as client:
-        client.put(key, original)
+    def _op():
+        with _make_endpoint(ep) as client:
+            client.put(key, original)
+    _retry(_op)
 
 
 def run_one(size_mb: int, rep: int) -> list[dict]:
@@ -75,7 +95,7 @@ def run_one(size_mb: int, rep: int) -> list[dict]:
     file_id = f"t06-{size_mb}mb-rep{rep}"
 
     result = encode(data)
-    upload_file(file_id, result, parallel=True)
+    _retry(lambda: upload_file(file_id, result, parallel=True))
 
     measurements = []
     for shard_idx in range(9):
