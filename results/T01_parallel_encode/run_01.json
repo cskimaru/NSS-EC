@@ -1,0 +1,5160 @@
+{
+  "test_id": "T01_parallel_encode",
+  "run_number": 1,
+  "timestamp_utc": "2026-12-09T04:52:05.819891+00:00",
+  "environment": {
+    "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "infrastructure": "Silo-S3 (3x MinIO on TrueNAS)",
+    "note": "Silo S3 backend (3x MinIO on TrueNAS). Runs before 2026-12-09 carry a stale SeaweedFS label."
+  },
+  "cpu_count": 4,
+  "cpu_model": "Intel(R) Xeon(R) E-2124G CPU @ 3.40GHz",
+  "sizes_mb": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000
+  ],
+  "reps": 10,
+  "correctness_gate": {
+    "1": {
+      "raw_shards_identical": true,
+      "hash_identical": true,
+      "roundtrip_ok": true
+    },
+    "2": {
+      "raw_shards_identical": true,
+      "hash_identical": true,
+      "roundtrip_ok": true
+    },
+    "4": {
+      "raw_shards_identical": true,
+      "hash_identical": true,
+      "roundtrip_ok": true
+    }
+  },
+  "measurements": [
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.6069,
+      "encode_throughput_mbps": 164.77,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 352.61,
+        "aes_encrypt_ms": 59.89,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 598.97
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2517,
+      "encode_throughput_mbps": 397.33,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 180.39,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 243.91,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6184,
+      "encode_throughput_mbps": 161.7,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 191.22,
+        "rs_encode_ms": 330.93,
+        "aes_encrypt_ms": 96.23,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 618.4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2508,
+      "encode_throughput_mbps": 398.67,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 177.91,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 243.37,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6201,
+      "encode_throughput_mbps": 161.27,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 189.5,
+        "rs_encode_ms": 332.91,
+        "aes_encrypt_ms": 97.64,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 620.08
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.5839,
+      "encode_throughput_mbps": 171.27,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 329.02,
+        "aes_encrypt_ms": 62.02,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 575.95
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6488,
+      "encode_throughput_mbps": 154.14,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 185.99,
+        "rs_encode_ms": 358.4,
+        "aes_encrypt_ms": 104.3,
+        "shamir_split_ms": 0.05,
+        "total_encode_ms": 648.74
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.6252,
+      "encode_throughput_mbps": 159.95,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 355.89,
+        "aes_encrypt_ms": 60.11,
+        "shamir_split_ms": 0.05,
+        "total_encode_ms": 617.7
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2579,
+      "encode_throughput_mbps": 387.82,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 178.01,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 249.28,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.6307,
+      "encode_throughput_mbps": 158.56,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 352.88,
+        "aes_encrypt_ms": 70.72,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 622.83
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2563,
+      "encode_throughput_mbps": 390.13,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 176.95,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 247.47,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6313,
+      "encode_throughput_mbps": 158.39,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 197.92,
+        "rs_encode_ms": 335.6,
+        "aes_encrypt_ms": 97.78,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 631.33
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2554,
+      "encode_throughput_mbps": 391.58,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 196.59,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 247.11,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6217,
+      "encode_throughput_mbps": 160.85,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 195.65,
+        "rs_encode_ms": 329.92,
+        "aes_encrypt_ms": 96.11,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 621.7
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.598,
+      "encode_throughput_mbps": 167.23,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 335.84,
+        "aes_encrypt_ms": 68.88,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 590.78
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6165,
+      "encode_throughput_mbps": 162.2,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 187.91,
+        "rs_encode_ms": 326.2,
+        "aes_encrypt_ms": 102.37,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 616.51
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.6124,
+      "encode_throughput_mbps": 163.3,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 340.25,
+        "aes_encrypt_ms": 63.34,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 605.02
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2521,
+      "encode_throughput_mbps": 396.67,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 177.11,
+        "shamir_split_ms": 0.05,
+        "total_encode_ms": 243.53,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.5999,
+      "encode_throughput_mbps": 166.71,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 334.01,
+        "aes_encrypt_ms": 69.25,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 593.22
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2499,
+      "encode_throughput_mbps": 400.14,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 175.99,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 241.96,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6443,
+      "encode_throughput_mbps": 155.21,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 200.05,
+        "rs_encode_ms": 345.8,
+        "aes_encrypt_ms": 98.39,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 644.28
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2501,
+      "encode_throughput_mbps": 399.91,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 175.77,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 242.05,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.659,
+      "encode_throughput_mbps": 151.74,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 203.59,
+        "rs_encode_ms": 349.43,
+        "aes_encrypt_ms": 105.96,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 659.01
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.6221,
+      "encode_throughput_mbps": 160.75,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 355.07,
+        "aes_encrypt_ms": 58.59,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 614.38
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6452,
+      "encode_throughput_mbps": 155.0,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 198.69,
+        "rs_encode_ms": 338.8,
+        "aes_encrypt_ms": 107.65,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 645.17
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.6259,
+      "encode_throughput_mbps": 159.77,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 356.88,
+        "aes_encrypt_ms": 52.62,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 618.43
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2557,
+      "encode_throughput_mbps": 391.04,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 188.44,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 247.15,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 0.6076,
+      "encode_throughput_mbps": 164.57,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 340.99,
+        "aes_encrypt_ms": 59.44,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 599.7
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.2781,
+      "encode_throughput_mbps": 359.6,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 187.01,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 268.95,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 100,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 0.6604,
+      "encode_throughput_mbps": 151.43,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 201.59,
+        "rs_encode_ms": 354.08,
+        "aes_encrypt_ms": 104.66,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 660.37
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.2338,
+      "encode_throughput_mbps": 162.09,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 686.7,
+        "aes_encrypt_ms": 141.42,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1216.76
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5116,
+      "encode_throughput_mbps": 390.92,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 337.49,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 494.63,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2758,
+      "encode_throughput_mbps": 156.76,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 386.31,
+        "rs_encode_ms": 682.79,
+        "aes_encrypt_ms": 188.97,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1258.1
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5282,
+      "encode_throughput_mbps": 378.67,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 358.04,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 513.66,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2852,
+      "encode_throughput_mbps": 155.61,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 381.76,
+        "rs_encode_ms": 694.3,
+        "aes_encrypt_ms": 194.07,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1270.15
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.2178,
+      "encode_throughput_mbps": 164.23,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 691.27,
+        "aes_encrypt_ms": 125.09,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1198.25
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.29,
+      "encode_throughput_mbps": 155.04,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 384.32,
+        "rs_encode_ms": 694.62,
+        "aes_encrypt_ms": 197.0,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1275.97
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.2058,
+      "encode_throughput_mbps": 165.87,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 682.97,
+        "aes_encrypt_ms": 124.41,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1190.33
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5197,
+      "encode_throughput_mbps": 384.84,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 387.3,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 504.8,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.2095,
+      "encode_throughput_mbps": 165.36,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 688.33,
+        "aes_encrypt_ms": 111.52,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1190.7
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.517,
+      "encode_throughput_mbps": 386.86,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 364.91,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 502.28,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2865,
+      "encode_throughput_mbps": 155.46,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 386.01,
+        "rs_encode_ms": 687.43,
+        "aes_encrypt_ms": 197.08,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1270.55
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5016,
+      "encode_throughput_mbps": 398.74,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 340.24,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 486.87,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.3024,
+      "encode_throughput_mbps": 153.57,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 389.52,
+        "rs_encode_ms": 695.5,
+        "aes_encrypt_ms": 201.52,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1286.57
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.2231,
+      "encode_throughput_mbps": 163.52,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 694.6,
+        "aes_encrypt_ms": 124.69,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1206.81
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2909,
+      "encode_throughput_mbps": 154.94,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 391.44,
+        "rs_encode_ms": 683.57,
+        "aes_encrypt_ms": 199.79,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1274.82
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.205,
+      "encode_throughput_mbps": 165.97,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 675.09,
+        "aes_encrypt_ms": 122.98,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1185.43
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5319,
+      "encode_throughput_mbps": 376.0,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 314.96,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 519.2,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.2065,
+      "encode_throughput_mbps": 165.77,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 684.8,
+        "aes_encrypt_ms": 112.6,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1190.3
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5316,
+      "encode_throughput_mbps": 376.2,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 331.82,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 519.47,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2751,
+      "encode_throughput_mbps": 156.85,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 387.54,
+        "rs_encode_ms": 677.85,
+        "aes_encrypt_ms": 195.02,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1260.43
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5057,
+      "encode_throughput_mbps": 395.46,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 338.78,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 493.47,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2705,
+      "encode_throughput_mbps": 157.42,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 385.7,
+        "rs_encode_ms": 672.64,
+        "aes_encrypt_ms": 194.88,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1253.24
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.1746,
+      "encode_throughput_mbps": 170.27,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 663.75,
+        "aes_encrypt_ms": 115.56,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1158.29
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2534,
+      "encode_throughput_mbps": 159.56,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 373.0,
+        "rs_encode_ms": 678.36,
+        "aes_encrypt_ms": 186.11,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1237.5
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.1671,
+      "encode_throughput_mbps": 171.36,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 661.62,
+        "aes_encrypt_ms": 110.66,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1148.93
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5029,
+      "encode_throughput_mbps": 397.68,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 319.68,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 488.65,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.1771,
+      "encode_throughput_mbps": 169.9,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 661.71,
+        "aes_encrypt_ms": 122.67,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1159.28
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.5368,
+      "encode_throughput_mbps": 372.58,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 348.46,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 517.64,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 200,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.2403,
+      "encode_throughput_mbps": 161.25,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 379.85,
+        "rs_encode_ms": 658.29,
+        "aes_encrypt_ms": 186.33,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 1224.51
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6475,
+      "encode_throughput_mbps": 182.09,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 853.71,
+        "aes_encrypt_ms": 202.38,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1621.93
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6054,
+      "encode_throughput_mbps": 495.58,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 359.92,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 598.49,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7098,
+      "encode_throughput_mbps": 175.45,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 559.75,
+        "rs_encode_ms": 845.81,
+        "aes_encrypt_ms": 281.42,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1687.01
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6035,
+      "encode_throughput_mbps": 497.08,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 430.43,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 598.75,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7331,
+      "encode_throughput_mbps": 173.1,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 573.59,
+        "rs_encode_ms": 852.73,
+        "aes_encrypt_ms": 282.79,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1709.14
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6156,
+      "encode_throughput_mbps": 185.7,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 849.28,
+        "aes_encrypt_ms": 183.13,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1590.85
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7206,
+      "encode_throughput_mbps": 174.36,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 559.04,
+        "rs_encode_ms": 858.53,
+        "aes_encrypt_ms": 280.47,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1698.07
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6195,
+      "encode_throughput_mbps": 185.24,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 852.97,
+        "aes_encrypt_ms": 184.27,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1596.24
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6072,
+      "encode_throughput_mbps": 494.03,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 430.65,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 600.09,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6255,
+      "encode_throughput_mbps": 184.56,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 855.33,
+        "aes_encrypt_ms": 183.41,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1596.54
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6084,
+      "encode_throughput_mbps": 493.11,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 441.14,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 603.53,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7269,
+      "encode_throughput_mbps": 173.72,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 565.79,
+        "rs_encode_ms": 848.47,
+        "aes_encrypt_ms": 288.53,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1702.81
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6041,
+      "encode_throughput_mbps": 496.61,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 418.04,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 599.37,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7409,
+      "encode_throughput_mbps": 172.32,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 567.98,
+        "rs_encode_ms": 865.82,
+        "aes_encrypt_ms": 283.88,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1717.71
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6399,
+      "encode_throughput_mbps": 182.94,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 853.6,
+        "aes_encrypt_ms": 202.69,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1612.67
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7098,
+      "encode_throughput_mbps": 175.46,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 556.62,
+        "rs_encode_ms": 843.56,
+        "aes_encrypt_ms": 284.9,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1685.11
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.634,
+      "encode_throughput_mbps": 183.6,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 845.49,
+        "aes_encrypt_ms": 203.95,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1610.17
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6026,
+      "encode_throughput_mbps": 497.87,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 372.7,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 597.78,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6079,
+      "encode_throughput_mbps": 186.58,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 845.06,
+        "aes_encrypt_ms": 185.46,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1582.83
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6203,
+      "encode_throughput_mbps": 483.66,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 431.04,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 613.81,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.706,
+      "encode_throughput_mbps": 175.85,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 554.76,
+        "rs_encode_ms": 845.76,
+        "aes_encrypt_ms": 282.06,
+        "shamir_split_ms": 0.05,
+        "total_encode_ms": 1682.63
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6036,
+      "encode_throughput_mbps": 497.04,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 439.82,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 598.97,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7217,
+      "encode_throughput_mbps": 174.25,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 572.12,
+        "rs_encode_ms": 841.72,
+        "aes_encrypt_ms": 283.84,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 1697.73
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6319,
+      "encode_throughput_mbps": 183.83,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 839.21,
+        "aes_encrypt_ms": 201.86,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1607.62
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.6978,
+      "encode_throughput_mbps": 176.69,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 551.33,
+        "rs_encode_ms": 843.35,
+        "aes_encrypt_ms": 280.77,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1675.47
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6322,
+      "encode_throughput_mbps": 183.8,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 838.23,
+        "aes_encrypt_ms": 200.95,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1609.8
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6064,
+      "encode_throughput_mbps": 494.71,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 431.99,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 598.01,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 1.6284,
+      "encode_throughput_mbps": 184.23,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 850.08,
+        "aes_encrypt_ms": 202.15,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1603.26
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 0.6037,
+      "encode_throughput_mbps": 496.91,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 437.86,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 597.01,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 300,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 1.7243,
+      "encode_throughput_mbps": 173.99,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 565.68,
+        "rs_encode_ms": 853.76,
+        "aes_encrypt_ms": 281.17,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1700.64
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.3596,
+      "encode_throughput_mbps": 169.52,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1311.81,
+        "aes_encrypt_ms": 269.5,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2323.93
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.003,
+      "encode_throughput_mbps": 398.82,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 654.9,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 974.45,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.4638,
+      "encode_throughput_mbps": 162.35,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 754.06,
+        "rs_encode_ms": 1308.23,
+        "aes_encrypt_ms": 370.78,
+        "shamir_split_ms": 0.05,
+        "total_encode_ms": 2433.11
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0273,
+      "encode_throughput_mbps": 389.38,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 628.94,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1001.3,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.4612,
+      "encode_throughput_mbps": 162.52,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 747.41,
+        "rs_encode_ms": 1304.89,
+        "aes_encrypt_ms": 380.26,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2432.58
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.3567,
+      "encode_throughput_mbps": 169.73,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1314.14,
+        "aes_encrypt_ms": 267.9,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2323.01
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.5407,
+      "encode_throughput_mbps": 157.44,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 749.11,
+        "rs_encode_ms": 1361.84,
+        "aes_encrypt_ms": 398.8,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2509.77
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.4735,
+      "encode_throughput_mbps": 161.71,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1371.65,
+        "aes_encrypt_ms": 291.42,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2434.43
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.1952,
+      "encode_throughput_mbps": 334.66,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 918.28,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1165.07,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.4571,
+      "encode_throughput_mbps": 162.79,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1372.95,
+        "aes_encrypt_ms": 272.13,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2421.62
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0153,
+      "encode_throughput_mbps": 393.97,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 757.47,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 987.28,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.5435,
+      "encode_throughput_mbps": 157.26,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 761.16,
+        "rs_encode_ms": 1363.39,
+        "aes_encrypt_ms": 389.1,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2513.68
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0513,
+      "encode_throughput_mbps": 380.49,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 660.99,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1024.56,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.5678,
+      "encode_throughput_mbps": 155.78,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 764.15,
+        "rs_encode_ms": 1378.56,
+        "aes_encrypt_ms": 391.46,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2534.2
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.4214,
+      "encode_throughput_mbps": 165.2,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1356.53,
+        "aes_encrypt_ms": 268.97,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2384.88
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.546,
+      "encode_throughput_mbps": 157.11,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 779.37,
+        "rs_encode_ms": 1345.78,
+        "aes_encrypt_ms": 392.23,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2517.42
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.3888,
+      "encode_throughput_mbps": 167.45,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1323.44,
+        "aes_encrypt_ms": 270.99,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2354.56
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0165,
+      "encode_throughput_mbps": 393.53,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 639.48,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 987.22,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.4299,
+      "encode_throughput_mbps": 164.62,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1351.54,
+        "aes_encrypt_ms": 268.08,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2395.38
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0417,
+      "encode_throughput_mbps": 383.97,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 707.03,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1011.29,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.5238,
+      "encode_throughput_mbps": 158.49,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 755.2,
+        "rs_encode_ms": 1348.4,
+        "aes_encrypt_ms": 388.63,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2492.26
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0248,
+      "encode_throughput_mbps": 390.33,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 786.27,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 997.07,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.5308,
+      "encode_throughput_mbps": 158.05,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 771.74,
+        "rs_encode_ms": 1352.44,
+        "aes_encrypt_ms": 377.59,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2501.8
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.4043,
+      "encode_throughput_mbps": 166.37,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1350.03,
+        "aes_encrypt_ms": 269.57,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 2371.73
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.5807,
+      "encode_throughput_mbps": 154.99,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 789.72,
+        "rs_encode_ms": 1374.54,
+        "aes_encrypt_ms": 385.33,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2549.62
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.5663,
+      "encode_throughput_mbps": 155.86,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1482.67,
+        "aes_encrypt_ms": 278.18,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2527.04
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0492,
+      "encode_throughput_mbps": 381.24,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 783.74,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1020.71,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.5022,
+      "encode_throughput_mbps": 159.86,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1403.43,
+        "aes_encrypt_ms": 274.89,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2467.57
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.0109,
+      "encode_throughput_mbps": 395.68,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 797.97,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 983.91,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 400,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 2.6715,
+      "encode_throughput_mbps": 149.73,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 807.39,
+        "rs_encode_ms": 1426.47,
+        "aes_encrypt_ms": 406.56,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2640.44
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.0461,
+      "encode_throughput_mbps": 164.14,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1713.76,
+        "aes_encrypt_ms": 339.49,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3006.24
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.3535,
+      "encode_throughput_mbps": 369.42,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 983.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1312.06,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.2864,
+      "encode_throughput_mbps": 152.14,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1008.03,
+        "rs_encode_ms": 1740.19,
+        "aes_encrypt_ms": 498.95,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3247.2
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2591,
+      "encode_throughput_mbps": 397.1,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 823.28,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1225.31,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.1727,
+      "encode_throughput_mbps": 157.59,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 929.47,
+        "rs_encode_ms": 1699.8,
+        "aes_encrypt_ms": 504.11,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3133.41
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.078,
+      "encode_throughput_mbps": 162.44,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1700.45,
+        "aes_encrypt_ms": 335.64,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3036.14
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.1418,
+      "encode_throughput_mbps": 159.14,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 967.94,
+        "rs_encode_ms": 1672.27,
+        "aes_encrypt_ms": 467.32,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3107.55
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.974,
+      "encode_throughput_mbps": 168.13,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1637.61,
+        "aes_encrypt_ms": 333.59,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2929.62
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2592,
+      "encode_throughput_mbps": 397.07,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 859.66,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1219.81,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.9861,
+      "encode_throughput_mbps": 167.44,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1683.14,
+        "aes_encrypt_ms": 333.53,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2946.49
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2429,
+      "encode_throughput_mbps": 402.27,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 820.12,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1210.24,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.0962,
+      "encode_throughput_mbps": 161.49,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 930.3,
+        "rs_encode_ms": 1648.13,
+        "aes_encrypt_ms": 480.57,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3059.02
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2427,
+      "encode_throughput_mbps": 402.34,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 823.9,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1214.95,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.0657,
+      "encode_throughput_mbps": 163.09,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 925.3,
+        "rs_encode_ms": 1636.9,
+        "aes_encrypt_ms": 466.28,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3028.5
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.9562,
+      "encode_throughput_mbps": 169.14,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1645.9,
+        "aes_encrypt_ms": 333.28,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2912.1
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.0906,
+      "encode_throughput_mbps": 161.78,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 934.08,
+        "rs_encode_ms": 1649.26,
+        "aes_encrypt_ms": 472.16,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3055.54
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.9636,
+      "encode_throughput_mbps": 168.71,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1650.48,
+        "aes_encrypt_ms": 336.76,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2922.69
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2448,
+      "encode_throughput_mbps": 401.66,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 849.64,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1209.03,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.9601,
+      "encode_throughput_mbps": 168.91,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1651.25,
+        "aes_encrypt_ms": 333.59,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2916.84
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2513,
+      "encode_throughput_mbps": 399.57,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 820.94,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 1215.91,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.0817,
+      "encode_throughput_mbps": 162.25,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 925.18,
+        "rs_encode_ms": 1650.02,
+        "aes_encrypt_ms": 468.54,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3043.76
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2575,
+      "encode_throughput_mbps": 397.62,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 869.38,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1212.33,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.0907,
+      "encode_throughput_mbps": 161.78,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 927.78,
+        "rs_encode_ms": 1653.58,
+        "aes_encrypt_ms": 472.6,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 3054.01
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.9552,
+      "encode_throughput_mbps": 169.19,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1640.84,
+        "aes_encrypt_ms": 332.3,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2908.64
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.0882,
+      "encode_throughput_mbps": 161.91,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 939.23,
+        "rs_encode_ms": 1643.04,
+        "aes_encrypt_ms": 471.51,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3053.81
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.9573,
+      "encode_throughput_mbps": 169.07,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1647.61,
+        "aes_encrypt_ms": 333.8,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2915.54
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.3204,
+      "encode_throughput_mbps": 378.67,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1022.44,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1284.2,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 2.9954,
+      "encode_throughput_mbps": 166.92,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1646.17,
+        "aes_encrypt_ms": 335.02,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2956.29
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2641,
+      "encode_throughput_mbps": 395.55,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 872.63,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1222.74,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 500,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.0901,
+      "encode_throughput_mbps": 161.81,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 933.9,
+        "rs_encode_ms": 1638.26,
+        "aes_encrypt_ms": 483.46,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3055.64
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2507,
+      "encode_throughput_mbps": 184.57,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1682.19,
+        "aes_encrypt_ms": 397.05,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3201.48
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2174,
+      "encode_throughput_mbps": 492.87,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 732.86,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1201.21,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.4179,
+      "encode_throughput_mbps": 175.54,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1121.64,
+        "rs_encode_ms": 1685.0,
+        "aes_encrypt_ms": 565.77,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3372.44
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2201,
+      "encode_throughput_mbps": 491.75,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 791.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1201.4,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.4204,
+      "encode_throughput_mbps": 175.42,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1114.84,
+        "rs_encode_ms": 1694.01,
+        "aes_encrypt_ms": 562.64,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3371.51
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2523,
+      "encode_throughput_mbps": 184.48,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1682.0,
+        "aes_encrypt_ms": 401.72,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3200.93
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.4251,
+      "encode_throughput_mbps": 175.18,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1122.25,
+        "rs_encode_ms": 1688.14,
+        "aes_encrypt_ms": 567.43,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3377.84
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2394,
+      "encode_throughput_mbps": 185.22,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1672.55,
+        "aes_encrypt_ms": 403.79,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3187.59
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2129,
+      "encode_throughput_mbps": 494.68,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 905.12,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1197.69,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2405,
+      "encode_throughput_mbps": 185.15,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1677.54,
+        "aes_encrypt_ms": 399.7,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3186.73
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2131,
+      "encode_throughput_mbps": 494.6,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 763.43,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1200.5,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.392,
+      "encode_throughput_mbps": 176.89,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1106.51,
+        "rs_encode_ms": 1667.74,
+        "aes_encrypt_ms": 571.79,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3346.06
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2161,
+      "encode_throughput_mbps": 493.4,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 773.39,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1205.17,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.3903,
+      "encode_throughput_mbps": 176.97,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1110.7,
+        "rs_encode_ms": 1662.57,
+        "aes_encrypt_ms": 568.88,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3342.17
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2334,
+      "encode_throughput_mbps": 185.56,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1669.59,
+        "aes_encrypt_ms": 403.0,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3181.7
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.394,
+      "encode_throughput_mbps": 176.78,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1115.88,
+        "rs_encode_ms": 1673.3,
+        "aes_encrypt_ms": 558.99,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3348.19
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.238,
+      "encode_throughput_mbps": 185.3,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1679.38,
+        "aes_encrypt_ms": 402.79,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3185.76
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2084,
+      "encode_throughput_mbps": 496.54,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 742.71,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1195.94,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2407,
+      "encode_throughput_mbps": 185.15,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1680.27,
+        "aes_encrypt_ms": 397.88,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3190.35
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2094,
+      "encode_throughput_mbps": 496.13,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 734.49,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1195.19,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.3902,
+      "encode_throughput_mbps": 176.98,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1117.9,
+        "rs_encode_ms": 1662.94,
+        "aes_encrypt_ms": 563.74,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3344.6
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2525,
+      "encode_throughput_mbps": 479.04,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 920.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1241.31,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.5703,
+      "encode_throughput_mbps": 168.05,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1134.09,
+        "rs_encode_ms": 1785.99,
+        "aes_encrypt_ms": 603.15,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 3523.25
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.4372,
+      "encode_throughput_mbps": 174.56,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1794.71,
+        "aes_encrypt_ms": 413.88,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3387.8
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.454,
+      "encode_throughput_mbps": 173.71,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1129.62,
+        "rs_encode_ms": 1714.5,
+        "aes_encrypt_ms": 565.14,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3409.28
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2364,
+      "encode_throughput_mbps": 185.39,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1672.65,
+        "aes_encrypt_ms": 402.67,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3191.16
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2067,
+      "encode_throughput_mbps": 497.22,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 881.24,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 1194.97,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 3.2543,
+      "encode_throughput_mbps": 184.37,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 1678.14,
+        "aes_encrypt_ms": 403.96,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3200.54
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.2109,
+      "encode_throughput_mbps": 495.5,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 833.36,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1196.67,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 600,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 3.3842,
+      "encode_throughput_mbps": 177.29,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1106.38,
+        "rs_encode_ms": 1670.17,
+        "aes_encrypt_ms": 560.24,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 3336.82
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1234,
+      "encode_throughput_mbps": 169.76,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2291.6,
+        "aes_encrypt_ms": 465.45,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4059.78
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7429,
+      "encode_throughput_mbps": 401.63,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1323.51,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1688.94,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.294,
+      "encode_throughput_mbps": 163.02,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1295.58,
+        "rs_encode_ms": 2294.61,
+        "aes_encrypt_ms": 652.35,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4242.56
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7721,
+      "encode_throughput_mbps": 395.02,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1339.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1712.55,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.2952,
+      "encode_throughput_mbps": 162.97,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1300.36,
+        "rs_encode_ms": 2290.5,
+        "aes_encrypt_ms": 654.18,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4245.07
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1054,
+      "encode_throughput_mbps": 170.51,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2282.88,
+        "aes_encrypt_ms": 466.35,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4050.21
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.2738,
+      "encode_throughput_mbps": 163.79,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1292.72,
+        "rs_encode_ms": 2282.43,
+        "aes_encrypt_ms": 648.63,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4223.8
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1186,
+      "encode_throughput_mbps": 169.96,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2300.34,
+        "aes_encrypt_ms": 462.05,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4058.68
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7408,
+      "encode_throughput_mbps": 402.12,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1390.08,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1692.84,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1136,
+      "encode_throughput_mbps": 170.17,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2292.6,
+        "aes_encrypt_ms": 464.3,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4054.84
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7495,
+      "encode_throughput_mbps": 400.11,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1365.49,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1696.11,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.3011,
+      "encode_throughput_mbps": 162.75,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1313.48,
+        "rs_encode_ms": 2283.38,
+        "aes_encrypt_ms": 653.31,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4250.19
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7657,
+      "encode_throughput_mbps": 396.44,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1366.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1704.37,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.3102,
+      "encode_throughput_mbps": 162.41,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1308.31,
+        "rs_encode_ms": 2296.65,
+        "aes_encrypt_ms": 654.47,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4259.46
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.11,
+      "encode_throughput_mbps": 170.32,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2278.82,
+        "aes_encrypt_ms": 465.72,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4044.44
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.3012,
+      "encode_throughput_mbps": 162.74,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1303.27,
+        "rs_encode_ms": 2288.24,
+        "aes_encrypt_ms": 659.9,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4251.45
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.0967,
+      "encode_throughput_mbps": 170.87,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2283.93,
+        "aes_encrypt_ms": 465.3,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 4040.54
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7845,
+      "encode_throughput_mbps": 392.27,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1309.32,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1724.38,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1173,
+      "encode_throughput_mbps": 170.01,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2288.49,
+        "aes_encrypt_ms": 463.51,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4054.81
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.743,
+      "encode_throughput_mbps": 401.6,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1355.87,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1691.17,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.2776,
+      "encode_throughput_mbps": 163.64,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1291.13,
+        "rs_encode_ms": 2281.61,
+        "aes_encrypt_ms": 652.74,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4225.49
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7886,
+      "encode_throughput_mbps": 391.36,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1373.56,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1732.66,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.3303,
+      "encode_throughput_mbps": 161.65,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1298.71,
+        "rs_encode_ms": 2309.84,
+        "aes_encrypt_ms": 669.18,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4277.76
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1046,
+      "encode_throughput_mbps": 170.54,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2277.36,
+        "aes_encrypt_ms": 468.26,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4042.55
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.2761,
+      "encode_throughput_mbps": 163.7,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1289.66,
+        "rs_encode_ms": 2281.56,
+        "aes_encrypt_ms": 655.15,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4226.4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1033,
+      "encode_throughput_mbps": 170.6,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2280.33,
+        "aes_encrypt_ms": 467.95,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4047.13
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.762,
+      "encode_throughput_mbps": 397.27,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1362.28,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1716.5,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.1045,
+      "encode_throughput_mbps": 170.54,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2289.67,
+        "aes_encrypt_ms": 464.79,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4049.0
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.7711,
+      "encode_throughput_mbps": 395.24,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1352.07,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1720.33,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 700,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.2835,
+      "encode_throughput_mbps": 163.42,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1295.67,
+        "rs_encode_ms": 2278.84,
+        "aes_encrypt_ms": 656.93,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4231.48
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.6907,
+      "encode_throughput_mbps": 170.55,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2616.01,
+        "aes_encrypt_ms": 530.7,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4624.91
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.0247,
+      "encode_throughput_mbps": 395.12,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1447.42,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1962.69,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9115,
+      "encode_throughput_mbps": 162.88,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1490.24,
+        "rs_encode_ms": 2617.74,
+        "aes_encrypt_ms": 743.41,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4851.41
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.9981,
+      "encode_throughput_mbps": 400.38,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1445.84,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1939.57,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.8904,
+      "encode_throughput_mbps": 163.59,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1473.4,
+        "rs_encode_ms": 2618.52,
+        "aes_encrypt_ms": 739.6,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4831.54
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.6957,
+      "encode_throughput_mbps": 170.37,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2615.12,
+        "aes_encrypt_ms": 531.75,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4628.15
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9324,
+      "encode_throughput_mbps": 162.19,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1492.2,
+        "rs_encode_ms": 2631.4,
+        "aes_encrypt_ms": 750.73,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4874.36
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.697,
+      "encode_throughput_mbps": 170.32,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2611.42,
+        "aes_encrypt_ms": 534.54,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4627.11
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.0034,
+      "encode_throughput_mbps": 399.33,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1367.17,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1942.09,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.0605,
+      "encode_throughput_mbps": 158.09,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2903.33,
+        "aes_encrypt_ms": 545.6,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4994.3
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.1918,
+      "encode_throughput_mbps": 364.99,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1535.51,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2125.8,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9434,
+      "encode_throughput_mbps": 161.83,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1486.7,
+        "rs_encode_ms": 2646.99,
+        "aes_encrypt_ms": 748.35,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4882.07
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.0053,
+      "encode_throughput_mbps": 398.94,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1508.61,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1940.91,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9011,
+      "encode_throughput_mbps": 163.23,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1474.4,
+        "rs_encode_ms": 2623.19,
+        "aes_encrypt_ms": 745.18,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4842.81
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.7054,
+      "encode_throughput_mbps": 170.02,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2620.71,
+        "aes_encrypt_ms": 533.94,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4637.99
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9234,
+      "encode_throughput_mbps": 162.49,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1489.95,
+        "rs_encode_ms": 2621.52,
+        "aes_encrypt_ms": 754.19,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4865.69
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.6885,
+      "encode_throughput_mbps": 170.63,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2601.76,
+        "aes_encrypt_ms": 534.51,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4619.14
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.9968,
+      "encode_throughput_mbps": 400.65,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1488.65,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1932.95,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.7061,
+      "encode_throughput_mbps": 169.99,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2625.7,
+        "aes_encrypt_ms": 531.65,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4640.21
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.0095,
+      "encode_throughput_mbps": 398.1,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1418.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1943.75,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9219,
+      "encode_throughput_mbps": 162.54,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1474.53,
+        "rs_encode_ms": 2642.75,
+        "aes_encrypt_ms": 745.82,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4863.13
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.0097,
+      "encode_throughput_mbps": 398.06,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1572.27,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1944.11,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.929,
+      "encode_throughput_mbps": 162.31,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1496.8,
+        "rs_encode_ms": 2618.87,
+        "aes_encrypt_ms": 755.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4870.9
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.6932,
+      "encode_throughput_mbps": 170.46,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2616.31,
+        "aes_encrypt_ms": 530.41,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4622.48
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9027,
+      "encode_throughput_mbps": 163.18,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1478.44,
+        "rs_encode_ms": 2612.27,
+        "aes_encrypt_ms": 752.58,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 4843.31
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.6817,
+      "encode_throughput_mbps": 170.88,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2601.71,
+        "aes_encrypt_ms": 533.81,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4614.43
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.0011,
+      "encode_throughput_mbps": 399.78,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1403.57,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1935.84,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.7026,
+      "encode_throughput_mbps": 170.12,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2620.89,
+        "aes_encrypt_ms": 532.2,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4637.27
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.9944,
+      "encode_throughput_mbps": 401.11,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1507.69,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1937.59,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 800,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 4.9203,
+      "encode_throughput_mbps": 162.59,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1493.54,
+        "rs_encode_ms": 2615.0,
+        "aes_encrypt_ms": 751.61,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4860.17
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.8407,
+      "encode_throughput_mbps": 185.92,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2497.2,
+        "aes_encrypt_ms": 593.81,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4764.25
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8172,
+      "encode_throughput_mbps": 495.26,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1334.98,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1795.77,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.0964,
+      "encode_throughput_mbps": 176.6,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1663.27,
+        "rs_encode_ms": 2516.58,
+        "aes_encrypt_ms": 844.1,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5023.98
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8174,
+      "encode_throughput_mbps": 495.23,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1360.9,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1794.09,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.2679,
+      "encode_throughput_mbps": 170.85,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1665.69,
+        "rs_encode_ms": 2640.27,
+        "aes_encrypt_ms": 889.88,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5195.87
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.031,
+      "encode_throughput_mbps": 178.89,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2616.93,
+        "aes_encrypt_ms": 607.09,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4950.33
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.2038,
+      "encode_throughput_mbps": 172.95,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1759.54,
+        "rs_encode_ms": 2531.32,
+        "aes_encrypt_ms": 845.34,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5136.23
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.9105,
+      "encode_throughput_mbps": 183.28,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2539.18,
+        "aes_encrypt_ms": 604.74,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4826.95
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8285,
+      "encode_throughput_mbps": 492.21,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1382.47,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1801.58,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.9087,
+      "encode_throughput_mbps": 183.35,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2566.72,
+        "aes_encrypt_ms": 603.3,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4835.34
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8285,
+      "encode_throughput_mbps": 492.2,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1172.9,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1803.08,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.0903,
+      "encode_throughput_mbps": 176.81,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1672.75,
+        "rs_encode_ms": 2503.68,
+        "aes_encrypt_ms": 843.37,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5019.83
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8233,
+      "encode_throughput_mbps": 493.62,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1189.33,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1797.74,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.0957,
+      "encode_throughput_mbps": 176.62,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1673.98,
+        "rs_encode_ms": 2502.09,
+        "aes_encrypt_ms": 846.51,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5022.61
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.0006,
+      "encode_throughput_mbps": 179.98,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2562.03,
+        "aes_encrypt_ms": 597.38,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4923.63
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.2326,
+      "encode_throughput_mbps": 172.0,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1668.42,
+        "rs_encode_ms": 2614.42,
+        "aes_encrypt_ms": 881.58,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5164.45
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.8649,
+      "encode_throughput_mbps": 185.0,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2513.7,
+        "aes_encrypt_ms": 603.25,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4784.11
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8145,
+      "encode_throughput_mbps": 496.01,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1287.24,
+        "shamir_split_ms": 0.06,
+        "total_encode_ms": 1793.67,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.8462,
+      "encode_throughput_mbps": 185.71,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2502.1,
+        "aes_encrypt_ms": 596.08,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4772.52
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8262,
+      "encode_throughput_mbps": 492.84,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1388.27,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1806.92,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.1485,
+      "encode_throughput_mbps": 174.81,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1711.07,
+        "rs_encode_ms": 2533.27,
+        "aes_encrypt_ms": 836.83,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5081.19
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8469,
+      "encode_throughput_mbps": 487.29,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1321.04,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1825.41,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.1334,
+      "encode_throughput_mbps": 175.32,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1707.85,
+        "rs_encode_ms": 2520.55,
+        "aes_encrypt_ms": 837.97,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5066.39
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.9423,
+      "encode_throughput_mbps": 182.1,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2602.14,
+        "aes_encrypt_ms": 601.04,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4867.26
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.0985,
+      "encode_throughput_mbps": 176.52,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1667.53,
+        "rs_encode_ms": 2489.64,
+        "aes_encrypt_ms": 869.24,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5026.44
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.9601,
+      "encode_throughput_mbps": 181.45,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2544.97,
+        "aes_encrypt_ms": 599.53,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4878.59
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8144,
+      "encode_throughput_mbps": 496.03,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1243.63,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 1795.86,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 4.9573,
+      "encode_throughput_mbps": 181.55,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 2547.86,
+        "aes_encrypt_ms": 599.64,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 4876.86
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 1.8215,
+      "encode_throughput_mbps": 494.11,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1193.64,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 1793.46,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 900,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 5.2422,
+      "encode_throughput_mbps": 171.68,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1680.07,
+        "rs_encode_ms": 2600.07,
+        "aes_encrypt_ms": 886.24,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 5166.4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 6.0128,
+      "encode_throughput_mbps": 166.31,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3407.69,
+        "aes_encrypt_ms": 672.75,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5929.68
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5131,
+      "encode_throughput_mbps": 397.92,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1735.36,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2428.78,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 1,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.2281,
+      "encode_throughput_mbps": 160.56,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1843.02,
+        "rs_encode_ms": 3368.75,
+        "aes_encrypt_ms": 937.75,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 6149.54
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5139,
+      "encode_throughput_mbps": 397.79,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1720.82,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2433.72,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.272,
+      "encode_throughput_mbps": 159.44,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1902.17,
+        "rs_encode_ms": 3365.26,
+        "aes_encrypt_ms": 928.92,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 6196.37
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 2,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.9573,
+      "encode_throughput_mbps": 167.86,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3358.94,
+        "aes_encrypt_ms": 671.1,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5872.64
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.1972,
+      "encode_throughput_mbps": 161.36,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1845.01,
+        "rs_encode_ms": 3283.56,
+        "aes_encrypt_ms": 985.88,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 6114.47
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.9381,
+      "encode_throughput_mbps": 168.4,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3289.97,
+        "aes_encrypt_ms": 660.65,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5854.34
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 3,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5319,
+      "encode_throughput_mbps": 394.96,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1749.57,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2452.75,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.8701,
+      "encode_throughput_mbps": 170.36,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3276.22,
+        "aes_encrypt_ms": 668.02,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5788.1
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5373,
+      "encode_throughput_mbps": 394.13,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1782.75,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2444.55,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 4,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.1847,
+      "encode_throughput_mbps": 161.69,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1886.44,
+        "rs_encode_ms": 3274.93,
+        "aes_encrypt_ms": 943.56,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 6104.96
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.533,
+      "encode_throughput_mbps": 394.79,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1799.14,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2456.23,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.216,
+      "encode_throughput_mbps": 160.88,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1841.57,
+        "rs_encode_ms": 3328.29,
+        "aes_encrypt_ms": 970.27,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 6140.15
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 5,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.9211,
+      "encode_throughput_mbps": 168.89,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3270.8,
+        "aes_encrypt_ms": 664.92,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5838.59
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.1665,
+      "encode_throughput_mbps": 162.17,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1900.29,
+        "rs_encode_ms": 3266.27,
+        "aes_encrypt_ms": 925.5,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 6092.09
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 6.0389,
+      "encode_throughput_mbps": 165.59,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3379.74,
+        "aes_encrypt_ms": 666.27,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5954.0
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 6,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5014,
+      "encode_throughput_mbps": 399.77,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1711.01,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 2418.76,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.9598,
+      "encode_throughput_mbps": 167.79,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3294.03,
+        "aes_encrypt_ms": 666.19,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5879.14
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5295,
+      "encode_throughput_mbps": 395.33,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1723.34,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2446.15,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 7,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.2357,
+      "encode_throughput_mbps": 160.37,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1932.08,
+        "rs_encode_ms": 3301.84,
+        "aes_encrypt_ms": 927.5,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 6161.45
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5187,
+      "encode_throughput_mbps": 397.04,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1746.64,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2438.56,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.1995,
+      "encode_throughput_mbps": 161.3,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1915.21,
+        "rs_encode_ms": 3274.51,
+        "aes_encrypt_ms": 935.15,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 6124.9
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 8,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 6.0304,
+      "encode_throughput_mbps": 165.83,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3308.24,
+        "aes_encrypt_ms": 660.22,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5949.05
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.289,
+      "encode_throughput_mbps": 159.01,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1925.67,
+        "rs_encode_ms": 3358.47,
+        "aes_encrypt_ms": 930.78,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 6214.94
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 5.9743,
+      "encode_throughput_mbps": 167.38,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3368.59,
+        "aes_encrypt_ms": 672.03,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5889.8
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 9,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.512,
+      "encode_throughput_mbps": 398.08,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1745.51,
+        "shamir_split_ms": 0.04,
+        "total_encode_ms": 2431.53,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "variant": "threaded_aes",
+      "workers": 4,
+      "encode_time_s": 6.0386,
+      "encode_throughput_mbps": 165.6,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_encode_ms": 3426.66,
+        "aes_encrypt_ms": 667.16,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 5954.53
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "variant": "parallel",
+      "workers": 4,
+      "encode_time_s": 2.5034,
+      "encode_throughput_mbps": 399.45,
+      "shards_ok": true,
+      "timings_ms": {
+        "rs_done_ms": 1783.43,
+        "shamir_split_ms": 0.02,
+        "total_encode_ms": 2420.33,
+        "workers": 4
+      }
+    },
+    {
+      "size_mb": 1000,
+      "rep": 10,
+      "variant": "sequential",
+      "workers": 1,
+      "encode_time_s": 6.2868,
+      "encode_throughput_mbps": 159.06,
+      "shards_ok": true,
+      "timings_ms": {
+        "sha256_ms": 1846.34,
+        "rs_encode_ms": 3418.76,
+        "aes_encrypt_ms": 943.77,
+        "shamir_split_ms": 0.03,
+        "total_encode_ms": 6208.88
+      }
+    }
+  ],
+  "per_size_summary": {
+    "100": {
+      "sequential": {
+        "n": 10,
+        "mean": 157.19,
+        "std": 4.19,
+        "min": 151.43,
+        "max": 162.2
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 163.69,
+        "std": 4.02,
+        "min": 158.56,
+        "max": 171.27
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 391.29,
+        "std": 11.97,
+        "min": 359.6,
+        "max": 400.14
+      },
+      "speedup_parallel_vs_sequential": 2.49,
+      "speedup_parallel_vs_threaded_aes": 2.39
+    },
+    "200": {
+      "sequential": {
+        "n": 10,
+        "mean": 156.65,
+        "std": 2.3,
+        "min": 153.57,
+        "max": 161.25
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 166.43,
+        "std": 3.08,
+        "min": 162.09,
+        "max": 171.36
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 385.8,
+        "std": 9.68,
+        "min": 372.58,
+        "max": 398.74
+      },
+      "speedup_parallel_vs_sequential": 2.46,
+      "speedup_parallel_vs_threaded_aes": 2.32
+    },
+    "300": {
+      "sequential": {
+        "n": 10,
+        "mean": 174.52,
+        "std": 1.34,
+        "min": 172.32,
+        "max": 176.69
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 184.26,
+        "std": 1.32,
+        "min": 182.09,
+        "max": 186.58
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 494.66,
+        "std": 4.15,
+        "min": 483.66,
+        "max": 497.87
+      },
+      "speedup_parallel_vs_sequential": 2.83,
+      "speedup_parallel_vs_threaded_aes": 2.68
+    },
+    "400": {
+      "sequential": {
+        "n": 10,
+        "mean": 157.37,
+        "std": 3.65,
+        "min": 149.73,
+        "max": 162.52
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 164.31,
+        "std": 4.37,
+        "min": 155.86,
+        "max": 169.73
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 384.21,
+        "std": 18.47,
+        "min": 334.66,
+        "max": 398.82
+      },
+      "speedup_parallel_vs_sequential": 2.44,
+      "speedup_parallel_vs_threaded_aes": 2.34
+    },
+    "500": {
+      "sequential": {
+        "n": 10,
+        "mean": 160.3,
+        "std": 3.29,
+        "min": 152.14,
+        "max": 163.09
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 167.41,
+        "std": 2.33,
+        "min": 162.44,
+        "max": 169.19
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 394.13,
+        "std": 11.06,
+        "min": 369.42,
+        "max": 402.34
+      },
+      "speedup_parallel_vs_sequential": 2.46,
+      "speedup_parallel_vs_threaded_aes": 2.35
+    },
+    "600": {
+      "sequential": {
+        "n": 10,
+        "mean": 175.28,
+        "std": 2.78,
+        "min": 168.05,
+        "max": 177.29
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 183.97,
+        "std": 3.33,
+        "min": 174.56,
+        "max": 185.56
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 493.17,
+        "std": 5.25,
+        "min": 479.04,
+        "max": 497.22
+      },
+      "speedup_parallel_vs_sequential": 2.81,
+      "speedup_parallel_vs_threaded_aes": 2.68
+    },
+    "700": {
+      "sequential": {
+        "n": 10,
+        "mean": 163.01,
+        "std": 0.67,
+        "min": 161.65,
+        "max": 163.79
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 170.33,
+        "std": 0.35,
+        "min": 169.76,
+        "max": 170.87
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 397.31,
+        "std": 3.93,
+        "min": 391.36,
+        "max": 402.12
+      },
+      "speedup_parallel_vs_sequential": 2.44,
+      "speedup_parallel_vs_threaded_aes": 2.33
+    },
+    "800": {
+      "sequential": {
+        "n": 10,
+        "mean": 162.68,
+        "std": 0.54,
+        "min": 161.83,
+        "max": 163.59
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 169.14,
+        "std": 3.89,
+        "min": 158.09,
+        "max": 170.88
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 395.65,
+        "std": 10.91,
+        "min": 364.99,
+        "max": 401.11
+      },
+      "speedup_parallel_vs_sequential": 2.43,
+      "speedup_parallel_vs_threaded_aes": 2.34
+    },
+    "900": {
+      "sequential": {
+        "n": 10,
+        "mean": 174.42,
+        "std": 2.33,
+        "min": 170.85,
+        "max": 176.81
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 182.72,
+        "std": 2.37,
+        "min": 178.89,
+        "max": 185.92
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 493.48,
+        "std": 2.61,
+        "min": 487.29,
+        "max": 496.03
+      },
+      "speedup_parallel_vs_sequential": 2.83,
+      "speedup_parallel_vs_threaded_aes": 2.7
+    },
+    "1000": {
+      "sequential": {
+        "n": 10,
+        "mean": 160.58,
+        "std": 1.11,
+        "min": 159.01,
+        "max": 162.17
+      },
+      "threaded_aes": {
+        "n": 10,
+        "mean": 167.4,
+        "std": 1.58,
+        "min": 165.59,
+        "max": 170.36
+      },
+      "parallel": {
+        "n": 10,
+        "mean": 396.93,
+        "std": 2.01,
+        "min": 394.13,
+        "max": 399.77
+      },
+      "speedup_parallel_vs_sequential": 2.47,
+      "speedup_parallel_vs_threaded_aes": 2.37
+    }
+  },
+  "overall_throughput_mbps": {
+    "sequential": {
+      "n": 100,
+      "mean": 164.2,
+      "std": 7.63,
+      "min": 149.73,
+      "max": 177.29
+    },
+    "threaded_aes": {
+      "n": 100,
+      "mean": 171.97,
+      "std": 8.4,
+      "min": 155.86,
+      "max": 186.58
+    },
+    "parallel": {
+      "n": 100,
+      "mean": 422.66,
+      "std": 47.83,
+      "min": 334.66,
+      "max": 497.87
+    }
+  },
+  "worker_scaling": {
+    "measurements": [
+      {
+        "size_mb": 500,
+        "rep": 1,
+        "workers": 1,
+        "encode_time_s": 2.8933,
+        "encode_throughput_mbps": 172.81
+      },
+      {
+        "size_mb": 500,
+        "rep": 1,
+        "workers": 2,
+        "encode_time_s": 1.7463,
+        "encode_throughput_mbps": 286.32
+      },
+      {
+        "size_mb": 500,
+        "rep": 1,
+        "workers": 4,
+        "encode_time_s": 1.2483,
+        "encode_throughput_mbps": 400.56
+      },
+      {
+        "size_mb": 500,
+        "rep": 2,
+        "workers": 1,
+        "encode_time_s": 2.8149,
+        "encode_throughput_mbps": 177.63
+      },
+      {
+        "size_mb": 500,
+        "rep": 2,
+        "workers": 2,
+        "encode_time_s": 1.735,
+        "encode_throughput_mbps": 288.19
+      },
+      {
+        "size_mb": 500,
+        "rep": 2,
+        "workers": 4,
+        "encode_time_s": 1.3151,
+        "encode_throughput_mbps": 380.2
+      },
+      {
+        "size_mb": 500,
+        "rep": 3,
+        "workers": 1,
+        "encode_time_s": 2.9176,
+        "encode_throughput_mbps": 171.37
+      },
+      {
+        "size_mb": 500,
+        "rep": 3,
+        "workers": 2,
+        "encode_time_s": 1.6968,
+        "encode_throughput_mbps": 294.68
+      },
+      {
+        "size_mb": 500,
+        "rep": 3,
+        "workers": 4,
+        "encode_time_s": 1.2418,
+        "encode_throughput_mbps": 402.64
+      },
+      {
+        "size_mb": 500,
+        "rep": 4,
+        "workers": 1,
+        "encode_time_s": 3.0064,
+        "encode_throughput_mbps": 166.31
+      },
+      {
+        "size_mb": 500,
+        "rep": 4,
+        "workers": 2,
+        "encode_time_s": 1.7771,
+        "encode_throughput_mbps": 281.36
+      },
+      {
+        "size_mb": 500,
+        "rep": 4,
+        "workers": 4,
+        "encode_time_s": 1.2657,
+        "encode_throughput_mbps": 395.04
+      },
+      {
+        "size_mb": 500,
+        "rep": 5,
+        "workers": 1,
+        "encode_time_s": 2.8584,
+        "encode_throughput_mbps": 174.92
+      },
+      {
+        "size_mb": 500,
+        "rep": 5,
+        "workers": 2,
+        "encode_time_s": 1.7303,
+        "encode_throughput_mbps": 288.98
+      },
+      {
+        "size_mb": 500,
+        "rep": 5,
+        "workers": 4,
+        "encode_time_s": 1.2641,
+        "encode_throughput_mbps": 395.52
+      },
+      {
+        "size_mb": 500,
+        "rep": 6,
+        "workers": 1,
+        "encode_time_s": 2.8615,
+        "encode_throughput_mbps": 174.73
+      },
+      {
+        "size_mb": 500,
+        "rep": 6,
+        "workers": 2,
+        "encode_time_s": 1.7375,
+        "encode_throughput_mbps": 287.77
+      },
+      {
+        "size_mb": 500,
+        "rep": 6,
+        "workers": 4,
+        "encode_time_s": 1.2852,
+        "encode_throughput_mbps": 389.05
+      },
+      {
+        "size_mb": 500,
+        "rep": 7,
+        "workers": 1,
+        "encode_time_s": 2.8646,
+        "encode_throughput_mbps": 174.54
+      },
+      {
+        "size_mb": 500,
+        "rep": 7,
+        "workers": 2,
+        "encode_time_s": 1.7009,
+        "encode_throughput_mbps": 293.97
+      },
+      {
+        "size_mb": 500,
+        "rep": 7,
+        "workers": 4,
+        "encode_time_s": 1.253,
+        "encode_throughput_mbps": 399.06
+      },
+      {
+        "size_mb": 500,
+        "rep": 8,
+        "workers": 1,
+        "encode_time_s": 2.9165,
+        "encode_throughput_mbps": 171.44
+      },
+      {
+        "size_mb": 500,
+        "rep": 8,
+        "workers": 2,
+        "encode_time_s": 1.7422,
+        "encode_throughput_mbps": 287.0
+      },
+      {
+        "size_mb": 500,
+        "rep": 8,
+        "workers": 4,
+        "encode_time_s": 1.2775,
+        "encode_throughput_mbps": 391.4
+      },
+      {
+        "size_mb": 500,
+        "rep": 9,
+        "workers": 1,
+        "encode_time_s": 3.0141,
+        "encode_throughput_mbps": 165.89
+      },
+      {
+        "size_mb": 500,
+        "rep": 9,
+        "workers": 2,
+        "encode_time_s": 1.7847,
+        "encode_throughput_mbps": 280.16
+      },
+      {
+        "size_mb": 500,
+        "rep": 9,
+        "workers": 4,
+        "encode_time_s": 1.2449,
+        "encode_throughput_mbps": 401.64
+      },
+      {
+        "size_mb": 500,
+        "rep": 10,
+        "workers": 1,
+        "encode_time_s": 2.9436,
+        "encode_throughput_mbps": 169.86
+      },
+      {
+        "size_mb": 500,
+        "rep": 10,
+        "workers": 2,
+        "encode_time_s": 1.7421,
+        "encode_throughput_mbps": 287.0
+      },
+      {
+        "size_mb": 500,
+        "rep": 10,
+        "workers": 4,
+        "encode_time_s": 1.2483,
+        "encode_throughput_mbps": 400.53
+      }
+    ],
+    "summary": {
+      "1": {
+        "n": 10,
+        "mean": 171.95,
+        "std": 3.8,
+        "min": 165.89,
+        "max": 177.63
+      },
+      "2": {
+        "n": 10,
+        "mean": 287.54,
+        "std": 4.59,
+        "min": 280.16,
+        "max": 294.68
+      },
+      "4": {
+        "n": 10,
+        "mean": 395.56,
+        "std": 7.03,
+        "min": 380.2,
+        "max": 402.64
+      }
+    },
+    "size_mb": 500
+  },
+  "infrastructure_note": "Encode runs in client RAM; no storage I/O. Silo S3 (3x MinIO on TrueNAS) is the project's storage backend but is not exercised by this test."
+}
