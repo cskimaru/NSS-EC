@@ -1,11 +1,11 @@
 """
 NSS-EC QUIC Proxy Server
-Bridges QUIC transport (from cloud_client.py) to SeaweedFS S3.
+Bridges QUIC transport (from cloud_client.py) to Silo S3 (MinIO).
 
-Three instances run alongside SeaweedFS — one per simulated CSP:
-  CSP 0  AWS-Japan   QUIC :14433  →  SeaweedFS S3 :8333  bucket nss-aws
-  CSP 1  GCP-APAC    QUIC :14434  →  SeaweedFS S3 :8334  bucket nss-gcp
-  CSP 2  Azure-US    QUIC :14435  →  SeaweedFS S3 :8335  bucket nss-azure
+Three instances run on the client, bridging to Silo S3 — one per simulated CSP:
+  CSP 0  AWS-Japan   QUIC :14433  →  MinIO S3 :9000  bucket nss-aws
+  CSP 1  GCP-APAC    QUIC :14434  →  MinIO S3 :9010  bucket nss-gcp
+  CSP 2  Azure-US    QUIC :14435  →  MinIO S3 :9020  bucket nss-azure
 
 Wire protocol (each QUIC stream = one operation):
   Request:  [1B op][4B key_len][key][4B data_len][data]

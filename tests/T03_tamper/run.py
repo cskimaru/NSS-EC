@@ -79,7 +79,7 @@ def run_one(size_mb: int, rep: int) -> list[dict]:
 
     measurements = []
     for shard_idx in range(9):
-        # Save original + corrupt the shard on SeaweedFS
+        # Save original + corrupt the shard on Silo S3
         original = corrupt_shard(file_id, shard_idx)
 
         detected = False

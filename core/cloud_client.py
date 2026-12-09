@@ -8,7 +8,7 @@ Full-rotation placement:
   CSP 1 → shards 3,4,5  + stores keys for CSP 2's shards
   CSP 2 → shards 6,7,8  + stores keys for CSP 0's shards
 
-QUIC endpoints (each proxied to SeaweedFS S3 by infra/quic_proxy.py):
+QUIC endpoints (each proxied to MinIO (Silo S3) by infra/quic_proxy.py):
   CSP 0  AWS-Japan   quic://133.16.241.50:14433
   CSP 1  GCP-APAC    quic://133.16.241.50:14434
   CSP 2  Azure-US    quic://133.16.241.50:14435

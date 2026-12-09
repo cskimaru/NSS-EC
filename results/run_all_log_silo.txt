@@ -5017,4 +5017,4 @@ T13 complete — 540 total measurements
   Phase 1 (RTT sweep):        390 measurements
   Phase 2 (stall immunity):   120 measurements  → 120 confirmed immune
   Phase 3 (stream parallel):  30 measurements
-  All SeaweedFS objects deleted after each trial
+  All Silo S3 objects deleted after each trial

@@ -22,26 +22,26 @@ the gap and positions NSS-EC within it.
 - Multi-party computation building blocks
 
 **Distributed File Storage** is a mature field:
-- Hadoop HDFS, Ceph, GlusterFS, MinIO, SeaweedFS (open-source)
+- Hadoop HDFS, Ceph, GlusterFS, MinIO (open-source)
 - Amazon S3, Google Cloud Storage, Azure Blob (commercial)
 - Erasure coding (Reed-Solomon) is standard for durability
 
 **What is missing:** A production-grade architecture that **combines both** with a
 cryptographic key placement rule ensuring no single provider can decrypt its own data.
 
-### 1.2 Why SeaweedFS Has No Secret Sharing
+### 1.2 Why MinIO Has No Secret Sharing
 
-SeaweedFS (the distributed object store used in this research) provides:
+MinIO (the S3-compatible object store used in this research, deployed as Silo S3 on TrueNAS) provides:
 - Erasure coding for storage efficiency and durability
-- Replication across volumes
+- Server-side encryption, with the keys held by the storage service
 - S3-compatible API
 
-SeaweedFS does **not** provide:
+MinIO does **not** provide:
 - Shamir Secret Sharing of encryption keys
 - Cross-provider key placement (the full-rotation rule)
 - Cryptographic sovereignty: the guarantee that no single provider can read the data
 
-This is not an oversight — SeaweedFS is designed as an infrastructure primitive, not an
+This is not an oversight: MinIO is designed as an infrastructure primitive, not an
 end-to-end cryptographic system. The cryptographic layer must be built above it.
 
 ### 1.3 What NSS-EC Contributes
@@ -82,7 +82,7 @@ NSS-EC is the first system (to this author's knowledge) to implement:
 | RAMP (Ogata et al.) | ✓ | ✗ | ✗ | ✗ |
 | SecureCloud (academic) | ✓ | ✓ (simulated) | ✗ | ✗ |
 | CAODASS (Kapusta et al.) | ✓ | ✓ | ✗ | Partial |
-| NSS-EC (this work) | ✓ | ✓ (SeaweedFS) | **✓** | **✓** |
+| NSS-EC (this work) | ✓ | ✓ (Silo S3 / MinIO) | **✓** | **✓** |
 
 **CAODASS** (Kapusta, Memmi, Michalak, 2016) is the closest prior work. It proposes
 combining secret sharing with cloud storage but does not implement or evaluate a

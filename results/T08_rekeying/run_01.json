@@ -6,8 +6,8 @@
     "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
     "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
     "python": "3.12.3",
-    "infrastructure": "SeaweedFS-3node",
-    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+    "infrastructure": "Silo-S3 (3x MinIO on TrueNAS)",
+    "note": "Silo S3 backend (3x MinIO on TrueNAS)."
   },
   "measurements": [
     {
@@ -412,5 +412,5 @@
     }
   ],
   "rekey_success_pct": 100.0,
-  "methodology_note": "Complete rekeying: shard ciphertexts + Shamir shares + AES key bundles all updated in SeaweedFS. Old shares downloaded from cloud BEFORE rekeying; verified they cannot decrypt new ciphertexts. New shares downloaded from cloud AFTER rekeying; verified they reconstruct correctly."
+  "methodology_note": "Complete rekeying: shard ciphertexts + Shamir shares + AES key bundles all updated in Silo S3. Old shares downloaded from cloud BEFORE rekeying; verified they cannot decrypt new ciphertexts. New shares downloaded from cloud AFTER rekeying; verified they reconstruct correctly."
 }

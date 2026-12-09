@@ -7,14 +7,14 @@ This test isolates the cost of each security layer by running four
 architectures on identical hardware under identical network conditions.
 
 Architecture A — Plain S3 (no security):
-  Upload raw bytes directly to one SeaweedFS bucket (AWS-Japan endpoint).
+  Upload raw bytes directly to one Silo S3 bucket (AWS-Japan endpoint).
   No encryption, no erasure coding, no secret sharing.
   This is the CEILING — the fastest possible upload/download on this infrastructure.
   Security: none. Single-provider compromise = full data exposure.
 
 Architecture B — AES-only (encryption without distribution):
   AES-256-GCM encrypt the entire file with one key.
-  Upload ciphertext to one SeaweedFS bucket.
+  Upload ciphertext to one Silo S3 bucket.
   No erasure coding. No secret sharing.
   Security: encrypted at rest but key must live somewhere; single-point-of-failure.
   Storage overhead: 1× (+ 16-byte GCM tag, negligible).
@@ -37,7 +37,7 @@ Measurement:
   - 3 file sizes × 4 RTT settings × 4 architectures × 20 reps
   - File sizes: 100 MB, 300 MB, 500 MB
   - RTT settings: 2ms (LAN), 50ms (intra-continental), 100ms (trans-Pacific), 180ms (global)
-  - Applied via tc netem per SeaweedFS port
+  - Applied via tc netem per Silo S3 port
   - Metrics per run: encode_ms, upload_s, download_s, total_s, throughput_mb_s, overhead_ratio
 
 Output: the overhead table that justifies the security cost.
@@ -72,10 +72,10 @@ ARCH_NSS_EC    = "D_nss_ec"
 # ---------------------------------------------------------------------------
 # tc netem helpers
 # ---------------------------------------------------------------------------
-PORTS = [8333, 8334, 8335]  # SeaweedFS AWS / GCP / Azure
+PORTS = [8333, 8334, 8335]  # AWS / GCP / Azure
 
 def _apply_netem(rtt_ms: int):
-    """Apply one-way delay = rtt_ms/2 to each SeaweedFS port."""
+    """Apply one-way delay = rtt_ms/2 to each Silo S3 port."""
     delay_ms = rtt_ms // 2
     jitter_ms = max(1, delay_ms // 20)
     for i, port in enumerate(PORTS):

@@ -34,15 +34,15 @@ Provider 2 (Azure/US)    → shards [6,7,8]  + keys for AWS + SSS share S3
 
 No provider holds the decryption key for its own shards. Any 2 of 3 providers reconstruct the master key. Any 6 of 9 shards reconstruct the file.
 
-## Infrastructure (SeaweedFS — Production Equivalent)
+## Infrastructure (Silo S3 — 3 x MinIO on TrueNAS)
 
-| Simulated CSP | SeaweedFS Port | Network Profile |
-|---------------|---------------|-----------------|
-| AWS / Japan | 8333 | 2 ms RTT / 0.5 ms jitter / 1 Gbps |
-| GCP / APAC | 8334 | 80 ms RTT / 5 ms jitter / 100 Mbps |
-| Azure / US | 8335 | 180 ms RTT / 10 ms jitter / 50 Mbps |
+| Simulated CSP | MinIO endpoint (direct S3) | QUIC proxy (client side) | Bucket |
+|---------------|---------------------------|--------------------------|--------|
+| AWS / Japan | 133.16.241.50:9000 | 127.0.0.1:14433 | nss-aws |
+| GCP / APAC | 133.16.241.50:9010 | 127.0.0.1:14434 | nss-gcp |
+| Azure / US | 133.16.241.50:9020 | 127.0.0.1:14435 | nss-azure |
 
-SeaweedFS exposes an S3-compatible API identical to the previous MinIO setup. All boto3 client code is unchanged. Results from this environment are **not directly comparable** to the MinIO results — all tests T01–T16 are run fresh on this infrastructure.
+The storage backend is Silo S3: three MinIO instances on TrueNAS, one per simulated CSP, exposing an S3-compatible API. Start the QUIC proxies with `bash infra/start_quic_proxies.sh` before running any test that uploads or downloads.
 
 ## Experiment Series
 

@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Start three QUIC proxy servers — one per simulated CSP.
-# Each instance bridges QUIC transport to the SeaweedFS S3 backend.
+# Each instance bridges QUIC transport to the Silo S3 (MinIO) backend.
 #
-# CSP 0  AWS-Japan   QUIC :14433  →  SeaweedFS :8333  bucket nss-aws
-# CSP 1  GCP-APAC    QUIC :14434  →  SeaweedFS :8334  bucket nss-gcp
-# CSP 2  Azure-US    QUIC :14435  →  SeaweedFS :8335  bucket nss-azure
+# CSP 0  AWS-Japan   QUIC :14433  →  MinIO :9000  bucket nss-aws
+# CSP 1  GCP-APAC    QUIC :14434  →  MinIO :9010  bucket nss-gcp
+# CSP 2  Azure-US    QUIC :14435  →  MinIO :9020  bucket nss-azure
 #
 # Usage: bash infra/start_quic_proxies.sh [--host 133.16.241.50]
 # Stop:  kill $(cat /tmp/quic_proxy_*.pid)

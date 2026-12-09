@@ -10,7 +10,7 @@ to hand over everything they hold.
 Adversary scenarios tested:
 
   Scenario A — Single CSP fully cooperates (1 of 3):
-    Adversary receives ALL objects from CSP 0's SeaweedFS bucket:
+    Adversary receives ALL objects from CSP 0's Silo S3 bucket:
       - Encrypted shards 0, 1, 2
       - JSON key bundle (keys_for_csp1 — these are for GCP's shards 3,4,5)
       - Shamir share 0 (x=1, y=?)

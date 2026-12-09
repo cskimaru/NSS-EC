@@ -35,7 +35,7 @@ def save(test_id: str, run_number: int, data: dict):
             "platform": platform.platform(),
             "python": platform.python_version(),
             "infrastructure": "Silo-S3 (3x MinIO on TrueNAS)",
-            "note": "Silo S3 backend (3x MinIO on TrueNAS). Runs before 2026-12-09 carry a stale SeaweedFS label.",
+            "note": "Silo S3 backend (3x MinIO on TrueNAS).",
         },
         **data,
     }

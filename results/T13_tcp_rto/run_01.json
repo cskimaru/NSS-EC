@@ -6,8 +6,8 @@
     "hostname": "nkimr25-HP-Z2-SFF-G4-Workstation",
     "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
     "python": "3.12.3",
-    "infrastructure": "SeaweedFS-3node",
-    "note": "All results on SeaweedFS. Not comparable to prior MinIO results."
+    "infrastructure": "Silo-S3 (3x MinIO on TrueNAS)",
+    "note": "Silo S3 backend (3x MinIO on TrueNAS)."
   },
   "measurements": [
     {
@@ -6705,5 +6705,5 @@
     }
   },
   "stall_immunity_rate": "120/120",
-  "cleanup_policy": "All SeaweedFS objects deleted after every trial (shard_*, share_*, keys_for_csp*)."
+  "cleanup_policy": "All Silo S3 objects deleted after every trial (shard_*, share_*, keys_for_csp*)."
 }

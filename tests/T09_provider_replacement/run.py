@@ -7,7 +7,7 @@ Target: Simulate full CSP replacement (data migration) without service disruptio
   File retrieval continues from [CSP0, CSP1, replacement].
   10 sizes × 10 reps.
 
-SeaweedFS object naming (full-rotation rule):
+Silo S3 object naming (full-rotation rule):
   Shard ciphertexts (nonce prepended):  {file_id}/shard_{i}
   Shamir SSS share:                     {file_id}/share_{csp_idx}
   AES key bundle (for NEXT CSP shards): {file_id}/keys_for_csp{(csp_idx+1)%3}
@@ -46,7 +46,7 @@ def migrate_csp(file_id: str, old_csp: int, new_bucket: str):
     """
     Copy ALL objects belonging to old_csp's file into a replacement bucket.
 
-    Objects stored at CSP old_csp (using actual SeaweedFS key names):
+    Objects stored at CSP old_csp (using actual Silo S3 key names):
       - shard_{i}  for i in [old_csp*3, old_csp*3+1, old_csp*3+2]
         (each object contains 12-byte nonce prepended to AES-GCM ciphertext)
       - share_{old_csp}
@@ -137,7 +137,7 @@ def run_one(size_mb: int, rep: int) -> dict:
 
 
 if __name__ == "__main__":
-    # Create replacement bucket on the same SeaweedFS endpoint as CSP2 (Azure port 8335)
+    # Create replacement bucket on the same Silo S3 endpoint as CSP2 (Azure MinIO port 9020)
     client = _make_client(ENDPOINTS[2])
     try:
         client.create_bucket(Bucket=REPLACEMENT_BUCKET)
@@ -170,7 +170,7 @@ if __name__ == "__main__":
         "success_rate_pct": round(success / total * 100, 2),
         "methodology_note": (
             "CSP 2 fully replaced. Migration copies shard_{i}, share_{csp}, "
-            "keys_for_csp{next} — correct SeaweedFS object key names. "
+            "keys_for_csp{next} — correct Silo S3 object key names. "
             "Recovery uses replacement bucket directly, not CSP 0+1 bypass. "
             "ENDPOINTS[2][bucket] patched for download, then restored."
         ),

@@ -10,19 +10,19 @@ Rekeying protocol:
   2. Decrypt each shard with OLD master key (in memory only)
   3. Generate NEW master key + new Shamir shares
   4. Re-encrypt each shard with NEW master key
-  5. Upload new shard ciphertexts to SeaweedFS (overwrites old)
+  5. Upload new shard ciphertexts to Silo S3 (overwrites old)
   6. Upload NEW Shamir shares to each CSP (overwrites old shares)
   7. Upload NEW AES key bundles to each CSP (full-rotation, overwrites old)
 
 Verification:
-  OLD shares: download share_{csp} from SeaweedFS AFTER rekeying → must FAIL to decrypt
+  OLD shares: download share_{csp} from Silo S3 AFTER rekeying → must FAIL to decrypt
   NEW shares: use new shares returned by rekey → must SUCCEED
 
-This test verifies the COMPLETE rekeying operation on SeaweedFS, including that
+This test verifies the COMPLETE rekeying operation on Silo S3, including that
 old shares stored in the cloud can no longer reconstruct the new ciphertexts.
 
 PREVIOUS BUG: rekey_file() updated shard ciphertexts but left old Shamir shares and
-AES key bundles in SeaweedFS. This meant an adversary who had already captured the old
+AES key bundles in Silo S3. This meant an adversary who had already captured the old
 shares from before rekeying could still reconstruct the master key — although that old
 key wouldn't decrypt the new ciphertexts (AES-GCM would fail), so confidentiality was
 still protected. The semantic issue is that the old SSS shares remain valid derivations
@@ -54,7 +54,7 @@ def rekey_file(file_id: str, old_result) -> dict:
     Rekey a stored file without plaintext leaving at rest.
 
     Performs a COMPLETE rekey:
-      - New shard ciphertexts (uploaded to SeaweedFS)
+      - New shard ciphertexts (uploaded to Silo S3)
       - New Shamir shares (uploaded to each CSP's share_{csp} object)
       - New AES key bundles (uploaded to each CSP's keys_for_csp{next} object)
 
@@ -119,7 +119,7 @@ def rekey_file(file_id: str, old_result) -> dict:
 
 
 def download_share_from_cloud(file_id: str, csp_idx: int) -> tuple:
-    """Download a Shamir share from SeaweedFS as it currently exists."""
+    """Download a Shamir share from Silo S3 as it currently exists."""
     raw = download_object(ENDPOINTS[csp_idx], f"{file_id}/share_{csp_idx}")
     meta = json.loads(raw)
     return (meta["x"], meta["y"])
@@ -136,7 +136,7 @@ def run_one(size_mb: int, rep: int) -> dict:
     # Capture old shares from cloud BEFORE rekeying (what an adversary would have)
     old_shares_from_cloud = [download_share_from_cloud(file_id, i) for i in range(2)]
 
-    # Rekey — updates shards, shares, and key bundles in SeaweedFS
+    # Rekey — updates shards, shares, and key bundles in Silo S3
     rekey_info = rekey_file(file_id, result)
 
     # --- Verify 1: OLD cloud-stored shares cannot decrypt NEW ciphertexts ---
@@ -209,7 +209,7 @@ if __name__ == "__main__":
         "rekey_success_pct": round(success / total * 100, 2),
         "methodology_note": (
             "Complete rekeying: shard ciphertexts + Shamir shares + AES key bundles "
-            "all updated in SeaweedFS. Old shares downloaded from cloud BEFORE rekeying; "
+            "all updated in Silo S3. Old shares downloaded from cloud BEFORE rekeying; "
             "verified they cannot decrypt new ciphertexts. New shares downloaded from "
             "cloud AFTER rekeying; verified they reconstruct correctly."
         ),

@@ -38,7 +38,7 @@ Total: 540 measurements.
 
 DATA LIFECYCLE
 ==============
-Every trial deletes its SeaweedFS objects immediately after verification
+Every trial deletes its Silo S3 objects immediately after verification
 to prevent storage accumulation over long runs.
 
 Author: Noah Kimaru | Kyoto Institute of Technology | 2026
@@ -316,7 +316,7 @@ if __name__ == "__main__":
             f"{immune_count}/{stall_tests}" if stall_tests else "n/a"
         ),
         "cleanup_policy": (
-            "All SeaweedFS objects deleted after every trial "
+            "All Silo S3 objects deleted after every trial "
             "(shard_*, share_*, keys_for_csp*)."
         ),
     })
@@ -328,4 +328,4 @@ if __name__ == "__main__":
     print(f"  Phase 2 (stall immunity):   {stall_tests} measurements  "
           f"→ {immune_count} confirmed immune")
     print(f"  Phase 3 (stream parallel):  {p3_count} measurements")
-    print("  All SeaweedFS objects deleted after each trial")
+    print("  All Silo S3 objects deleted after each trial")
