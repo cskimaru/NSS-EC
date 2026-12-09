@@ -15,14 +15,18 @@ holds and works only from that:
      the keys it needs for its own shards (derived from the master key, which
      only the test knows): 9 pairs per CSP, 27 per trial.
 
+Throughput: encode_throughput_mb_s is client CPU (in RAM); upload_throughput_mb_s is the
+network + MinIO leg. They are recorded separately and never combined.
+
 Run:  python3 -m tests.T01_key_placement.run_real [--sizes 100 500] [--reps 5]
 Saves results/T01_key_placement/run_03.json (override with --run-number).
 
 Author: Noah Kimaru | Kyoto Institute of Technology | 2026
 """
-import sys, os, json, secrets, argparse
+import sys, os, json, secrets, argparse, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../.."))
 
+from core.nss_ec_parallel import encode_parallel
 from core.nss_ec import encode, derive_shard_key, NUM_CSP, SHARDS_PER_CSP, NONCE_LEN
 from core.cloud_client import upload_file, ensure_buckets, ENDPOINTS, download_object, delete_file_objects
 from core.results import save
@@ -50,11 +54,18 @@ def exists(csp: int, key: str) -> bool:
         return False
 
 
+ENCODER = "default"
+
+
 def run_one(size_mb: int, rep: int) -> dict:
     data = secrets.token_bytes(size_mb * 1024 * 1024)
-    enc = encode(data)
+    t0 = time.perf_counter()
+    enc = encode_parallel(data) if ENCODER == "parallel" else encode(data)
+    encode_s = time.perf_counter() - t0          # client CPU, in RAM
     fid = f"t01real-{size_mb}mb-r{rep}"
-    upload_file(fid, enc, parallel=True)
+    t1 = time.perf_counter()
+    upload_file(fid, enc, parallel=True)          # 3 CSPs in parallel over QUIC
+    upload_s = time.perf_counter() - t1           # network + MinIO
     same_fail = cross_ok = absent_ok = 0
     dists, per_csp = [], {}
     try:
@@ -87,7 +98,10 @@ def run_one(size_mb: int, rep: int) -> dict:
             delete_file_objects(fid)
         except Exception:
             pass
-    return {"size_mb": size_mb, "rep": rep, "same_csp_failures": same_fail, "same_csp_checks": 27,
+    return {"size_mb": size_mb, "rep": rep, "encode_s": round(encode_s, 3),
+            "encode_throughput_mb_s": round(size_mb / encode_s, 2),
+            "upload_s": round(upload_s, 3), "upload_throughput_mb_s": round(size_mb / upload_s, 2),
+            "same_csp_failures": same_fail, "same_csp_checks": 27,
             "cross_csp_successes": cross_ok, "cross_csp_checks": 9, "own_bundle_absent": absent_ok,
             "hamming_mean": round(sum(dists) / len(dists), 2), "hamming_min": min(dists),
             "hamming_max": max(dists), "pairs": len(dists), "per_csp": per_csp,
@@ -99,7 +113,9 @@ if __name__ == "__main__":
     ap.add_argument("--sizes", type=int, nargs="+", default=[100, 500])
     ap.add_argument("--reps", type=int, default=5)
     ap.add_argument("--run-number", type=int, default=3)
+    ap.add_argument("--encoder", choices=["default", "parallel"], default="parallel")
     a = ap.parse_args()
+    ENCODER = a.encoder
     ensure_buckets()
     recs = []
     for sz in a.sizes:
@@ -108,11 +124,11 @@ if __name__ == "__main__":
             recs.append(x)
             print(f"T01-REAL | {sz} MB | rep {r}/{a.reps} | same-CSP fail {x['same_csp_failures']}/27 "
                   f"cross ok {x['cross_csp_successes']}/9 absent {x['own_bundle_absent']}/3 "
-                  f"hamming mean {x['hamming_mean']} min {x['hamming_min']} | "
+                  f"hamming mean {x['hamming_mean']} min {x['hamming_min']} | encode {x['encode_throughput_mb_s']} MB/s (CPU) upload {x['upload_throughput_mb_s']} MB/s (network) | "
                   f"{'HOLDS' if x['placement_holds'] else 'VIOLATED'}")
     allp = sum(x["pairs"] for x in recs)
     save("T01_key_placement", a.run_number, {
-        "mode": "real_placement_read_back_from_buckets", "measurements": recs,
+        "mode": "real_placement_read_back_from_buckets", "encoder": a.encoder, "measurements": recs,
         "total_trials": len(recs), "placement_hold_pct": round(100 * sum(x["placement_holds"] for x in recs) / len(recs), 2),
         "global_hamming_mean": round(sum(x["hamming_mean"] * x["pairs"] for x in recs) / allp, 2),
         "global_hamming_min": min(x["hamming_min"] for x in recs), "global_pairs": allp,
