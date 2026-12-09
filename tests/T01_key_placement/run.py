@@ -41,6 +41,7 @@ import sys, os, secrets, hashlib, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../.."))
 
 from core.nss_ec import encode, derive_shard_key, RS_N, SHARDS_PER_CSP, NUM_CSP
+from core.nss_ec_parallel import encode_parallel
 from core.results import save
 from cryptography.exceptions import InvalidTag
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -48,6 +49,7 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 FILE_SIZES_MB = [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000]
 REPS = 30
 RUN_NUMBER = 1
+ENCODER_NAME = "default"   # "default" = core.nss_ec.encode (threaded AES); "parallel" = encode_parallel
 
 
 def hamming_bits(a: bytes, b: bytes) -> int:
@@ -89,7 +91,7 @@ def run_one(size_mb: int, rep: int) -> dict:
     data = secrets.token_bytes(size_mb * 1024 * 1024)
 
     t_encode_start = time.perf_counter()
-    result = encode(data)
+    result = encode_parallel(data) if ENCODER_NAME == "parallel" else encode(data)
     encode_time_s = time.perf_counter() - t_encode_start
 
     encode_throughput_mbps = size_mb / encode_time_s
@@ -187,6 +189,16 @@ def run_one(size_mb: int, rep: int) -> dict:
 
 
 if __name__ == "__main__":
+    import argparse
+    _ap = argparse.ArgumentParser()
+    _ap.add_argument("--encoder", choices=["default", "parallel"], default="default",
+                     help="default = existing encode(); parallel = encode_parallel() (SHA-256, RS and AES overlapped)")
+    _ap.add_argument("--run-number", type=int, default=RUN_NUMBER,
+                     help="results/T01_key_placement/run_<N>.json (use 2 for the parallel-encoder run)")
+    _a = _ap.parse_args()
+    ENCODER_NAME = _a.encoder
+    RUN_NUMBER = _a.run_number
+    print(f"T01 | encoder={ENCODER_NAME} | run_number={RUN_NUMBER}")
     records = []
     placement_hold_count = 0
 
@@ -236,6 +248,7 @@ if __name__ == "__main__":
     all_hamming_means = [r["hamming_dist_bits_mean"] for r in records]
 
     save("T01_key_placement", RUN_NUMBER, {
+        "encoder": ENCODER_NAME,
         "measurements": records,
         "per_size_stats": per_size_stats,
         # Global Hamming summary
